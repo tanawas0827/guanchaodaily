@@ -1,10 +1,10 @@
 {
-  "attempted_at": "2026-12-07T15:05:16.339283+08:00",
+  "attempted_at": "2026-12-07T15:05:37.224103+08:00",
   "engine": "chatgpt-scheduled-task",
   "columns": {
     "daily-news": {
-      "state": "stale",
-      "last_content_at": "2026-11-16",
+      "state": "current",
+      "last_content_at": "2026-12-07",
       "expected_period": "2026-12-07",
       "error": null
     },
