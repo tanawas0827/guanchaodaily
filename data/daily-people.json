@@ -889,6 +889,95 @@
           "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "蕾切尔·卡森：她先把潮池写给读者，后来追问春天为什么安静",
+      "subtitle": "从海洋三部曲到《寂静的春天》，看写作者怎样把看见和证实分开。",
+      "intro": "美国作家和海洋生物学家蕾切尔·卡森（1907—1964）常被一部《寂静的春天》代表。但先读一点她写海的文字，会更容易明白她后来的说服力。潮水退下，海滩不只是突然露出一片地；那里原本就有生活，只是人在另一种时候才看得见。她写的就是把眼光移过去之后，还有什么值得追问。",
+      "sections": [
+        {
+          "heading": "从水生生物学到面向公众的文字",
+          "paragraphs": [
+            "1936年，卡森进入美国渔业局任初级水生生物学家，后来承担编辑工作。编辑不是把技术词换成通俗词就结束：知道哪一点读者最容易误会，把先后次序安排妥当，也会改变一段说明能不能用。这个背景有助于理解她的叙述为什么时常从一个可观察的场面开始。",
+            "美国国家环境信息中心把《海风之下》《我们周围的海洋》和《海洋边缘》列为她在《寂静的春天》之前写就的海洋三部曲。它们不是重复介绍三遍海洋。第一次读可以先挑你感兴趣的尺度：想看海岸生物如何生活，就从写边缘的那一本起；想把海水和地球的变化放在一起看，再换到另一册。"
+          ]
+        },
+        {
+          "heading": "写潮池 · 不从定义开始",
+          "paragraphs": [
+            "退潮后留下的一小片水，既能让读者想到自己的脚边，也能让海岸生态从遥远的大词变得具体。这种安排不是用抒情取代解释。一个可随手做的阅读笔记，是用两行记录：第一行摘记作者先让你看到的东西，第二行记下它如何引出关于环境或生物的问题。能分开两行，就能看出说明与景象各在做什么。"
+          ]
+        },
+        {
+          "heading": "写春天 · 把想象和证据分开",
+          "paragraphs": [
+            "1962年的《寂静的春天》用缺少鸟声的想象场景让读者进入问题，但那不是她提供的一起带日期及地址的现场记录。可把开头当成「如果一直这样，会怎样」的提问，再回头看正文用什么材料说明不当使用杀虫剂会让原本没有被针对的生物受影响。",
+            "美国环保署把这本书视为引起广泛公众关注的重要因素，并记载了该机构1972年针对滴滴涕发布的撤销令。这不是一篇书评就自动变成政策，也不意味着卡森一个人完成了从研究到监管的全部工作。她的书能改变公众要问什么，监管决定仍有自己的资料、程序与时间。"
+          ]
+        },
+        {
+          "heading": "两件生活小事：信和潮池",
+          "paragraphs": [
+            "国家公园管理局记载，卡森出版《我们周围的海洋》后收到多萝西·弗里曼的来信，两人随后持续通信。这里能确认的是往来与整理出版的书信，不需要凭一封信揣测她们的每一种私人感受。",
+            "来自自然保护协会的场地记录也提到，卡森常到缅因州马斯孔格斯湾岸边一处随潮汐变化的咸水池观察，《海洋边缘》的研究与那里有关。比起把潮池想成写作背景板，不如想象一处地点要去很多回：光线和水位都不同，观察者得分清变化来自哪里。"
+          ]
+        },
+        {
+          "heading": "合作与局限 · 作者不是独自取证",
+          "paragraphs": [
+            "美国鱼类及野生动物管理局的生平材料提到，曾任该机构插画员的雪莉·布里格斯为卡森的资料搜集提供过帮助。读到作者名字时可以顺手问一句：哪些观察能由作者本人完成，哪些需要其他研究者、机构资料或编辑合作？她善于把别人的发现编织成公共讨论，并不等于每条数据都是她亲手测的。"
+          ]
+        },
+        {
+          "heading": "开场和思考题",
+          "paragraphs": [
+            "开场可以问：「如果一篇文章先写一个安静到没有鸟叫的早晨，再开始讲资料，你会更愿意听下去，还是会先怀疑作者？」思考题则是：哪种景象能令你记住问题，哪种证据才足以让你改变判断？两者不必由同一句话承担。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "美国鱼类及野生动物管理局：卡森的科研、编辑和协作经历",
+          "url": "https://www.fws.gov/staff-profile/rachel-carson-1907-1964-author-modern-environmental-movement"
+        },
+        {
+          "label": "美国国家环境信息中心：海洋三部曲与《寂静的春天》",
+          "url": "https://www.ncei.noaa.gov/news/rachel-carson"
+        },
+        {
+          "label": "美国国家公园管理局：卡森与弗里曼通信及生平",
+          "url": "https://home.nps.gov/people/rachel-carson.htm"
+        },
+        {
+          "label": "美国自然保护协会：缅因州的咸水池与保护地",
+          "url": "https://www.nature.org/en-us/about-us/where-we-work/united-states/maine/stories-in-maine/the-nature-conservancy-in-maine-rachel-carson-walking-in-her-footsteps/"
+        },
+        {
+          "label": "美国环保署：滴滴涕历史和监管决定",
+          "url": "https://www.epa.gov/ingredients-used-pesticide-products/ddt-brief-history-and-status"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Rachel-Carson.jpg",
+          "alt": "蕾切尔·卡森黑白肖像照片",
+          "caption": "卡森1944年工作时期的资料肖像，未裁改。",
+          "credit": "U.S. Fish and Wildlife Service / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Rachel-Carson.jpg",
+          "license": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+        },
+        {
+          "src": "https://www.fws.gov/sites/default/files/styles/max_1300x1300/public/images/2016-11/33104.jpg?itok=N7U3BKJP",
+          "alt": "带有卡森手写个人藏书字样的一页",
+          "caption": "2016年所摄资料照片，展示卡森的手写藏书标记；不是《寂静的春天》的手稿。本站未裁改。",
+          "credit": "Ryan Hagerty / U.S. Fish and Wildlife Service",
+          "source": "https://www.fws.gov/media/rachel-carsons-personal-library",
+          "license": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+        }
+      ]
     }
   ]
 }
