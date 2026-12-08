@@ -644,6 +644,69 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "寒天往路上撒盐，为什么有时反而化不开冰？",
+      "subtitle": "盐不是在给路面加热。先理解盐水为什么不易结冰，再看气温、路温与用量的区别。",
+      "intro": "雪天路上有两种常见画面：降雪前，黑色路面上有成条的浅色线；雪停后，车把颗粒撒在清过的路面。这两种做法都可能用盐，但目的不全一样。关键在一层薄薄的水：盐先溶进去，改变水结冰需要的温度。",
+      "sections": [
+        {
+          "heading": "原理：盐要先化进水里",
+          "paragraphs": [
+            "在通常环境压力下，纯水的冰点约为 0℃。盐溶在水里后形成盐水，冰要在更低温度下才与盐水达到平衡。若路面在 0℃ 以下但仍高于这层盐水的冰点，盐水就有条件保持液态，接触的冰可以继续化掉一些。这个过程不是盐粒自己变热，冰融化仍要从周围吸收热量。",
+            "撒盐前后还要看水从哪里来。潮湿的冰雪能提供液态水，也可能把盐水稀释或冲走。离溶液能起作用的温度越远，融冰就越不现实；非常冷时继续倒盐，往往费盐，也解决不了眼前的滑。不同材料和浓度不能套用一条通用最低温度。"
+          ]
+        },
+        {
+          "heading": "两种用途：别粘牢，或者方便铲",
+          "paragraphs": [
+            "雪前施用盐水叫防粘结，思路是在结冰前先处理冰与路面接触的位置，让之后的雪冰更容易清走。雪后清铲再用融冰剂，则是处理剩下的薄冰。不是打算靠盐把一整层积雪化成水。气象预报给的是空气温度，而真正要判断的是路面温度；同一时间，阴影处与晒太阳的路面也可能不同。",
+            "学校或小区入口遇到结冰，不要自配浓盐水往台阶上浇。先避开湿滑区，交由管理方清铲、防滑。减量还有环境理由：盐会随融水进入周围环境，氯化物可进入地表水和地下水；对金属也有腐蚀性。砂等摩擦材料能增加抓地力，但与降低冰点是两回事。"
+          ]
+        },
+        {
+          "heading": "厨房里做一分钟开头的小对照",
+          "paragraphs": [
+            "拿两个相同的碗，各放一块尽量同样大的冰，全程放在同一桌面。只给一块撒一小撮盐，分别观察 1 分钟、3 分钟和 5 分钟的液体与冰表面。先写预测再观察，别尝融水，也不把盐冰贴在皮肤上。这个对照只看融化差异，不声称测到了冰点；要测冰点，需要不同浓度的溶液、温度计和受控冷却。",
+            "想一想：若雨把路面盐水冲淡，下一次降温时它会更早还是更晚再结冰？在同种盐、其他条件相近的例子里，稀释使冰点向纯水的冰点回升，因而会在较高温度下重新结冰。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "明尼苏达大学 LTAP：盐如何降低冰点及应用区别",
+          "url": "https://mnltap.umn.edu/guides/smartwintersalt/contractors/whatissalt"
+        },
+        {
+          "label": "明尼苏达大学 LTAP：路面温度与实务融冰效果",
+          "url": "https://mnltap.umn.edu/guides/smartwintersalt/homeowners/pavement/deicing-use"
+        },
+        {
+          "label": "美国 EPA：道路除冰与水源保护",
+          "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1005P1D.TXT"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Winter_road_treatment_using_salt_brine.jpg",
+          "alt": "路面上干燥后的条状盐水痕迹",
+          "caption": "雪前预处理留下的盐水痕迹。美国新泽西州，2014 年资料图。",
+          "credit": "Z22",
+          "source": "https://commons.wikimedia.org/wiki/File:Winter_road_treatment_using_salt_brine.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Spreading_salt_%2831652293186%29.jpg",
+          "alt": "俄勒冈州冬季道路撒盐场景",
+          "caption": "美国俄勒冈州交通部门的冬季作业照片，2016 年资料图，不代表当地今天路况。",
+          "credit": "Oregon Department of Transportation",
+          "source": "https://commons.wikimedia.org/wiki/File:Spreading_salt_(31652293186).jpg",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/"
+        }
+      ]
     }
   ]
 }
