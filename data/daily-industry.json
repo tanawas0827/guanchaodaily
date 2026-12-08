@@ -632,6 +632,94 @@
       ],
       "images": [],
       "date": "2026-12-07"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "城镇污水处理：水清了，为什么还要等化验？",
+      "subtitle": "从格栅、曝气池到二沉池，认识管网、厂站与化验室怎样配合。",
+      "intro": "洗衣水流进地漏后，城市要解决的不是把它变透明，而是减少污染物，并用监测判断出水能否排放或按规定用途回用。本文用中国城镇排水公开资料与通用工艺说明拆解行业。照片来自海外设施，仅用于辨认设备；文中的情景和对话为示例，不是工厂实录。",
+      "sections": [
+        {
+          "heading": "一桶水的路线：先拦杂物，再处理看不见的东西",
+          "paragraphs": [
+            "生活污水进入排水管网，有时由泵站提升输送。到厂先过格栅，把布条、塑料等大块杂物拦住，再去除较重的砂粒。格栅像粗筛，保护后续设备；它并不能筛掉所有溶在水里的污染物。",
+            "采用活性污泥法的厂站利用微生物处理部分有机污染物。曝气是向水里供空气，让需要氧气的微生物工作。随后二沉池让成团的污泥沉下去，部分回到生物处理环节维持运行，剩余污泥另行处理处置。出水可能再过滤、消毒，具体工艺取决于进水、排放去向和适用标准。"
+          ]
+        },
+        {
+          "heading": "谁在做什么：值班巡检、化验与设备维护",
+          "paragraphs": [
+            "运行班看水量、设备和水质变化；化验人员按要求采样分析；机电人员照看泵、风机和仪表。岗位名称各地不同，但交接很具体：发现趋势异常，要能说清是哪个点、什么时候发生、已经复核什么。",
+            "设想监控屏上一个数突然跳高。现场可能先对照采样、仪表和进水情况，判断是真变化还是测量异常，而不是看到颜色变红就立刻改设备设定。这很像软件排错：先留记录和复查，再改动并看结果。"
+          ]
+        },
+        {
+          "heading": "钱花在哪：水费账单不是运营单位利润",
+          "paragraphs": [
+            "以上海官方办法为例，缴入国库的污水处理费和地方财政补贴资金统筹使用，由水行政主管部门通过政府购买服务支付服务费。具体结算须看合同约定的服务质量和数量；居民账单上的收费不等于某座厂直接拿到的钱，更不等于利润。",
+            "运转要付电费、药剂和人工，设备要检修，污泥也要处理处置。连续供气通常是用电项之一。具体成本因进水情况、工艺和产能而变，这里不从单家厂推全行业利润或个人薪资。"
+          ]
+        },
+        {
+          "heading": "三个词就能接上话：曝气、二沉、达标",
+          "paragraphs": [
+            "曝气是供气，二沉是把生物处理后的污泥和水分开，达标是按适用要求判断相关指标是否合格。生态环境部公布的标准修改说明区分瞬时值与日均值：测到某一时点的数和一天的平均表现，不是一件事。",
+            "最常见的误会是把清澈当作饮用安全。眼睛能看出浑浊，却看不出许多溶解成分；符合适用排放要求也不等于符合饮用水要求。还有一个误会是污泥凭空消失。它只是被分离，后面还有专门的处理处置。"
+          ]
+        },
+        {
+          "heading": "自然聊起来：三个开场、两层追问",
+          "paragraphs": [
+            "开场一：“我以前以为过滤一遍就可以，原来还有生物处理。你做的更接近哪一段？”开场二：“格栅清出来的东西，是不是和大家平时往下水道丢什么有关系？”开场三：“你们交接班最怕漏记哪类变化？”",
+            "追问一：“如果仪表提示异常，你们一般会先检查什么？”追问二：“刚才你说有时需要重新采样，重新采样主要想排除哪一种误判？”先接住对方说过的话，不追问个人收入、非公开数据或设施敏感细节。"
+          ]
+        },
+        {
+          "heading": "双向对话示例与今天的小练习",
+          "paragraphs": [
+            "你：“为什么今天出水看起来清，还是要化验？”对方：“外观不能代表所有指标，有些变化只能测出来。”你：“明白了，我之前把看得见的悬浮物当成了全部。普通住户能帮些什么？”对方：“从别把湿巾和油脂往下水道倒开始，就挺实际。”",
+            "今天画两条线：一条从下水道到出水，一条标出污泥分离后去了哪里。分别写一句为什么要看监测、为什么要追踪污泥去向。能把这两句说清楚，就比背一串设备名有用。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "生态环境部：《城镇排水与污水处理条例》（2026年修订）",
+          "url": "https://www.mee.gov.cn/zcwj/gwywj/202610/t20261009_1175944.shtml"
+        },
+        {
+          "label": "生态环境部：城镇污水处理厂污染物排放标准修改单答记者问",
+          "url": "https://www.mee.gov.cn/ywdt/zbft/202601/t20260107_1140116.shtml"
+        },
+        {
+          "label": "上海市人民政府：污水处理费征收使用管理实施办法",
+          "url": "https://www.shanghai.gov.cn/gwk/search/content/xxfboswf0000003609"
+        },
+        {
+          "label": "美国地质调查局：生活污水处理通用流程",
+          "url": "https://www.usgs.gov/water-science-school/science/wastewater-treatment-water-use"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Aeration_tank_of_activated_sludge_sewage_treatment_plant_near_Adelaide.jpg",
+          "alt": "澳大利亚阿德莱德附近污水厂的活性污泥曝气池",
+          "caption": "阿德莱德附近的细泡曝气池资料照，2021年10月13日图档；用来辨认供气处理环节，不是中国厂站。",
+          "credit": "Marcos von Sperling / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Aeration_tank_of_activated_sludge_sewage_treatment_plant_near_Adelaide.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Secondary_settlement_tank_Viikinm%C3%A4ki_Wastewater_Treatment_Plant_2.jpg",
+          "alt": "芬兰维金迈基污水处理厂的二沉池",
+          "caption": "芬兰维金迈基污水处理厂二沉池，摄于2024年6月12日，用来观察泥水分离环节。",
+          "credit": "Antti Leppänen / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Secondary_settlement_tank_Viikinm%C3%A4ki_Wastewater_Treatment_Plant_2.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
     }
   ]
 }
