@@ -1,65 +1,65 @@
 {
-  "attempted_at": "2026-12-07T17:51:30.960500+08:00",
+  "attempted_at": "2026-12-08T08:03:12.940062+08:00",
   "engine": "chatgpt-scheduled-task",
   "columns": {
     "daily-news": {
-      "state": "current",
+      "state": "stale",
       "last_content_at": "2026-12-07",
-      "expected_period": "2026-12-07",
+      "expected_period": "2026-12-08",
       "error": null
     },
     "daily-scenery": {
       "state": "current",
-      "last_content_at": "2026-12-07",
-      "expected_period": "2026-12-07",
+      "last_content_at": "2026-12-08",
+      "expected_period": "2026-12-08",
       "error": null
     },
     "daily-knowledge": {
-      "state": "current",
+      "state": "stale",
       "last_content_at": "2026-12-07",
-      "expected_period": "2026-12-07",
+      "expected_period": "2026-12-08",
       "error": null
     },
     "daily-chef": {
-      "state": "current",
+      "state": "stale",
       "last_content_at": "2026-12-07",
-      "expected_period": "2026-12-07",
+      "expected_period": "2026-12-08",
       "error": null
     },
     "daily-bar": {
-      "state": "current",
+      "state": "stale",
       "last_content_at": "2026-12-07",
-      "expected_period": "2026-12-07",
+      "expected_period": "2026-12-08",
       "error": null
     },
     "daily-dining": {
-      "state": "current",
+      "state": "stale",
       "last_content_at": "2026-12-07",
-      "expected_period": "2026-12-07",
+      "expected_period": "2026-12-08",
       "error": null
     },
     "daily-fashion": {
-      "state": "current",
+      "state": "stale",
       "last_content_at": "2026-12-07",
-      "expected_period": "2026-12-07",
+      "expected_period": "2026-12-08",
       "error": null
     },
     "daily-industry": {
-      "state": "current",
+      "state": "stale",
       "last_content_at": "2026-12-07",
-      "expected_period": "2026-12-07",
+      "expected_period": "2026-12-08",
       "error": null
     },
     "daily-china": {
-      "state": "current",
+      "state": "stale",
       "last_content_at": "2026-12-07",
-      "expected_period": "2026-12-07",
+      "expected_period": "2026-12-08",
       "error": null
     },
     "daily-people": {
-      "state": "current",
+      "state": "stale",
       "last_content_at": "2026-12-07",
-      "expected_period": "2026-12-07",
+      "expected_period": "2026-12-08",
       "error": null
     },
     "software-weekly": {
