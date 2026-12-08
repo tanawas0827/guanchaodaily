@@ -585,6 +585,65 @@
         }
       ],
       "images": []
+    },
+    {
+      "date": "2026-12-08",
+      "title": "两台 60 分贝的风扇一起开，为什么不是 120 分贝？",
+      "subtitle": "分贝记录的是比例的对数。先把两份声音加在一起，再换算回分贝。",
+      "intro": "想象两台同型号风扇，单独开任意一台，在沙发位置都测到约 60 dB。如果它们声音互不相关、同时到达该位置的强度近似相等，而且环境底噪远小于风扇声，那么一起开是约 63 dB，不是 120 dB。这个差别就在于：分贝不是直接计量声强的尺子。",
+      "sections": [
+        {
+          "heading": "先把数字翻译成比例",
+          "paragraphs": [
+            "只记一个规则：对同一种声强比较，差 10 dB，强度比是 10 倍；差约 3 dB，强度比约 2 倍。在这个尺度上，60 到 63 与 80 到 83 对应同样的强度倍数，不代表两次各多了同样多的声能。想知道公式的话，声强级是 10×log₁₀（声强／参考声强）。两份独立、等强的声音合起来就是把括号里的比值乘 2，换算后增加约 3.01 dB。",
+            "有时产品参数给的是声功率级，有时是某距离测得的声压级。两者都用 dB，但问的是不同的量，不能把电商页两个数字直接拿来比。先核对指标、测量距离和运行挡位，再判断差值。"
+          ]
+        },
+        {
+          "heading": "在家怎么用这个区别",
+          "paragraphs": [
+            "假如空调在某个位置贡献约 60 dB，另有一个独立声源贡献约 50 dB，较小的那份只有较大的十分之一。合起来约 60.4 dB。想让沙发附近更安静，优先处理更强、或离你更近的那一个。在真实房间里，墙面反射、底噪、低频共振都会影响读数；手机还可能有自动增益，不要期待每次恰好涨 3。",
+            "更响的主观感受也不是固定倍数。低低的嗡声与尖锐的高频，即使仪器显示相近，人听起来也可能不同。dBA 表示使用 A 频率加权，不是把 dB 换了个拼法；比较读数时最好核对两次是否用的同一种加权和时间设置。"
+          ]
+        },
+        {
+          "heading": "动手一次，再避开两个误区",
+          "paragraphs": [
+            "选两台已经正常工作的同类低噪风扇，不用耳机，也不用放大音量。把手机放在固定位置，记安静背景、单开甲、单开乙、一起开四组相同时间的读数；同时记录距离与挡位。底噪接近风扇声就不要拿这组数验证公式。把手机测量当趋势参考，不用它做职业暴露评估。",
+            "最后做纸笔题：两份互不相关的 70 dB 声音叠加，先想声强翻几倍，再回答约 73 dB。0 dB 也不是彻底没声音，它表示达到所用定义的参考量。记住这两点，就不会把两个分贝数直接相加，也不会把 0 和彻底安静画等号。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OSHA 技术手册：声强、声压及分贝的加法",
+          "url": "https://www.osha.gov/otm/section-3-health-hazards/chapter-5"
+        },
+        {
+          "label": "美国国立聋症及其他沟通障碍研究所：怎样测量声音",
+          "url": "https://www.nidcd.nih.gov/health/how-sound-measured"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/NIOSHSoundLevelMeter.jpg",
+          "alt": "带外接麦克风的手机声级测量设置",
+          "caption": "NIOSH 的手机与外接麦克风示例，2017 年资料照；不等于一般手机读数可用于专业评估。",
+          "credit": "Chuck Kardous / NIOSH",
+          "source": "https://commons.wikimedia.org/wiki/File:NIOSHSoundLevelMeter.jpg",
+          "license": "美国联邦政府公有领域作品",
+          "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Sound_level_meter_with_sound_waves.png",
+          "alt": "声波经麦克风转换后显示声压级的原理图",
+          "caption": "声级计测量链路示意，2016 年资料图，不表示对本文风扇的实测。",
+          "credit": "Acousticator",
+          "source": "https://commons.wikimedia.org/wiki/File:Sound_level_meter_with_sound_waves.png",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
     }
   ]
 }
