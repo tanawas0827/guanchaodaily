@@ -874,6 +874,82 @@
       "image_credit": "Bernard Gagnon · CC BY-SA 4.0",
       "image_source": "https://commons.wikimedia.org/wiki/File:Baluarte_de_Santa_Catalina,_Cartagena_01.jpg",
       "image_alt": "卡塔赫纳的圣卡塔利娜堡垒城墙"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "桑给巴尔石头城：白天走市场，傍晚回到海边",
+      "subtitle": "到坦桑尼亚的温古贾岛，用两段步行读懂一座斯瓦希里港城。",
+      "region": "非洲 · 坦桑尼亚 · 桑给巴尔",
+      "intro": "石头城是桑给巴尔市的历史城区，位于温古贾岛西岸，并不是桑给巴尔群岛的统称。联合国教科文组织把它视为东非沿岸斯瓦希里贸易城市的代表。巷道、庭院、宗教建筑与面向海的开阔地，能让你看见同一座城如何连接居民的日常和印度洋航路。",
+      "sections": [
+        {
+          "heading": "第一段：达拉贾尼市场进城，走到教堂与历史展陈",
+          "paragraphs": [
+            "上午从达拉贾尼（Darajani）一带入城。先看市场是怎么连接大街和小巷的：货物怎样进出，攒在路口的人在哪里转弯。穿过一两段街巷就够，不要拿地图上的直线距离当实际步程。遇上送货、摆摊或居民出门，靠边礼让；要拍人或店里的近景，先问。",
+            "再留一段给基督堂（Christ Church）及前奴隶市场相关展陈。这不是顺路打卡的轻松景点：跨印度洋的贸易也曾包括人口贩卖与强迫劳动。看资料时分清市场旧址、纪念展示和后来的教堂各自在讲哪一段历史。提前向场馆核查当日是否开放、票价及讲解语言，留时间安静地读展。"
+          ]
+        },
+        {
+          "heading": "第二段：旧堡与海边，别把整个下午排满",
+          "paragraphs": [
+            "另选凉一些的时段，从旧堡（Ngome Kongwe）一带慢慢走到海边。沿岸设施与开阔地能帮你把上午的窄巷重新放到港口地图上。奇迹屋（House of Wonders）是重要遗产地标，但不要把进入内部写进行程，开放与修缮状况先查当地管理机构公告。同行有人不愿走台阶，就把海边和巷内分成两次短走。",
+            "逛建筑时留意门扇雕花与院落怎样隔开街道与房屋内部；不要仅凭一个门钉或一种图案断定房主来自哪里。街巷里有商铺、学校和生活空间，不进没开放的院落，也不把礼拜场所想成随时开放的观光点。"
+          ]
+        },
+        {
+          "heading": "什么时候去、怎么到、钱怎么留",
+          "paragraphs": [
+            "按坦桑尼亚气象局资料，长雨季通常在 3—5 月，短雨季多在 10—12 月；实际降雨看当期预报。12 月安排尽量轻些：能早走就早走，热或遇雨时改看室内展陈。穿防滑鞋、备水，海上安排另看海况和运营商公告，不把航班和船班接得太紧。",
+            "从空中抵达，核对温古贾岛的阿贝德·阿马尼·卡鲁姆国际机场（AAKIA）和酒店接驳；从达累斯萨拉姆乘船，则向运营商复核码头、班次、行李和改签。预算用同一日期换算：住宿、过海或机场接送、门票与餐费分别列，另留天气变化的交通余量。住宿下单前看含税价、步行入口及是否能直接抵达；不拿某篇旧攻略的票价当报价。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "联合国教科文组织：石头城世界遗产说明",
+          "url": "https://whc.unesco.org/en/list/173/"
+        },
+        {
+          "label": "石头城保护与发展管理机构",
+          "url": "https://stcda.go.tz/"
+        },
+        {
+          "label": "坦桑尼亚气象局：气候资料及当期预报入口",
+          "url": "https://www.meteo.go.tz/"
+        },
+        {
+          "label": "桑给巴尔机场管理局",
+          "url": "https://zaa.go.tz/"
+        },
+        {
+          "label": "Azam Marine 渡轮运营商",
+          "url": "https://azammarine.com/"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/34/THE_OLD_FORT_IN_ZANZIBAR_STONE_TOWN.jpg",
+          "alt": "桑给巴尔石头城旧堡",
+          "caption": "桑给巴尔石头城旧堡，2021 年资料照片，非实时。",
+          "credit": "Tonpol360",
+          "source": "https://commons.wikimedia.org/wiki/File:THE_OLD_FORT_IN_ZANZIBAR_STONE_TOWN.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Stone_Town%2C_Zanzibar%2C_2021%2C_09.jpg",
+          "alt": "桑给巴尔石头城达拉贾尼市场区域",
+          "caption": "石头城的市场区域，2021 年资料照片，非实时。",
+          "credit": "Kgbo",
+          "source": "https://commons.wikimedia.org/wiki/File:Stone_Town,_Zanzibar,_2021,_09.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/THE_OLD_FORT_IN_ZANZIBAR_STONE_TOWN.jpg",
+      "image_alt": "桑给巴尔石头城旧堡",
+      "image_credit": "Tonpol360 · CC BY-SA 4.0",
+      "image_source": "https://commons.wikimedia.org/wiki/File:THE_OLD_FORT_IN_ZANZIBAR_STONE_TOWN.jpg"
     }
   ]
 }
