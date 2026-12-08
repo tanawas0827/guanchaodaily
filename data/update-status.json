@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-09T07:59:13.305305+08:00",
+  "attempted_at": "2026-12-09T07:59:28.781959+08:00",
   "engine": "chatgpt-scheduled-task",
   "columns": {
     "daily-news": {
@@ -15,8 +15,8 @@
       "error": null
     },
     "daily-knowledge": {
-      "state": "stale",
-      "last_content_at": "2026-12-08",
+      "state": "current",
+      "last_content_at": "2026-12-09",
       "expected_period": "2026-12-09",
       "error": null
     },
@@ -51,8 +51,8 @@
       "error": null
     },
     "daily-china": {
-      "state": "stale",
-      "last_content_at": "2026-12-08",
+      "state": "current",
+      "last_content_at": "2026-12-09",
       "expected_period": "2026-12-09",
       "error": null
     },
