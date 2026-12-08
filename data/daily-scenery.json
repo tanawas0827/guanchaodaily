@@ -798,6 +798,82 @@
       ],
       "images": [],
       "date": "2026-12-07"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "哥伦比亚卡塔赫纳：两天读一座加勒比港城",
+      "subtitle": "上午进城墙，第二天去堡垒。把时间花在街巷和历史上，不把老城当成一条拍照路线。",
+      "region": "南美洲 · 哥伦比亚 · 玻利瓦尔省",
+      "intro": "卡塔赫纳在哥伦比亚北岸，面向加勒比海。它不是西班牙同名城市。这里最值得看的是港湾、街巷与城防之间的关系：贸易把不同的人与货物带到这里，海湾给停船提供条件，城墙与堡垒则改变了城市和水的连接。世遗登录对象包括港口、防御工事和古迹群，不能缩成一座堡垒。",
+      "sections": [
+        {
+          "heading": "第一天：从城门走到两座广场",
+          "paragraphs": [
+            "早点从钟楼附近进老城，在海关广场一带放慢速度，再去圣佩德罗·克拉韦尔广场。少排几个馆，挑一处馆藏认真看：先问街道为什么在这里收窄，再看广场怎样把人从巷子里引出来。体力够就绕到城墙边看一眼港湾，找个有阴影的地方歇脚。教堂可能举行活动，能否入内与是否可以拍摄以现场规则为准。",
+            "看建筑时别只把这个港口读成浪漫布景。官方线路也直言这里曾有被迫迁徙、遭奴役的人经过。可以看看当地博物馆怎么讲述大西洋贸易与非裔人群的历史，再对照旅游宣传的视角。两种叙事看的是同一座城，却常把不同的人放在画面中央。"
+          ]
+        },
+        {
+          "heading": "第二天：圣费利佩堡与赫塞马尼分开逛",
+          "paragraphs": [
+            "上午留给圣费利佩·德巴拉哈斯堡。从高处回望，试着在地图上认出昨天的城墙、内城与港湾。需要爬坡，部分通道有台阶和不平路面；同行者不方便步行时，不必强行走遍，把更多时间留给城内平缓的广场。是否开放部分区域、票价和闭馆时间，在出门前看场馆公告。",
+            "下午凉一些再去赫塞马尼（Getsemaní），以圣三一广场附近为短线。那里仍有居民日常生活，经过门廊和窄巷时给出入口留空间；想拍人像先征得同意。两天只够看懂一座港城的一角，不建议再硬插一个全天海岛行程。"
+          ]
+        },
+        {
+          "heading": "季节、预算和交通怎么留余地",
+          "paragraphs": [
+            "这里常年偏热。较干时段也别把午后全押在户外；雨季则把露天行程与室内展馆错开，并在当天复核天气。备水、防晒和防滑鞋。遇到强雨，优先改走短街段，不在积水里赶路。节假日看房不要只比较晚价，同时核对含税总额、取消规则和可能的节庆噪声。",
+            "预算按哥伦比亚比索分四栏：住宿、机场往返、门票餐费、实际需要的可选体验。机票另算，给晚到时的替代接驳预留一项。机场位于 Crespo；若考虑公共交通，在 Transcaribe 官网查当日线路、站点和交通卡规则，晚到则先确认机场正规出租车或住宿接驳。不采用宣传页固定车程估算衔接，也不拿攻略旧价当实时价格。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "联合国教科文组织：卡塔赫纳港口、防御工事和古迹群",
+          "url": "https://whc.unesco.org/en/list/285/"
+        },
+        {
+          "label": "哥伦比亚官方旅游局：卡塔赫纳历史中心路线",
+          "url": "https://colombia.travel/en/cartagena-de-indias/tour-historic-center"
+        },
+        {
+          "label": "哥伦比亚官方旅游局：卡塔赫纳概览",
+          "url": "https://colombia.travel/en/cartagena-de-indias"
+        },
+        {
+          "label": "拉斐尔·努涅斯机场：交通",
+          "url": "https://aeropuertocartagena.com.co/en/como-llegar-al-aeropuerto/"
+        },
+        {
+          "label": "Transcaribe：城市公共交通核验",
+          "url": "https://transcaribe.gov.co/"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Baluarte_de_Santa_Catalina%2C_Cartagena_01.jpg",
+          "alt": "卡塔赫纳的圣卡塔利娜堡垒城墙",
+          "caption": "圣卡塔利娜堡垒，属于卡塔赫纳城防景观。2020 年资料照片，非实时。",
+          "credit": "Bernard Gagnon",
+          "source": "https://commons.wikimedia.org/wiki/File:Baluarte_de_Santa_Catalina,_Cartagena_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Catedral_de_Santa_Catalina_de_Alejandr%C3%ADa_-_Cartagena_de_Indias.jpg",
+          "alt": "街巷远处的卡塔赫纳主教座堂塔楼",
+          "caption": "城内街巷与圣卡塔利娜主教座堂塔楼，历史资料照片，非实时。",
+          "credit": "Andrés Felipe Anaya Marimon",
+          "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_Santa_Catalina_de_Alejandr%C3%ADa_-_Cartagena_de_Indias.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Baluarte_de_Santa_Catalina%2C_Cartagena_01.jpg",
+      "image_credit": "Bernard Gagnon · CC BY-SA 4.0",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Baluarte_de_Santa_Catalina,_Cartagena_01.jpg",
+      "image_alt": "卡塔赫纳的圣卡塔利娜堡垒城墙"
     }
   ]
 }
