@@ -1,10 +1,10 @@
 {
-  "attempted_at": "2026-12-08T08:04:08.311662+08:00",
+  "attempted_at": "2026-12-08T08:04:28.336827+08:00",
   "engine": "chatgpt-scheduled-task",
   "columns": {
     "daily-news": {
-      "state": "stale",
-      "last_content_at": "2026-12-07",
+      "state": "current",
+      "last_content_at": "2026-12-08",
       "expected_period": "2026-12-08",
       "error": null
     },
@@ -51,8 +51,8 @@
       "error": null
     },
     "daily-china": {
-      "state": "stale",
-      "last_content_at": "2026-12-07",
+      "state": "current",
+      "last_content_at": "2026-12-08",
       "expected_period": "2026-12-08",
       "error": null
     },
