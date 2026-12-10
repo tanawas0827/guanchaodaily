@@ -950,6 +950,74 @@
       "image_alt": "桑给巴尔石头城旧堡",
       "image_credit": "Tonpol360 · CC BY-SA 4.0",
       "image_source": "https://commons.wikimedia.org/wiki/File:THE_OLD_FORT_IN_ZANZIBAR_STONE_TOWN.jpg"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "爱沙尼亚塔林：一条上城短线，再留半天给海边",
+      "subtitle": "把市政厅广场、山坡和海面放回同一张地图，冬天不用赶着把老城走完。",
+      "region": "欧洲 · 爱沙尼亚 · 塔林",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Tallinn_Old_town_view.jpg",
+      "image_alt": "塔林老城的屋顶和塔楼",
+      "image_credit": "John Samuel · CC BY-SA 4.0",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Tallinn_Old_town_view.jpg",
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Tallinn_Old_town_view.jpg",
+          "alt": "塔林老城的屋顶和塔楼",
+          "caption": "塔林老城俯瞰，2019 年资料照；不代表冬季天气。",
+          "credit": "John Samuel",
+          "source": "https://commons.wikimedia.org/wiki/File:Tallinn_Old_town_view.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Tallinn_Town_Hall_Square_scene.JPG",
+          "alt": "塔林市政厅广场上的建筑和步行空间",
+          "caption": "市政厅广场，2015 年资料照，非实时。",
+          "credit": "Dmitry G",
+          "source": "https://commons.wikimedia.org/wiki/File:Tallinn_Town_Hall_Square_scene.JPG",
+          "license": "公有领域（作者声明）",
+          "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self"
+        }
+      ],
+      "intro": "塔林老城位于波罗的海沿岸。联合国教科文组织在遗产说明中强调，这里保存了较完整的中世纪北欧贸易城市结构。城市不只有城墙：从做买卖的下城到地势更高的托姆比亚（Toompea），一段步行就能让你看见贸易、行政和地形如何塑造如今的街道。",
+      "sections": [
+        {
+          "heading": "第一天：先站在下城，再走上去",
+          "paragraphs": [
+            "把市政厅广场当作起点，而不是只在中心拍一张照。站在边缘转一圈，观察窄街从几个方向汇入广场，再选择一条巷子走到城墙附近。想知道集市为什么容易在这里聚集，就留意平整开阔的位置如何让来往的人看见彼此。若想进历史建筑，以各场馆当日开放信息为准，不因门开着就假定可以入内。",
+            "下午只走一个上城观景点。托姆比亚的坡道及路面在寒冷湿润时可能打滑，别为了走遍地图上的观景位来回爬坡。风大或能见度差就把户外段缩短，在老城附近找个室内展馆。到高处回望时，试着认出上午的广场方向，再看屋顶与教堂塔楼怎样围出街巷。"
+          ]
+        },
+        {
+          "heading": "第二天：卡德里奥往海边，按风力取舍",
+          "paragraphs": [
+            "卡德里奥（Kadriorg）给老城之外的半天提供另一种尺度：公园比巷道开阔，宫殿与林道说明后来的城市生活不再完全挤在城墙内。若去室内美术馆，先区分公园、宫殿和馆舍，各自的开放时间并不相同。时间宽裕且风小，再沿着城市一侧向海边走一小段，留足返程时间，不把步行长度当成任务。",
+            "夏季适合多排户外段，但人流更旺。12 月则尽量把山坡和海岸放在白天，晚一点安排室内；雪与结冰不是每日保证，临出门看本地预报和路面。石板路对行李箱小轮或行动不便者不友好，订房前问清入口是否有台阶和车辆能否抵达。"
+          ]
+        },
+        {
+          "heading": "交通和预算：分开计算，不拿旧票价当报价",
+          "paragraphs": [
+            "抵达可从机场、港口或铁路站接入市区。老城附近的 Balti jaam 可作换乘参照；实际乘哪条车、哪里上车以及怎么验票，出发前查塔林官方交通规划入口，晚到把正规出租车或住宿接驳当备选。若从港口出发，不要只写“塔林港”，对照船票上的具体客运码头。",
+            "预算用欧元，分为含税住宿、市内公交、门票餐费和意外交通。两三处馆就先逐项比较单票与通票能涵盖的场馆，别为回本在一天塞满参观。拍教堂内部或有人居住的院落时先看允许范围。路线是看城的方法，不是必须照走的打卡顺序。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "联合国教科文组织：塔林历史中心",
+          "url": "https://whc.unesco.org/en/list/822/"
+        },
+        {
+          "label": "爱沙尼亚官方旅游：塔林和卡德里奥",
+          "url": "https://visitestonia.com/en/where-to-go/tallinn"
+        },
+        {
+          "label": "塔林官方旅游：抵离城市与交通",
+          "url": "https://www.visittallinn.ee/eng/visitor/plan/transport/arrival"
+        }
+      ]
     }
   ]
 }
