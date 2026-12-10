@@ -804,6 +804,90 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "地形测绘：激光扫出一堆点，怎么变成能用的地图？",
+      "subtitle": "用一处虚构的校园积水点，认识外业、点云处理与成果验收。",
+      "intro": "地图里的高低不是相机直接拍出来的。激光测绘先把反射回来的信号换成一个个空间位置，再按任务要求把点整理成地形等成果。本文用地面扫描和地形数据解释行业；校园例子和对话为假设，不是采访或工程建议。",
+      "sections": [
+        {
+          "heading": "业务链：先问地图用来做什么",
+          "paragraphs": [
+            "如果学校想了解雨水容易汇到哪里，项目方会先确定要覆盖哪些路段、想看到多小的高差，最后收到什么文件。外业按任务采集数据，内业汇总和处理，成果还要按约定检查。这样的地图能帮助研究地面坡向，却不能单独说明地下管道的位置或排水能力。",
+            "激光扫描仪向物体发送脉冲，利用回波等信息测距，再结合扫描方向和仪器位置确定点的位置。单次观测可能被树干、墙角或车辆挡住，所以一堆点不是天然完整的地图。地面站、航空等不同平台有各自的采集范围和限制，不是换台仪器就能解决所有缺点。"
+          ]
+        },
+        {
+          "heading": "从点云到高程图，实际分了几步",
+          "paragraphs": [
+            "点云是许多带空间坐标的点；其中有地面，也可能有树冠、屋顶和其他物体。做裸地高程模型时，团队要从点云中识别地面点，再用这些点估计网格上的高程；直接把所有点当路面，树冠附近就可能看起来像长了一座坡。",
+            "项目还要处理坐标参考和质量验证。假如两个小组各扫一段路，拼接处错开，颜色很漂亮也不能证明正确。核对地面基准、拼接和独立检查点，才能区分看起来连续和位置确实可靠。测不到的范围要注明，不用平滑颜色冒充实际测量。"
+          ]
+        },
+        {
+          "heading": "工作怎么分，项目为什么不按点数收费",
+          "paragraphs": [
+            "外业人员安排采集与核对覆盖，数据人员做匹配、分类和成果整理，质量检查人员依据合同检查覆盖、精度与交付记录；项目经理要协调进场、工期和需求变更。团队大小不同，有人会兼任几项。设备能快速扫点，但验收仍需要人判断任务是否真的完成。",
+            "从项目角度看，收入可能来自采集、处理、质量检查和成果交付的合同服务。成本不止扫描仪，还可能有人员出勤、进场安排、数据存储与处理、补测和返工。两个区域面积一样，遮挡和验收用途不同，报价也可能不同。这里不拿虚构金额映射行业费率或工资。"
+          ]
+        },
+        {
+          "heading": "三个术语和最常见的误区",
+          "paragraphs": [
+            "点云是带坐标的散点集合；地面点是分类中被判定属于地表的一部分点；数字高程模型用格网组织高低信息。美国地质调查局资料强调，激光雷达点云和从中派生的数字高程模型不是同一交付物。",
+            "点看起来越密，不代表坐标越准确，也不保证分类正确。比如在一排树下，一组数据虽有很多点，却可能缺少树下地面的观测。想知道能不能用，要回到数据获取时间、坐标参考、适用尺度和验收说明。"
+          ]
+        },
+        {
+          "heading": "三个开场和两个跟进问题",
+          "paragraphs": [
+            "开场一：“你们做地形图，更多时间在现场还是整理数据？”开场二：“我只看过成图，不知道测不到的地方一般怎么标出来。”开场三：“你觉得外行最容易把点云和哪种地图弄混？”",
+            "追问一：“你刚说拼接有偏差，通常先复核哪类记录？”追问二：“同一份图如果换用途，要重新确认哪项要求？”请对方讲公开流程，不问未经公开的项目范围、坐标、合同金额或个人薪资。"
+          ]
+        },
+        {
+          "heading": "双向对话和一项纸面练习",
+          "paragraphs": [
+            "你：“地上画着树，做地形图为什么还要把树拿掉？”对方：“要看任务问的是树顶多高，还是树下地面怎么坡。”你：“所以不是树点错了，只是这次要回答另一个问题？”对方：“对。目的变了，选择和验收的方法也会变。”",
+            "今天画一棵树和一条向右变低的小路，用圆点表示地面、方点表示树冠。再单独画只留地面点的图，并把被树挡住的位置标作未知。能指出哪部分来自测量、哪部分还要检查，就掌握了最重要的区别。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "美国地质调查局：激光雷达数据和数字高程模型的区别",
+          "url": "https://www.usgs.gov/faqs/what-difference-between-lidar-data-and-a-digital-elevation-model-dem"
+        },
+        {
+          "label": "美国地质调查局：3D 高程计划标准与规范（质量与交付示例，非中国标准）",
+          "url": "https://www.usgs.gov/3d-elevation-program-standards-and-specifications"
+        },
+        {
+          "label": "中国地质调查局：2024 年盐湖地形测量应用实例",
+          "url": "https://www.cgs.gov.cn/ywdt/tjxw/202410/t20241012_843313.html"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/medium/public/media/images/IMG_4618.JPEG?itok=hO8czhYB",
+          "alt": "在加州公路旁使用三维激光扫描仪采集地形数据",
+          "caption": "美国加州纳帕县，2014年8月26日地面扫描现场资料照片；不是本期校园虚构案例。",
+          "credit": "U.S. Geological Survey",
+          "source": "https://www.usgs.gov/media/images/collecting-topographic-data-a-three-dimensional-laser-scanner",
+          "license": "Public Domain（美国）",
+          "license_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+        },
+        {
+          "src": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/medium/public/media/images/uas-nusolidar.jpg?itok=Fj36a27B",
+          "alt": "美国地质调查局展示由点云派生的三维模型",
+          "caption": "USGS 点云派生三维模型，资料页标注约2023年；数据可视化，不是普通航拍照片。",
+          "credit": "U.S. Geological Survey / National Land Imaging Program",
+          "source": "https://www.usgs.gov/media/images/3d-models-derived-lidar-point-cloud-data",
+          "license": "Public Domain（美国）",
+          "license_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+        }
+      ]
     }
   ]
 }
