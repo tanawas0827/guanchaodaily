@@ -1,0 +1,65 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-10",
+      "culture": "芬兰桑拿文化",
+      "title": "芬兰桑拿：为什么往热石上浇水前，先问一声？",
+      "subtitle": "世界文化 · 第 1 期 · 芬兰",
+      "intro": "想象赫尔辛基的一间公共桑拿：你和陌生人坐在同一排木凳上，有人拿起水勺，却先问大家要不要再来一轮热气。这个小动作，比温度计上的数字更能解释芬兰桑拿文化。",
+      "sections": [
+        {
+          "heading": "一勺水，让整间房都感得到",
+          "paragraphs": [
+            "芬兰语 löyly 指水落在热石上升起的热气。它不是某种必须撑到最后的耐热比赛；一勺水下去，在座的人都会感到热浪。高处通常更热，想温和些可以坐低一些，也可以出去休息。",
+            "在自家桑拿，家人可以按自己的习惯来。在公共桑拿，热气是大家一起承受的，所以加水前问一声是礼貌。这个习惯容易记：你手里拿的是一把水勺，调的却是整个房间的体感。"
+          ]
+        },
+        {
+          "heading": "它不是旅游景点发明的",
+          "paragraphs": [
+            "2020 年，芬兰桑拿文化列入联合国教科文组织人类非物质文化遗产代表作名录。入选的是围绕桑拿形成的做法、经验与传承，而不是哪一间建筑，也不意味着芬兰拥有世界上唯一的蒸浴传统。",
+            "芬兰桑拿既出现在家里和度假小屋，也有公共场馆。教科文组织介绍了烟熏、烧木柴和用电等不同形式；差别不只在设备，也在于是谁一起使用、在哪里使用。一间平日晚上的邻里桑拿，和湖边度假小屋里一家人用的那间，不需要有同一种氛围。"
+          ]
+        },
+        {
+          "heading": "两条常被误会的规矩",
+          "paragraphs": [
+            "第一，桑拿不一定得聊天。芬兰旅游局的公共桑拿指南说，安静很正常，轻声聊天也可以。进门想打个招呼，一句芬兰语 moi（你好）就够，不必找话题填满沉默。",
+            "第二，不存在一条管所有场馆的穿着规则。有些场馆分时段或分区域，有些混合场次要求泳衣。与其死记「芬兰人都怎样」，不如看门口说明或问工作人员。手机留在更衣区，不在桑拿室里拍人。"
+          ]
+        },
+        {
+          "heading": "换个角度再看",
+          "paragraphs": [
+            "如果只问「这里有多热」，你知道的是设备；如果问「谁可以决定再热一点」，你开始看到人和人怎样共用一个地方。下次认识一种传统，也可以先找一个当事人会停下来问别人的动作，看看它在照顾谁。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "联合国教科文组织：芬兰桑拿文化",
+          "url": "https://ich.unesco.org/en/RL/sauna-culture-in-finland-01596?RL=01596"
+        },
+        {
+          "label": "芬兰旅游局：公共桑拿指南",
+          "url": "https://www.visitfinland.com/en/les-articles/finnish-public-sauna-guide/"
+        },
+        {
+          "label": "芬兰桑拿协会：桑拿习惯",
+          "url": "https://sauna.fi/en/sauna-house-at-vaskiniemi/sauna-bathing-and-customs/"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Tamminiemi_sauna_interior.jpg",
+          "alt": "芬兰塔米涅米桑拿室内的长凳与木质墙面",
+          "caption": "赫尔辛基塔米涅米桑拿室内，2017 年资料照片。",
+          "credit": "Ypsilon from Finland / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Tamminiemi_sauna_interior.jpg",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ]
+    }
+  ]
+}
