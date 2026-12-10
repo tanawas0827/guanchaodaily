@@ -707,6 +707,69 @@
           "license_url": "https://creativecommons.org/licenses/by/2.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "窗上的水珠是从哪边来的？先找露点，再找漏水",
+      "subtitle": "冬天窗上起雾，与冰饮杯外冒水是同一种变化。水不一定从屋外渗进来。",
+      "intro": "早上伸手擦窗，一擦就清楚；有时怎么都擦不到这层雾。两种现象不可混为一谈。判断之前，先辨认水珠在房间侧、室外侧，还是夹在多层玻璃中间。再用露点解释哪一层可能发生了凝结，而不是只凭有没有下雨来推断。",
+      "sections": [
+        {
+          "heading": "空气碰到冷表面，什么时候会留下水？",
+          "paragraphs": [
+            "空气里本来含着看不见的水蒸气。假如水蒸气含量基本不变，只把空气降温，冷到它恰好达到饱和的温度，就是露点。窗玻璃比屋里的空气冷，接触玻璃的那一薄层空气也被降温；如果表面温度低于周围空气的露点，部分水蒸气就会凝成小液滴。许多小液滴会散射光，看起来像一层白雾。",
+            "同一间房里，洗澡、烹饪或晾湿衣服会增加水蒸气含量，使露点抬高，这时连没那么冷的表面也可能起雾。反过来，哪怕湿度没变，只要玻璃降得更冷，窗上也可能突然起雾。所以要一起看水汽和表面温度。"
+          ]
+        },
+        {
+          "heading": "擦哪一面有效，比盯着雾猜有用",
+          "paragraphs": [
+            "在安全可及的地方用干布试擦房间侧。如果能擦掉，而且多出现在清晨、做饭后或洗澡后，室内凝结比较吻合；可以记录三个时段，再检查排风是否确实排到室外。湿气重时及时排风、擦掉积水；室外更湿时，长时间开窗并不一定除得掉湿。若只有下雨时某个窗框接缝出现水痕，仍需考虑雨水进入，不能靠露点把渗漏排除。",
+            "室外侧也可能起雾，例如室内冷却造成外侧玻璃温度低，而户外空气湿。夹层反复起雾、两面都擦不到时，可拍照记录并找窗户维修人员检查密封，不能从一次观察就给窗户定故障。高窗不探身、不用徒手拆窗。"
+          ]
+        },
+        {
+          "heading": "用两只杯子做个小对照",
+          "paragraphs": [
+            "取两个外壁干燥的相同杯子，一杯加冰水，另一杯加室温水。放在同一张桌上等几分钟，观察杯外表面。若冰杯外壁先出现水珠，外侧擦干后还慢慢长回来，这与室内空气遇冷凝结吻合。不要把这个观察当作准确测量露点，也不用刻意让房间升湿。",
+            "想一下：窗边没有下雨、杯子本身不漏，杯外的水从哪来？答案不是冰水穿过杯壁，而是周围空气里的水蒸气在冷的外壁凝结。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "ENERGY STAR：窗户内外表面结露说明",
+          "url": "https://www.energystar.gov/products/res_windows_doors_skylights"
+        },
+        {
+          "label": "美国环保署：住宅湿气控制方法",
+          "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home"
+        },
+        {
+          "label": "美国环保署：建筑湿气与露点技术指南",
+          "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100HF07.TXT"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Condensate.jpg",
+          "alt": "玻璃窗上的凝结水珠",
+          "caption": "玻璃结露实例，2018 年资料照片，非本期实验。",
+          "credit": "Mia Primavera",
+          "source": "https://commons.wikimedia.org/wiki/File:Condensate.jpg",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Condensation_droplets_on_glass_surface.jpg",
+          "alt": "玻璃表面凝结小水滴的近照",
+          "caption": "水滴在玻璃表面的近景，2025 年资料图；并非本期窗户的漏水鉴定。",
+          "credit": "Dreamora96x",
+          "source": "https://commons.wikimedia.org/wiki/File:Condensation_droplets_on_glass_surface.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
     }
   ]
 }
