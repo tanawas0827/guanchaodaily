@@ -729,6 +729,67 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "爱尔兰咖啡：怎样让冷奶油浮在热咖啡上？",
+      "subtitle": "IBA 热饮练习｜先搅匀咖啡底，再用勺背轻铺奶油。",
+      "intro": "上一期用冰练习稀释，这次不往饮料放冰。爱尔兰咖啡的第一口，应该同时接触凉奶油和温热的黑咖啡，而不是一杯全部搅匀的奶咖。含酒精版只供成年人，饮酒不驾驶；咖啡或热度都不能抵消酒精的影响。",
+      "sections": [
+        {
+          "heading": "标准用量和家用工具",
+          "paragraphs": [
+            "国际调酒师协会（IBA）列出的单杯用量：爱尔兰威士忌 50 毫升、热黑咖啡 120 毫升、冷鲜奶油 50 毫升、糖 1 茶匙。白砂糖在家可先用约 4 克，属称量换算，不是 IBA 指定的克数。准备容量约 280 毫升的耐热带柄杯、量杯、茶匙，以及容易慢倒的冷小壶。配方含乳，咖啡通常也含咖啡因。",
+            "另取约 70 毫升温热饮用水预热杯，随后全部倒掉，不能和配方里的黑咖啡混算。不往杯里放冰，所以入口浓度不会随融冰持续下降；咖啡本身的浓淡、威士忌和奶油的实际量才是起点。不确定杯子耐热，就换带耐热标识的马克杯，不拿普通细脚酒杯试。"
+          ]
+        },
+        {
+          "heading": "怎样把奶油铺到表面",
+          "paragraphs": [
+            "先把热黑咖啡倒进已经预热并沥干的杯里，加威士忌与糖，搅到杯底没有明显颗粒。把一把干净茶匙翻过来，让勺背离液面只差一点距离。将冷且有一定稠度的液态奶油缓慢往勺背上倒，让它滑到咖啡上。这一步之后就不搅了；IBA 的做法不要求奶油硬打发。",
+            "边倒边把勺背随液面抬高一点，不让勺子没入咖啡。杯身烫时先放在桌上操作，不用一手悬空端杯，另一手倾倒热饮。放到不烫口，沿杯口小口喝；想比较层次，不用另加吸管从杯底喝。"
+          ]
+        },
+        {
+          "heading": "三种常见失误",
+          "paragraphs": [
+            "奶油一倒就沉：常见原因是流速太快或勺背离液面太高；下次先练慢倒，再考虑换质地更稠的冷奶油。不是奶越贵越好，也不要先多加糖救分层。奶油僵成团：下次别把它打到能立尖；家庭操作若轻搅奶油，只到还能连续流下就停。",
+            "第一口过甜或过苦：先分别尝用于打底的咖啡和奶油，不要同时改糖、咖啡粉和酒量。黑咖啡如果已经焦苦，更适合换一次冲煮；奶油甜度不合适就先核对包装是否额外加糖。可以先用无酒精配方练勺背，不用反复制作含酒精版本。"
+          ]
+        },
+        {
+          "heading": "独立替代｜无酒精可可浮奶油",
+          "paragraphs": [
+            "用热巴氏杀菌牛奶 150 毫升、无糖可可粉 6 克、白糖 5 克、冷鲜奶油 35 毫升。取部分热奶将可可粉和糖搅开，再把剩余牛奶倒入耐热杯搅匀。按同样的勺背动作铺奶油，不加冰、不加酒，也不使用调味利口酒；成品有可可苦香，不冒充标准爱尔兰咖啡。若怕太甜下次先少放一克糖。资料图是其他制作者的示范，不是本期实做。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国际调酒师协会：Irish Coffee 配方与浮奶油方法",
+          "url": "https://iba-world.com/iba-cocktail/irish-coffee/"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Preparing_Irish_Coffee.jpg",
+          "alt": "用勺背让冷奶油滑入爱尔兰咖啡",
+          "caption": "2022 年的勺背倒奶油操作照；图未修改，非本期实做。",
+          "credit": "Anke Klitzing / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Preparing_Irish_Coffee.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Irish_Coffee_layers.jpg",
+          "alt": "爱尔兰咖啡的深色咖啡层与浅色奶油层",
+          "caption": "2020 年的分层外观参考；图未修改，非本期实做。",
+          "credit": "Mannivu / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Irish_Coffee_layers.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
     }
   ]
 }
