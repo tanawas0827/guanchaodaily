@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-10T08:04:25.893521+08:00",
+  "attempted_at": "2026-12-10T08:04:48.039823+08:00",
   "engine": "chatgpt-scheduled-task",
   "columns": {
     "daily-news": {
@@ -21,8 +21,8 @@
       "error": null
     },
     "daily-chef": {
-      "state": "stale",
-      "last_content_at": "2026-12-09",
+      "state": "current",
+      "last_content_at": "2026-12-10",
       "expected_period": "2026-12-10",
       "error": null
     },
@@ -57,8 +57,8 @@
       "error": null
     },
     "daily-people": {
-      "state": "stale",
-      "last_content_at": "2026-12-09",
+      "state": "current",
+      "last_content_at": "2026-12-10",
       "expected_period": "2026-12-10",
       "error": null
     },
