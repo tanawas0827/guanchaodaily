@@ -770,6 +770,65 @@
           "license_url": "https://creativecommons.org/licenses/by/4.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "戴偏光墨镜看屏幕，一转就变黑，是屏幕坏了吗？",
+      "subtitle": "用一副眼镜和一块屏幕，分清偏光、普通染色与防紫外线。",
+      "intro": "在室外看手机导航，画面明明开着，戴上墨镜、把手机一横，却突然暗了；再转回来，画面又出现。先别急着判定屏幕故障。如果亮暗跟着镜片相对屏幕的角度有规律地变化，光的偏振就值得先检查。",
+      "sections": [
+        {
+          "heading": "原理：偏光镜不是把所有光一起变暗",
+          "paragraphs": [
+            "光向前传播时，电场可以沿着不同方向振动。线偏振片像一层有方向的筛子，让某一方向的分量比较容易通过。两片筛子方向对得齐，第一片放行的分量还能通过第二片；转到互相垂直时，理想情况下，第一片放行的分量会被第二片挡住。用筛子来想象有助理解，但镜片里并没有真靠一排小孔截住光。",
+            "许多液晶屏的出光经过偏振片。偏光墨镜相当于给这束光再加一道筛子，所以屏幕还在工作，你看到的光却少了。偏振方向、镜片轴向和屏幕内部结构都可能不同，不能规定所有屏幕都在横拿时变黑，也不能要求变成完全漆黑。"
+          ]
+        },
+        {
+          "heading": "日常用途：看水面和看屏幕为什么相反",
+          "paragraphs": [
+            "水面或光滑路面的反光常偏向某个振动方向。偏光镜能压低其中一部分，刺眼的白亮反光便可能减少；此时是你想挡的光被挡了。看某些屏幕时，恰好被挡掉的是你想看的画面。戴了偏光镜并不会消除所有类型的眩光。",
+            "别把偏光、深色和防紫外线当一回事：深色说的是可见光看起来多暗；偏光说的是对振动方向的选择；防紫外线是另一项性能。转屏变暗不能验证紫外线防护，也不宜把一次观察当成精密检测。"
+          ]
+        },
+        {
+          "heading": "一分钟观察：只改变相对角度",
+          "paragraphs": [
+            "室内坐稳，找一台正在显示白底文字的电脑或手机，保持屏幕、亮度和头的位置不变。拿一副标明偏光的眼镜，把镜片放在眼睛和屏幕之间，像转方向盘一样缓慢旋转镜架，记下大致在哪个角度最暗。再把镜架转回原角度，看看是否恢复。全程看屏幕，不要用太阳作光源。",
+            "如果有另一副标明普通染色的镜片，可以同样转一遍作对照。若一台屏幕效果不明显，不等于偏光镜失效；试着换现成的另一台液晶屏。实际使用时先转一点设备角度或取下眼镜对照；不戴镜也持续黑屏，就不要用偏振解释所有故障。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenStax 大学物理：偏振、反射与液晶显示",
+          "url": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization"
+        },
+        {
+          "label": "OpenStax 物理：重叠偏振镜片的观察",
+          "url": "https://openstax.org/books/physics/pages/15-2-the-behavior-of-electromagnetic-radiation"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/LCD_polarization.JPG",
+          "alt": "液晶显示器的出光偏振演示照片",
+          "caption": "LCD 偏振资料照片，2008 年摄；用于观察这一类屏幕，不代表所有显示面板。",
+          "credit": "Pieter Kuiper / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:LCD_polarization.JPG",
+          "license": "公有领域（作者声明）",
+          "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Poloriser-demo.jpg",
+          "alt": "偏振滤镜对玻璃反光的两种呈现对照",
+          "caption": "1995 年用相机偏光滤镜演示玻璃反光的资料照片；未改，和屏幕案例是两种应用。",
+          "credit": "Tchannon / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Poloriser-demo.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
     }
   ]
 }
