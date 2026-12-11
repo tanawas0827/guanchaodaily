@@ -1063,6 +1063,94 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "玛丽·安宁：一封信里的长脖子，怎么成为可核对的化石发现",
+      "subtitle": "从莱姆里杰斯的家庭生计、蛇颈龙草图和潮水险情，看清发掘、描述与署名的区别。",
+      "intro": "十九世纪前半叶，英格兰南部莱姆里杰斯的玛丽·安宁（1799—1847）靠寻找和出售化石生活。今天她常被称为古生物学先驱，但当时把一件标本从海崖带进学术会议，经过的是家人、采集者、顾客、绘图者、研究者和收藏机构。要看清她做了什么，最好的入口不是英雄传说，而是一封有日期、有图也有可追索馆藏记录的信。",
+      "sections": [
+        {
+          "heading": "鱼龙 · 哥哥先找到头，妹妹继续找身体",
+          "paragraphs": [
+            "伦敦自然史博物馆的档案把早期鱼龙的发现写成兄妹分工：约瑟夫先找到头骨，玛丽后来找到其余骨骼。同一件标本可以有人最先看见，有人完成其余发掘，再由其他人整理和发表；不必为了讲得痛快把工作揉成一个人的闪念。",
+            "父亲去世后，家人继续经营化石生意。把标本卖出去对这个家庭不是随手赚一点零花，而是收入的一部分。对当时的顾客来说，化石有时是收藏品；对研究者来说，它还可以提供比较不同生物的结构证据。两类需求都可能推动采集，却不是同一回事。"
+          ]
+        },
+        {
+          "heading": "蛇颈龙 · 能写出哪一部分还连着哪一部分",
+          "paragraphs": [
+            "1823年安宁在英格兰南岸找到一件完整、骨骼彼此仍相连的蛇颈龙标本。当时蛇颈龙类已经有人研究；这件发现的意义并非她给此前无人听说的类别取了名字，而是它给研究者增加了能查看骨头位置、比例和彼此关系的证据。威廉·科尼比尔随后完成相关的正式描述。",
+            "看图中安宁画出的长颈和躯干，可以暂时把故事放一边：见到这张画，你会注意头和躯干相隔多远，还是先看骨头的排列是否连续？一封信能让不在海边的人了解发现，但手绘线条不等于实际骨骼，判断仍要与标本和别的观察对照。"
+          ]
+        },
+        {
+          "heading": "两则日常细节，都留下了书信",
+          "paragraphs": [
+            "地质学会保存的1829年写给夏洛特·默奇森的信里，安宁回忆有一次专心取出蛇颈龙的一部分，没有留意潮水迅速上涨，自己与请来帮忙的人都险些遇险。由这封信能知道的是她怎样向朋友讲起经历，不能据此鼓励别人模仿。如今海边出行要遵守现场管理，不把传记当采集指南。",
+            "同一档案页面还转述她另一封信里写到的事：狗在崖壁塌落时死去，她就在附近。收藏中的肖像画把她和狗一起画在海崖前，但肖像不是真实的一刻被相机拍下来，也不能从画里看出这件意外的经过。一份文字和一幅画，各能回答的事情不同。"
+          ]
+        },
+        {
+          "heading": "认识她的贡献，也保留时代的限制",
+          "paragraphs": [
+            "安宁当然不只是把石头卖给别人，她还观察、鉴别和绘图；但她无法像同行男性一样获得相同的学会资格，研究论文也不总把采集者清楚写出来。反过来，认为只要一个人足够厉害就能独立完成全部后续描述，也会让工作链条消失。博物馆目录与书信让读者今天能把发掘、鉴别、正式描述、入藏分开核对。",
+            "在展厅里还能追问一层：作者引用的是当年写下的原件、后人整理的书信，还是从另一本传记转述的片段？时代久远并不等于只能听传说；知道馆方保存了什么，至少能让我们说明哪些细节来自当事人自述，哪些只是今天读者的推测。"
+          ]
+        },
+        {
+          "heading": "聊天开场与思考题",
+          "paragraphs": [
+            "可以问：「展柜下只能写一行字，你会先写发现人、描述人，还是标本从哪里来？」答案没有必要二选一；如果有空间重做标签，试着让三者都有位置。再想一步：如果另一件标本只找到散落的骨头，要补上哪类证据，你才会接受它们来自同一个动物？"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "伦敦自然史博物馆档案：生平、家庭生意及兄妹发掘",
+          "url": "https://www.nhm.ac.uk/CalmView/Record.aspx?id=PX685&src=CalmView.Persons"
+        },
+        {
+          "label": "伦敦自然史博物馆：安宁所发现标本与完整蛇颈龙",
+          "url": "https://www.nhm.ac.uk/discover/mary-anning-fossils.html"
+        },
+        {
+          "label": "英国地质调查局：安宁与科尼比尔对标本的不同贡献",
+          "url": "https://www.bgs.ac.uk/news/mary-anning-a-remarkable-fossil-collector/"
+        },
+        {
+          "label": "伦敦地质学会：安宁写给夏洛特·默奇森的信及注释",
+          "url": "https://www.geolsoc.org.uk/the-library/online-exhibitions/mary-anning-and-the-geological-society/geologising-with-mary-anning/letter-from-mary-anning/"
+        },
+        {
+          "label": "Wellcome Collection：安宁关于蛇颈龙发现的手写信",
+          "url": "https://wellcomecollection.org/works/cezbevj4"
+        },
+        {
+          "label": "伦敦自然史博物馆：安宁与当时的地质学会",
+          "url": "https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Mary_Anning_painting.jpg/960px-Mary_Anning_painting.jpg",
+          "alt": "玛丽·安宁与狗站在海崖前的肖像画",
+          "caption": "1842年前的肖像版本，伦敦自然史博物馆藏；为艺术形象，不是照片。按比例缩小，未裁改。",
+          "credit": "作者存疑 / Natural History Museum / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Mary_Anning_painting.jpg",
+          "license": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Mary_Anning_Plesiosaurus.jpg/960px-Mary_Anning_Plesiosaurus.jpg",
+          "alt": "玛丽·安宁的书信及蛇颈龙草图",
+          "caption": "1823年12月26日安宁手写书信，带蛇颈龙骨骼草图。是文献复制图，不是标本照片，按比例缩小，未裁改。",
+          "credit": "Mary Anning / Wellcome Collection / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Mary_Anning_Plesiosaurus.jpg",
+          "license": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+        }
+      ]
     }
   ]
 }
