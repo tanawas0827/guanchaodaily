@@ -1018,6 +1018,85 @@
           "url": "https://www.visittallinn.ee/eng/visitor/plan/transport/arrival"
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "巴西伊瓜苏瀑布：先从对岸读全景，再决定要不要走进水雾",
+      "subtitle": "以巴西侧经典步道为核心，把跨境、门票和天气分开安排。",
+      "region": "南美洲 · 巴西 · 巴拉那州伊瓜苏市",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Iguazu_Falls_Brazilian_Side.jpg",
+      "image_alt": "从巴西侧观景点看伊瓜苏瀑布群",
+      "image_credit": "Sky shark 0 · CC BY-SA 4.0",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Iguazu_Falls_Brazilian_Side.jpg",
+      "intro": "从巴西一侧望出去，不是一条白水从悬崖落下，而是许多水帘在一段弯曲的崖壁上接力。第一次来，不妨用半天读懂这条崖线，再决定要不要给阿根廷一侧另外留一天。本文以巴西侧为主，行程为编辑建议，照片是资料照。",
+      "sections": [
+        {
+          "heading": "先把两个入口分开",
+          "paragraphs": [
+            "伊瓜苏瀑布在巴西、阿根廷交界一带。联合国教科文组织分别列有巴西的 Iguaçu National Park 和阿根廷的 Iguazu National Park。看地图时，先把酒店、巴西侧访客中心和阿根廷侧入口各存一个点；搜索结果里的两个公园名字很像，车、入口和门票却不能混为一谈。",
+            "如果只有一天，先做巴西侧单边计划，把另一侧当作另一天的可选项。真的打算过境，再按本人证件和具体交通方式核对官方入境规定、返程运力和时间，不能按地图直线距离估计需要多久。"
+          ]
+        },
+        {
+          "heading": "半天路线：从远到近，不从终点倒着赶",
+          "paragraphs": [
+            "抵达巴西侧访客中心后，按园方指示换乘园内巴士。官方介绍的经典瀑布步道约 1.5 公里；这不是从市区或游客中心全程徒步的距离。一路有不同的观景角度，建议在最先看见开阔水帘时停一次，在靠近水雾处再停一次，两次看到的重点不同。",
+            "终段栈道和魔鬼咽喉方向是视线的重点，不必把走到最湿处当成打卡任务。遇大风、关闭或视线很差时，把已经开放的较远观景点作为收尾。对台阶、防滑或步行距离有要求的人，出发前向园方确认路线和替代入口，不要从缩略地图推断无障碍。"
+          ]
+        },
+        {
+          "heading": "季节不只看温度：当天先查什么",
+          "paragraphs": [
+            "南半球的十二月进入较暖的季节，安排上可以准备透气外层和防雨层；哪一天会下雨、水量多少、栈道是否开放，都不是月份能保证的。包里留一个可封口的袋子给手机或证件，鞋底要适合湿地，拍照时先站稳再举设备。",
+            "园区也是大西洋森林保护地，不只是一排观景平台。观察野生动物时保持距离、不喂食，不为拍照越过栏杆。把瀑布、水雾和林缘放在同一张图里，比只拍一张白水特写更能说明这里的地形。"
+          ]
+        },
+        {
+          "heading": "预算和往返：先做不加项目的版本",
+          "paragraphs": [
+            "先把市区往返、指定日期门票、餐饮和雨具列成基本预算，额外活动单列，不用拿别人的总价当报价。园方常见问题列出从市区 TTU 出发的 120 路入口信息；订行程当天查是否调整，并为返程排队留时间。市区公交和园内巴士是不同段，地图上分别标出来。",
+            "一个简单的出发清单：确认日期和入口、再看票种与交通、最后看天气和步道公告。如果不出门，也可以把资料照片放大，分别找出崖线、白水和站人的平台，试着解释为什么拍摄位置一变，同一片瀑布看起来就像变了一组。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "巴西侧园方：经典步道与参观路线",
+          "url": "https://cataratasdoiguacu.com.br/o-passeio/"
+        },
+        {
+          "label": "巴西侧园方：入园、门票与交通常见问题",
+          "url": "https://cataratasdoiguacu.com.br/ajuda-e-cuidados/informacoes-gerais/"
+        },
+        {
+          "label": "联合国教科文组织：巴西伊瓜苏国家公园",
+          "url": "https://whc.unesco.org/en/list/355/"
+        },
+        {
+          "label": "联合国教科文组织：阿根廷伊瓜苏国家公园",
+          "url": "https://whc.unesco.org/en/list/303/"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Iguazu_Falls_Brazilian_Side.jpg",
+          "alt": "从巴西一侧拍摄的瀑布群",
+          "caption": "巴西侧观景资料照，2017 年 8 月；未裁改，不代表当天水情。",
+          "credit": "Sky shark 0 / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Iguazu_Falls_Brazilian_Side.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/IG_-_Waterfall_trail_on_the_Brazilian_side_of_Iguazu_Falls%2C_2023.jpg",
+          "alt": "伊瓜苏瀑布巴西侧的步行栈道与水雾",
+          "caption": "巴西侧步道，2023 年 8 月资料照片；未裁改，不作为开放状态凭证。",
+          "credit": "Josep M. Gracia / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:IG_-_Waterfall_trail_on_the_Brazilian_side_of_Iguazu_Falls,_2023.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
     }
   ]
 }
