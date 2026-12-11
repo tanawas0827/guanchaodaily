@@ -790,6 +790,67 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "无酒精菠萝姜汁嗨棒：把辛香与气泡分开调",
+      "subtitle": "先调好菠萝和姜，再加冰镇气泡水；不必用酒做基底。",
+      "intro": "上一期是热的爱尔兰咖啡。这次换成无酒精气泡长饮，用菠萝汁作主体，少量姜水托住尾味。这是家庭原创配比，称嗨棒是指采用高球杯和长饮的做法，不是经典鸡尾酒的固定配方。",
+      "sections": [
+        {
+          "heading": "材料与杯具",
+          "paragraphs": [
+            "单杯用冷藏巴氏杀菌无糖菠萝汁七十毫升、姜水二十毫升、青柠汁五毫升、冰镇无糖气泡水八十毫升、饮用水制成的冰块八十克。另用鲜姜六克、饮用水八十毫升煮姜水，取其中二十毫升。准备小锅、筛网、量杯、夹冰器、长匙和一个约三百五十毫升的高球杯。",
+            "买果汁时看配料表和冷藏指示，不把名称相近的甜味果汁饮料照作这个比例。FDA 提醒未经杀菌处理的果汁可能带有致病细菌；本配方默认用巴氏杀菌商品汁。杯内不加调酒苦精或发酵姜饮，避免误把带酒精的配料当成无酒精。"
+          ]
+        },
+        {
+          "heading": "先做不会冒泡的部分",
+          "paragraphs": [
+            "姜洗净切片，放进八十毫升饮用水里，大火煮开后转小火约四分钟，滤出，放凉后再量二十毫升。姜水浓度看姜片厚薄和火力，不用追求每次煮完剩下一样多。菠萝汁、青柠汁与姜水先混匀，可在放冰前尝一小口：应当先尝到果酸，随后才有一点姜辛。",
+            "在高球杯里夹入冰块，倒混合好的菠萝底，最后沿杯壁加气泡水。长匙从杯底往上一提就停，不把汽水放入密闭摇壶。想让气泡撑久一点，可先把果汁和水冷藏，把热姜水降温后再用；热液不仅会让冰迅速融掉，也不适合倒进普通冷饮玻璃杯。"
+          ]
+        },
+        {
+          "heading": "太辣、太甜或没有气",
+          "paragraphs": [
+            "觉得辣时，下次把姜水从二十毫升减到十毫升，补十毫升饮用水，先别同时改果汁量。用同一批姜水对比，才看得出减少的是姜味，而不是恰好换了一块较淡的姜。觉得太甜，先核对菠萝汁是否含额外糖；不靠加很多青柠把甜味变成甜酸都重。",
+            "如果第一口就没气，先检验瓶里汽水是否已经放平，再检查是不是倒得又急又高。若刚开始不错、放一会儿才淡，多半要观察融冰，不必先加糖。可从同一杯初调的菠萝底取两份，每份三十毫升，只给其中一份额外加十五毫升冷水，体验额外稀释；这个数字是对照量，不是实际融冰估计。"
+          ]
+        },
+        {
+          "heading": "独立替代｜不加姜、不加气泡",
+          "paragraphs": [
+            "巴氏杀菌菠萝汁六十毫升、冷饮用水一百二十毫升、青柠汁四毫升，直接在容量约二百五十毫升的冷杯里搅匀。无酒精、不需要冰，喝起来更轻、尾味没有姜辣；若想更凉，先把水和果汁冷藏。照片分别是菠萝汁和鲜姜原料资料，不是本期实做。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "FDA：果汁巴氏杀菌和购买标签提示",
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-juice-safety"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Pineapple_juice_in_glass.jpg",
+          "alt": "一杯未经混调的菠萝汁",
+          "caption": "2025 年菠萝汁原料参考照；未改动，非本期饮品。",
+          "credit": "B722N / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Pineapple_juice_in_glass.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Fresh_ginger_rhizome_01.jpg/1280px-Fresh_ginger_rhizome_01.jpg",
+          "alt": "用于煮姜水的鲜姜外观",
+          "caption": "2025 年鲜姜原料资料照；仅缩放。",
+          "credit": "Friday musa / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Fresh_ginger_rhizome_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
     }
   ]
 }
