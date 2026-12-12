@@ -829,6 +829,65 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "冬天碰门把手为什么会被电一下？电荷大多不是从门里来的",
+      "subtitle": "从鞋底、地毯和一声轻啪，认清静电是怎样积累和释放的。",
+      "intro": "走过一段地毯，伸手开门，还没碰实就听见轻轻一声啪。换条路回来，再摸同一个把手，可能什么也没发生。门没换，手也没换；真正改变的，是你一路上带过来的电荷。",
+      "sections": [
+        {
+          "heading": "先积起来：摩擦没有凭空造电",
+          "paragraphs": [
+            "两种材料接触后分开，可能有一部分电子从一边转到另一边。一边电子稍多，另一边电子稍少，总电荷没有凭空增加。鞋底反复接触地毯，给了这种转移许多机会。究竟哪边得电子、能积多少，取决于材料与条件，不是所有鞋和地毯都一样。",
+            "如果材料和周围条件不容易让电荷流走，身体就可能暂时带有与周围不同的电势。干燥环境下，某些表面的电荷较不易沿表面泄散。这也是为什么室内干燥时，脱毛衣听到噼啪声或头发贴在塑料椅背上并不稀奇。冬天只是常见场景，不是静电只能冬天发生。"
+          ]
+        },
+        {
+          "heading": "再放出来：门把手提供了路径",
+          "paragraphs": [
+            "金属是导体，电荷能较容易重新分布。手和把手隔得很近时，两者之间的电场若足够强，原本不易导电的一小段空气会短暂导电，形成很快的放电；手指可能有刺感，也可能听见声音。金属并非凭空给你造了一份新电荷。",
+            "如果你刚释放了一部分电荷，又没走动或摩擦，立即再靠近同一个把手往往不会有同样反应。这个观察比「看到金属就一定有电」更能解释实际发生的事。不过，插座、通电设备和疑似漏电的外壳不属于这个解释；不要靠反复触摸来分辨。"
+          ]
+        },
+        {
+          "heading": "不用挨电也能观察：看碎纸动不动",
+          "paragraphs": [
+            "剪几片小纸屑放在干桌上。先把普通塑料梳子悬在纸屑上方，确认没碰到纸；再用干布擦几下梳子，以差不多的位置和距离靠近，观察纸屑是否更容易被吸起。只比较同一把梳子擦拭前后，不试插座，也不用电源。",
+            "纸屑起初可以整体不带电。梳子带的电荷让纸屑内部正负电荷的分布略有偏移，近侧的吸引可能比远侧的排斥大，于是纸被拉过来。没吸起来也不是推翻原理：换一种干燥材料、减小距离，或记录当天条件，再比较，别凭一次结果断言。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenStax 物理：电荷守恒、摩擦与接触传递",
+          "url": "https://openstax.org/books/physics/pages/18-1-electrical-charges-conservation-of-charge-and-transfer-of-charge"
+        },
+        {
+          "label": "OpenStax 大学物理：静电与门把手",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/5-1-electric-charge"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Attractive-electric-force-between-hair-and-balloon.jpg",
+          "alt": "气球靠近头发时，头发被吸起",
+          "caption": "2020 年气球与头发相吸的演示资料照；未裁改，不是门把手放电的现场。",
+          "credit": "MikeRun / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Attractive-electric-force-between-hair-and-balloon.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Electricit%C3%A9_statique_cheveux.jpg",
+          "alt": "头发靠近塑料椅时出现的静电现象",
+          "caption": "2015 年头发和塑料椅之间的静电资料照；未裁改。",
+          "credit": "Christophe.Finot / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Electricit%C3%A9_statique_cheveux.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
     }
   ]
 }
