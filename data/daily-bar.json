@@ -851,6 +851,71 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "零酒精黑啤的泡沫：倒完先等，不加冰",
+      "subtitle": "用一款标示 0.0% 的世涛练习啤酒侍饮，不把泡沫高度当作酒精指标。",
+      "intro": "上一期是气泡长饮，今天换成啤酒侍饮练习，示例用品牌标示为零酒精的 Guinness 0.0。重点不在调配，而在看清深色液体怎样与浅色泡沫分开。玻璃杯只是用来观察，不是衡量酒精含量的仪器。",
+      "sections": [
+        {
+          "heading": "先看标签，再选杯子",
+          "paragraphs": [
+            "品牌官网把 Guinness 0.0 与有酒精的 Draught 分开列出；按官方网站，此款标示 0% 酒精。选杯前先看手中包装是否确实写 0.0%，不要只凭颜色或品牌名判断。品牌资料称它用大麦、啤酒花、水和酵母，酿后通过冷过滤去除酒精；这是厂商对产品工艺的说明，不是家庭自制方法。大麦配料对需要避麸质的人尤其值得留意。",
+            "一次选择三百三十毫升的教学分量。用至少四百五十毫升的干净透明啤酒杯、厨房计时器和量杯（首次可用清水提前标出体积线，之后倒空、擦干杯）。包装容量不同不必硬倒满，不加水、不加冰，温度按实物包装建议。洗过的杯子要冲净，不留洗涤剂，也别用带裂纹的杯子。"
+          ]
+        },
+        {
+          "heading": "只做一杯，观察三个时刻",
+          "paragraphs": [
+            "先把杯轻轻倾斜，让饮料沿杯壁倒入；液面上升后慢慢扶正，在杯口留出泡沫位置。不必把酒吧生啤两段式步骤当成这款包装的固定要求，先以罐身说明为准。不要提前摇罐。如果泡沫已经快到杯口，停一下，放稳杯而不是硬把剩下的倒进去。",
+            "倒完记零秒，分别在半分钟和两分钟看杯壁，记录颜色、泡沫边界和泡层厚度。倒完暂时颜色不均，不必立刻拿匙搅。泡沉稳后喝一小口，留意先接触泡沫还是先碰到液体。品牌把风味描述为有烘烤感、咖啡和可可联想；这些词描述风味，不等于另加了咖啡或巧克力。"
+          ]
+        },
+        {
+          "heading": "泡沫不如预期，调哪里",
+          "paragraphs": [
+            "泡冲得很高时，下一次先改倒的速度，维持同一种杯和同样起始温度；不要同时换不同饮料。泡很薄，先检查杯内是否有油或洗涤剂残留，也核对是不是换了另一种包装。希望更冷就提前冷藏，别在杯里加冰：冰会改变入口浓度，融水也会干扰对比。",
+            "资料图若是有酒精的另一款世涛，只展示暗色酒液和浅色泡沫的位置，不是本期所用的零酒精品。若自行改用有酒精啤酒，仅限成年人，饮酒不驾驶；不必为了做对照加喝一杯。"
+          ]
+        },
+        {
+          "heading": "独立替代｜不使用啤酒的冷路易波士",
+          "paragraphs": [
+            "用原味路易波士干叶二克、热水二百二十毫升、冷饮用水三十毫升。耐热壶中按包装推荐水温浸约四分钟，滤出放凉，再兑冷水倒入透明杯。无需冰，也不添加啤酒、酒精或香精。这杯没有世涛的奶油状泡层，练习的是在透明杯里辨认颜色和烘烤样的香气，不把两种饮品说成等价。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Guinness：0.0 的工艺与产品风味说明",
+          "url": "https://www.guinness.com/en/beers/guinness-zero"
+        },
+        {
+          "label": "Guinness：常见问题中的酒精度标示",
+          "url": "https://www.guinness.com/en-us/frequently-asked-questions"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Ein_Glas_Guinness.jpg/1280px-Ein_Glas_Guinness.jpg",
+          "alt": "浅色泡沫位于深色世涛上方的实拍资料",
+          "caption": "2013 年普通 Guinness 世涛泡沫资料照，非本期 0.0 样杯；仅缩放。",
+          "credit": "CherryX / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Ein_Glas_Guinness.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Rooibos_tea_in_a_glass_with_dry_rooibos.jpg",
+          "alt": "杯装路易波士饮与干叶",
+          "caption": "2010 年路易波士原料及冲泡颜色参考，未修改，非本期实做。",
+          "credit": "Żółwiciel / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Rooibos_tea_in_a_glass_with_dry_rooibos.jpg",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ]
     }
   ]
 }
