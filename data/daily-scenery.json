@@ -1097,6 +1097,81 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "韩国济州岛东岸：不等日出，也能看懂城山日出峰",
+      "subtitle": "先走城山入口，再从广峙其海边回望；给冬天做一份不登顶的备选路线。",
+      "region": "亚洲 · 韩国 · 济州特别自治道西归浦市城山一带",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Jeju_-_Seongsan_Ilchulbong.jpg",
+      "image_alt": "济州岛海岸与城山日出峰",
+      "image_credit": "Asaf Zebulon · CC BY-SA 3.0",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Jeju_-_Seongsan_Ilchulbong.jpg",
+      "intro": "城山日出峰的名字很容易把行程变成一件事：天不亮就去等太阳。其实更有意思的是把它从两个距离看一遍：近处看崖壁和坡面，远处在广峙其海边看它如何从海岸突出来。日出不是必选项，本期路线是编辑建议，照片并非实况。",
+      "sections": [
+        {
+          "heading": "这座山为什么紧贴海边？",
+          "paragraphs": [
+            "联合国教科文组织把城山日出峰与汉拿山、熔岩洞系统一起列入济州火山岛和熔岩洞遗产。城山日出峰是凝灰岩锥，可理解为火山活动与水相遇后，喷出的碎屑在出口周围积成一道环状地形。它不是整个遗产区，也不要把同一张门票想成三个遗产点的通票。",
+            "到场先不要急着上台阶。站在允许停留的地方，看看一侧轮廓如何抬高，另一侧怎样接回较平的陆地，再去看介绍牌。山顶视线和海面高度一起提供了线索，一张从低处拍的照片有时比登顶照更能说明它的位置。"
+          ]
+        },
+        {
+          "heading": "一个白天只放两站",
+          "paragraphs": [
+            "第一站选城山日出峰入口。先看当天通告，体力、开放状况和风力都合适再走开放登顶步道。若取消登顶，把入口附近可以安全停留的观景处留作第一站，不要为追回行程另找未经确认的小道。各段开放、最后入场和票种以当天公告为准。",
+            "第二站是广峙其海边，从获准通行的岸上回望山体，看看前景的黑色岸石如何让远处山形更清楚。韩国旅游发展局也把这里标作济州偶来小路第 1 线结束、2 线开始的位置，可以用来认识休闲步行路线，不必当天走完任何一线。"
+          ]
+        },
+        {
+          "heading": "冬季看海：先看风，再看照片",
+          "paragraphs": [
+            "冬天在开阔岸线停留，穿能挡风的外层，并预留一段进室内或提前返程的时间。潮位和海况会改变可见的岩石。即使攻略展示了退潮照片，也不代表眼下可以下到湿滑礁面，更不要在涨潮时试图沿低处抄近路。",
+            "观察是这条路线最省力的部分：近处看石头颜色和纹理，远处看整个轮廓。拍一张交代岸、水、山的照片，再拍一张说明尺度的局部图；不跨围栏，也不采岩石当纪念。"
+          ]
+        },
+        {
+          "heading": "交通与预算：先给回程留余量",
+          "paragraphs": [
+            "济州官方旅游介绍可用来识别线路和站名，其中给过 201 路作为前往城山东岸的例子。真正出门前记下酒店、两处站牌和回程方向，查当前车辆、末班与步行段，不把机场、济州市客运站、城山入口和海滩站看成同一站。",
+            "把往返车费、园区当日票、餐饮和一笔备用交通划开，不写未经核验的固定总价。若班次衔接太紧，就选一站多待，另一站留待下次。出发前三问：今天开放哪段、现场是否适合停留、几点必须上返程车？记下这三件事，才算排好。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "联合国教科文组织：济州火山岛和熔岩洞",
+          "url": "https://whc.unesco.org/en/list/1264/"
+        },
+        {
+          "label": "济州官方旅游：东岸公交与城山路线",
+          "url": "https://www.visitjeju.net/en/detail/view?contentsid=CNTS_000000000021110"
+        },
+        {
+          "label": "韩国旅游发展局：广峙其海边",
+          "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=222094"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/Jeju_-_Seongsan_Ilchulbong.jpg",
+          "alt": "济州岛城山日出峰与周围海岸",
+          "caption": "城山日出峰资料照片；未裁改，维基共享资源文件于 2018 年上传，不代表当日海况。",
+          "credit": "Asaf Zebulon / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Jeju_-_Seongsan_Ilchulbong.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/Seongsan_Ilchulbong_from_the_ocean.jpg",
+          "alt": "从海面一侧看城山日出峰的陡壁",
+          "caption": "从海上方向看到的城山日出峰侧壁，2007 年 8 月资料照；未裁改，不是本期步行路线的视角。",
+          "credit": "Yoo Chung / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Seongsan_Ilchulbong_from_the_ocean.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
     }
   ]
 }
