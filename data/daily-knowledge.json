@@ -888,6 +888,69 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "title": "铅笔的 2B 为什么通常比 2H 更黑？不只是因为你更用力",
+      "subtitle": "先看笔芯配方，再用两排线把硬度、纸纹和手劲分开。",
+      "intro": "把两支一样粗的木杆铅笔放在桌上，一支写着 2H，一支写着 2B。用近似的力气在同一张纸上划过去，2B 通常留下更深的灰，2H 的线则较浅。但只凭一条深线，反过来猜它一定是 2B，就不可靠。笔芯写上纸的过程，比笔杆上的两个字符多了几个变量。",
+      "sections": [
+        {
+          "heading": "笔芯不是铅，黑色来自什么？",
+          "paragraphs": [
+            "普通黑色石墨铅笔常用石墨与黏土制作笔芯。石墨是碳的一种形态，能作为绘画材料；这里的“铅”是沿用的名称，不是说笔芯靠金属铅来显色。纽约现代艺术博物馆介绍，常见做法包括把石墨和黏土混合料挤成细条，再烧制。不同产品也可能采用额外添加物，不能把一张简单的比例图当作所有笔芯的配方。",
+            "笔尖擦过纸面时，笔芯材料会有一部分留在纸上。辉柏嘉给出的解释是，石墨和黏土的混合比例决定笔芯的硬度等级。在常见的石墨笔体系里，偏 H 的芯通常较硬、线迹较浅，偏 B 的通常较软，容易留下较深的痕迹。可以把 HB 看成常见的中间参照；同一系列内，2H 比 H 偏硬，2B 比 B 偏软。"
+          ]
+        },
+        {
+          "heading": "为什么换了纸，深浅顺序不一定一眼就能看出？",
+          "paragraphs": [
+            "实际看到的是纸上的痕迹，不是笔芯硬度本身。尖尖的笔头以较小的接触面积落纸，写出的线窄；磨圆后的笔头接触面积更大，用侧面涂时又不一样。纸纹也会把深浅拆成颗粒：粗一点的纸，在轻涂时可能留下浅色空隙；重复涂过几次，原来的空隙才慢慢变少。同一支铅笔，改变压力、角度或来回次数，就能做出几级不同的灰。",
+            "所以，2B 不等于固定的黑色数值。把同一系列的 2H、HB、2B 放在一起比，更容易分辨笔芯等级带来的差异；跨品牌只看字母和数字，不必预期颜色完全相同。要选日常写字用的笔，还可以看纸背是否有压痕、翻页后是否蹭脏，以及自己用多大力就能看清。"
+          ]
+        },
+        {
+          "heading": "动手画两排线，十秒看见两个变量",
+          "paragraphs": [
+            "第一排：找同一张纸的空白角落，把两支笔削到相近的程度，每支各画三条长度相近的线。尽量握在相同位置、保持类似角度和速度，只比较哪支更容易画出深色。没有三种等级也不要紧，手边有哪两支就比哪两支。",
+            "第二排：只用刚才的 HB，分别以轻、中、偏重的力气各画一条，不要压到划破纸。最后把两排放在一起问：第一排改的是哪一项，第二排又改的是什么？能说出一个是笔芯、一个是压力，就明白了为什么看到一条很黑的线，还不能直接认定它来自软笔芯。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "纽约现代艺术博物馆：绘画材料词条 Pencil",
+          "url": "https://www.moma.org/collection/terms/?filter=P"
+        },
+        {
+          "label": "辉柏嘉：制笔工艺、石墨与黏土和硬度等级",
+          "url": "https://www.faber-castell.com/service/frequently-asked-questions/faq-pens-and-pencils"
+        },
+        {
+          "label": "美国国际贸易委员会：木杆铅笔笔芯成分资料",
+          "url": "https://www.usitc.gov/publications/701_731/pub2816.pdf"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/PencilGradingChart.png",
+          "alt": "从 9B 到 9H 的不同等级铅笔涂色样本",
+          "caption": "2008 年上传的等级示例；不是通用校准色卡。",
+          "credit": "Untitledmind72 / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:PencilGradingChart.png",
+          "license": "作者释放至公有领域",
+          "license_url": "https://commons.wikimedia.org/wiki/File:PencilGradingChart.png#Licensing"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/The_graphite_core.jpg",
+          "alt": "削尖的木杆石墨铅笔笔尖，中央露出笔芯",
+          "caption": "笔尖资料照片，展示木杆与笔芯；不用于判断笔芯等级。",
+          "credit": "Kiran Vati K / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:The_graphite_core.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
     }
   ]
 }
