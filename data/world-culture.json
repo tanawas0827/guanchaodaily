@@ -60,6 +60,69 @@
           "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "culture": "格鲁吉亚多声部歌唱",
+      "title": "格鲁吉亚多声部歌唱：两个人在空中交谈，谁在下面托住歌声？",
+      "subtitle": "世界文化 · 第 2 期 · 格鲁吉亚",
+      "intro": "听格鲁吉亚东部卡赫季的一类民歌时，可以先不管歌词。试着只听最低的一层：上方一句刚落下，另一句就从旁边绕出来，底下那条长音却还在。它不像鼓点在数拍，而像一块不急着挪动的地板，让上面两个声部有空间走出不同的路线。",
+      "sections": [
+        {
+          "heading": "先听低声，再听两条歌线",
+          "paragraphs": [
+            "多声部并不只是许多人一起唱。当大家唱的始终是同一条旋律，人数虽多，却没有这里要听的那几层。联合国教科文组织把格鲁吉亚东部卡赫季常见的一种做法形容为：在低音背景之上展开多声部对话。耳朵可以把它拆成“托住”和“交谈”两件事。低声形成参照，上方声部则有起伏和转折；不必懂乐谱，也能慢慢把它们分开。",
+            "卡赫季研究资料把《Chakrulo》列入当地曲目。可以打开教科文组织名录页的介绍视频，先挑一小段听两次：第一遍跟住最低声，听它在上面旋律变化时有没有继续；第二遍挑一条较高的歌线，注意另一条什么时候加入、两条声音何时又碰在一起。遇到换气和换句，稳住底色并不是要人一直憋着唱。"
+          ]
+        },
+        {
+          "heading": "同叫多声部，换一个地方，耳朵要找的东西会变",
+          "paragraphs": [
+            "教科文组织还用另外两种做法说明地区差别：斯瓦涅季常见较复杂的声部织在一起；西部有三条彼此对比、部分即兴的声部。把这段分类当作第一次聆听的地图，不要把它当成每座村子只会唱一种的规定。格鲁吉亚传统多声部研究中心对各地曲目还区分了对唱、轮唱、独唱等不同的演唱方式。听见某一首不是低声一直撑住，也不表示它唱错了。",
+            "这些歌不只活在音乐厅里。教科文组织的保护项目提到劳动、节庆等原有场合，也记下过在各地设立面向年轻人的民歌中心。学习高低声部是一回事，知道什么时候加入、听见同伴怎样收尾，又是另一回事。同一首歌换到舞台上可以被更多人听见，但原有场合里的参与关系，并不会自动跟着搬到台上。"
+          ]
+        },
+        {
+          "heading": "一条录音如何留下，又如何走远",
+          "paragraphs": [
+            "第比利斯国立音乐学院的研究中心整理过 1952 年在卡赫季地区采集的录音，2003 年将其中的材料制成唱片。整理者还走访原来的地区，从演唱者后人那里补充资料，但仍有一些信息无法找全。老录音能保留声音，未必同时保留谁在场、为什么唱、这句应该由谁接；这也是地方记忆不能只靠一份音频来替代的地方。",
+            "1977 年发射的两艘旅行者号各带一张金唱片。美国宇航局的清单上，《Chakrulo》以另一种拼写 Tchakrulo 收录，全长 2 分 18 秒。它因此有了一个远离原来场合的听众入口。但想认识这门传统，不一定非从太空开始。下次听到两个高声同时往不同方向走，试试把注意力放回下面：你可能会第一次听清，一首歌最忙的地方和最稳的地方，原来可以同时发生。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "联合国教科文组织：格鲁吉亚多声部歌唱（含介绍视频）",
+          "url": "https://ich.unesco.org/en/RL/georgian-polyphonic-singing-00008"
+        },
+        {
+          "label": "联合国教科文组织：格鲁吉亚传统多声部保护项目",
+          "url": "https://ich.unesco.org/en/projects/safeguarding-and-promotion-of-georgian-traditional-polyphony-00005"
+        },
+        {
+          "label": "第比利斯国立音乐学院传统多声部研究中心：地区风格与代表曲目",
+          "url": "https://polyphony.ge/en/georgia/georgian-traditional-music/dialects/"
+        },
+        {
+          "label": "第比利斯国立音乐学院传统多声部研究中心：1952 年卡赫季录音档案",
+          "url": "https://polyphony.ge/en/audio-recording-of-the-expedition-in-kakheti-1952/"
+        },
+        {
+          "label": "美国宇航局：旅行者号金唱片曲目表",
+          "url": "https://science.nasa.gov/mission/voyager/golden-record-contents/sounds/"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Folk_Music_Georgian_Republic_Style.jpg/960px-Folk_Music_Georgian_Republic_Style.jpg",
+          "alt": "格鲁吉亚卡赫季锡格纳吉镇为访客演出的民间音乐家",
+          "caption": "2018 年在卡赫季锡格纳吉镇拍摄的民间音乐演出资料照，并非《Chakrulo》录音现场。",
+          "credit": "AjarnRichard / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Folk_Music_Georgian_Republic_Style.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
     }
   ]
 }
