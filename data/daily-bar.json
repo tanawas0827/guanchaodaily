@@ -916,6 +916,67 @@
           "license_url": "https://creativecommons.org/licenses/by/3.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "title": "经典 Daiquiri：为什么细糖要在加冰前搅开？",
+      "subtitle": "一杯三种原料，练习先溶糖，再用冰摇匀并滤出。",
+      "intro": "前两期看的是冰、汽水和泡沫，这次改练摇壶。经典 Daiquiri 不是大杯碎冰果泥；按国际调酒师协会的配方，三种原料摇冷后滤进冷杯，不把摇壶里的冰一起倒进去。含酒精版本仅供成年人，饮酒不驾驶；不喝酒可直接练文末青柠饮。",
+      "sections": [
+        {
+          "heading": "一份标准配方和家用量具",
+          "paragraphs": [
+            "国际调酒师协会（IBA）列出的配方是白色古巴朗姆酒六十毫升、鲜青柠汁二十毫升、超细糖两吧匙，不要求装饰。吧匙尺寸并不统一；保留协会的匙数，使用同一把吧匙记录，不把一个随手称出的克数冒充标准。另准备摇壶、量酒器、吧匙、滤冰器、一个约一百五十毫升的鸡尾酒杯，以及约一百克完整饮用水冰块。这是家庭练习的冰量，不是协会固定规格。",
+            "杯可以提早冷藏，容量够装入未经融冰稀释的八十毫升液体并留余量。把青柠在流水下洗净，挤出后去籽。要比较两次结果，最好用同一批果汁并在量杯里读刻度，不用半只水果充当固定的二十毫升。"
+          ]
+        },
+        {
+          "heading": "先溶糖，再加冰",
+          "paragraphs": [
+            "朗姆酒、青柠汁和细糖先进入摇壶，吧匙贴底搅匀到看不见明显颗粒，再加冰。把壶口按装置说明扣好，第一轮可短摇约八至十秒，作为操作起点而不是标准时间。开壶时杯身放稳、开口朝远离人的方向，将液体滤入冷杯。不要把汽水加入封闭摇壶，也不要打到摇壶内部完全没有冰才停。",
+            "一部分冰在摇晃时融进酒液，负责稀释；加冰前已经溶掉的糖，负责初始酸甜。两者都改变喝起来的感受，但不是同一个原因。滤出后先看杯底，要没有明显砂糖，再少量尝味。"
+          ]
+        },
+        {
+          "heading": "颗粒、尖酸、变淡：先排查一个原因",
+          "paragraphs": [
+            "杯底还有糖粒时，先换符合要求的细糖或延长加冰前的搅拌，不靠再摇更久来补救。若只是觉得酸，先确认量具读对、糖已溶，果汁本身的酸度也可能有差异。若甜酸都显得很薄，看看冰块是不是已经泡在融水里，或者摇过头；别同时换酸、糖和时间。",
+            "想练对照，只做两小杯下节的无酒精版。两杯使用同一份基底、相同冰量和杯型；一杯摇八秒，另一杯摇十二秒，立刻过滤并记录感受。不同冰块不一定融出相同水量，不能从秒数直接推算酒精度。"
+          ]
+        },
+        {
+          "heading": "独立替代｜青柠苹果冰摇饮",
+          "paragraphs": [
+            "无添加糖的巴氏杀菌苹果汁七十毫升、鲜青柠汁十毫升、细糖三克、冰块八十克。按同样步骤先溶糖，再摇八秒，滤入已冷藏的杯。不加任何朗姆酒、苦精或无醇烈酒，不称为标准 Daiquiri。觉得苹果味太甜，下一回只把细糖减到一克；想练冷却而不追求强酸，可保留原汁量，让香气作为对照。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国际调酒师协会：Daiquiri 原料与制作方法",
+          "url": "https://iba-world.com/iba-cocktail/daiquiri/"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Classic_Daiquiri_in_Cocktail_Glass.jpg",
+          "alt": "滤入鸡尾酒杯中的 Daiquiri",
+          "caption": "2015 年杯装 Daiquiri 资料照，未修改，非本期实做；以协会配方为准。",
+          "credit": "Will Shenton / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Classic_Daiquiri_in_Cocktail_Glass.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Cocktail_shaker.jpg",
+          "alt": "鸡尾酒摇壶器具参考",
+          "caption": "2007 年摇壶资料照，未修改；摇壶按实物说明使用。",
+          "credit": "Chris Palmer / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Cocktail_shaker.jpg",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+        }
+      ]
     }
   ]
 }
