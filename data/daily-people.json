@@ -1319,6 +1319,94 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "阿达·洛夫莱斯：一张没有运行过的历史步骤表，为什么仍值得读",
+      "subtitle": "从少时的飞行构想、与巴贝奇的交流，到1843年附注里的算法。",
+      "intro": "在计算机还不是电气设备的十九世纪，阿达·洛夫莱斯用一张表解释机器可怎样按步骤工作。她不是把现成英译本再抄一遍，也没有在能运行完整分析机的实验室里按下启动键。把翻译、注释、机器设计和后来的人物称谓分开，我们才能看见她实际交出了什么。",
+      "sections": [
+        {
+          "heading": "飞马不是传说，先找那封信",
+          "paragraphs": [
+            "计算机历史博物馆展出的书信材料显示，1828年，年少的她曾给母亲写信谈飞行构想。研究她数学教育的学者对照档案，记录了她对翅膀和飞行的兴趣。这是可以追到当事人写下文字的生活细节，不等于她造出了飞机；也无需把她所有好奇心都解释为注定会写计算步骤。",
+            "成年后她仍在学习。研究者整理她与德·摩根的往来，指出她在1840年前后对部分数学内容尚不熟练。理解这个差距比把她描写成没有困难的天才更有价值：能提出想法的人也会练习怎样把一行式子读完整，转不过来的地方需要师友、书信和持续练习。"
+          ]
+        },
+        {
+          "heading": "巴贝奇的机器和梅纳布雷亚的文章",
+          "paragraphs": [
+            "巴贝奇构想的分析机用机械装置按给定指令执行运算；设计并不等于完整装置已经造好。梅纳布雷亚写了介绍分析机的文章。洛夫莱斯将它译为英文，并在1843年随译文发表自己的附注。牛津科学史博物馆展示的文献能让读者分别认出原文作者、译者及附注作者。",
+            "一句「她发明了电脑」会把巴贝奇的机器设计抹掉；一句「她只是翻译」又把她增补的实质内容抹掉。把几个人的动作并排列出来，比让他们争一个不带定义的唯一称号更清楚。这里既有技术交流，也有各自可在材料里识别的贡献。"
+          ]
+        },
+        {
+          "heading": "伯努利数图表：有步骤和看到程序结果不同",
+          "paragraphs": [
+            "附注中的表展示分析机怎样计算伯努利数。不认识这组数也没关系，先观察同一个中间结果在哪一步被放下、后面哪一处会再用它。对学过C语言的人，可以类比写出一张追踪变量的纸面表，但不要把历史上的记号都直接翻成现代代码关键字。",
+            "这份图表是一种可供读者检查的操作说明，不是从机器里抄出的运行结果。完整的分析机没有在她在世时按设计建成，这与附注已经发表并不矛盾。后来用巴贝奇图纸重建的差分机，也不要说成是在那台完整分析机上验证了她这份图表。"
+          ]
+        },
+        {
+          "heading": "不只是算数的想象，有明确前提",
+          "paragraphs": [
+            "洛夫莱斯在附注里考虑了一个更宽的用途：如果对象的关系能用机器可处理的形式表示，运算就未必只让人想到普通的算术题。重点是「如果能表示」，而不是机器会凭空产生音乐或独立理解世界。把此前提说出来，就能区分历史上的推测、纸上的方案与已验证的结果。",
+            "流传的「第一位程序员」适合当作问题，不适合当作无需定义的答案。可以问：这里的程序指公开发表的步骤、为某台设想的机器写法，还是在真实设备上实际运行过的程序？不同标准在比较不同成就，未必需要拿走任何一方的工作才显得故事精彩。"
+          ]
+        },
+        {
+          "heading": "聊天开场和思考题",
+          "paragraphs": [
+            "开场可以问：「如果一台机器还没建成，你会先写怎样的说明，让别人检查你的算法？」思考题：给同学三个数，请他把每加一次后的值写在表上，再读一遍别人写的表。哪一行在描述步骤，哪一行在描述结果？这种区分比先记住历史人物的头衔更能接近那张图表。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "牛津科学史博物馆：分析机、差分机与洛夫莱斯图表",
+          "url": "https://hsm.ox.ac.uk/node/2750441"
+        },
+        {
+          "label": "洛夫莱斯译注的历史文本副本",
+          "url": "https://www.fourmilab.ch/babbage/sketch.html"
+        },
+        {
+          "label": "数学史论文存档：1828年写给母亲的飞行构想书信记录",
+          "url": "https://www.claymath.org/wp-content/uploads/2023/04/the_early_mathematical_education_of_ada_lovelace.pdf#page=8"
+        },
+        {
+          "label": "克雷数学研究所：与德·摩根的数学通信",
+          "url": "https://www.claymath.org/online-resources/ada-lovelaces-mathematical-papers/correspondence-with-de-morgan/"
+        },
+        {
+          "label": "数学史研究论文：洛夫莱斯早期数学教育与书信档案",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/17498430.2017.1325297"
+        },
+        {
+          "label": "伦敦科学博物馆集团人物档案：洛夫莱斯",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/cp38764"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Engraved_portrait_of_Ada_Lovelace.jpg/960px-Engraved_portrait_of_Ada_Lovelace.jpg",
+          "alt": "阿达·洛夫莱斯的十九世纪版画肖像",
+          "caption": "原版画1838年首次出版，所用边框版本年代存疑。艺术形象，非照片；按比例缩小，未裁改。",
+          "credit": "Alfred Edward Chalon（绘）／William Henry Mote（刻） / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Engraved_portrait_of_Ada_Lovelace.jpg",
+          "license": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Diagram_for_the_computation_of_Bernoulli_numbers.jpg",
+          "alt": "洛夫莱斯1843年附注中的伯努利数计算图表",
+          "caption": "1843年发表的分析机计算图表复制图，非实际运行截图，未裁改。",
+          "credit": "Ada Lovelace / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Diagram_for_the_computation_of_Bernoulli_numbers.jpg",
+          "license": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+        }
+      ]
     }
   ]
 }
