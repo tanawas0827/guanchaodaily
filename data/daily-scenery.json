@@ -1244,6 +1244,82 @@
           "license_url": "https://creativecommons.org/licenses/by/4.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "塞内加尔戈雷岛：从达喀尔坐船，给一座记忆之岛留半天",
+      "subtitle": "码头、街巷、纪念馆只选三站；在岛上慢走，也给返程留足时间。",
+      "region": "非洲 · 塞内加尔 · 达喀尔外海",
+      "image_url": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_source": "",
+      "intro": "从达喀尔的海运客站出发，船靠近戈雷岛时，岸边建筑和小码头先出现在视野里。上岸后不要只追着彩色墙面拍照：戈雷岛也是跨大西洋奴隶贸易的记忆地，1978 年列入联合国教科文组织《世界遗产名录》。这条半日路线从港口开始，中间认真留给一处纪念场所，最后回到海边。",
+      "sections": [
+        {
+          "heading": "第一站：码头只停一会儿，先把返程安排好",
+          "paragraphs": [
+            "达喀尔到戈雷岛的客船从 Gare Maritime de Dakar 出发，航线运营方给出的参考航程约二十分钟；候船、验票和接驳不包括在内。订之前看清出发方向、返程班次、票种条件和是否需要证件。不把最后一班作为首选：赶上临时调整时，早点留余地比多绕一个景点更实用。",
+            "上岸先确认回去从哪里排队，再看一眼港湾。船上看的是一片岛的轮廓，走进街巷才看见居民的窗、门和通行空间；海港是两种视角的交界。不要站在上下船人流里拍照片，行李尽量轻。即使岛上步行距离不长，石铺或不平路段也要按同行者的脚力安排。"
+          ]
+        },
+        {
+          "heading": "第二站：走过街巷，到纪念馆停下来",
+          "paragraphs": [
+            "从码头沿公共街巷，去看 Maison des Esclaves（奴隶之家纪念馆）。联合国教科文组织把岛上的建筑、街道和广场看成承载历史记忆的一组场所；一间展室提供的是一个入口，不等于一栋建筑能独自解释整个跨大西洋奴隶贸易。和参观一般老宅不同，这里建议先读现场说明，注意展览讲述的是哪段历史、哪些人的经历，再看建筑。",
+            "进馆前以当地公布的开放和拍摄规则为准。现场若有集体参访，不穿过队伍拍人；镜头对准居民和小店里的人之前也先问一句。若馆未开放，不四处找偏门，不把别人家的门廊当成展区。用随手记下的一处地名回查遗产资料，会比把一张图写成未经核对的历史故事更可靠。"
+          ]
+        },
+        {
+          "heading": "第三站：回海边前，留一笔不会被门票吃掉的预算",
+          "paragraphs": [
+            "12 月通常已经走出达喀尔的主要雨季；海边当天的风、能见度和航班仍要单独查。可以带水、防晒和薄外套。若时间充足，吃一顿简单午餐再回港；赶同日航班或城际交通时，把返程船放得更早，别让餐馆上菜时间决定归程。",
+            "预算先列市内往返海运站、往返船票两项，再加可选馆票、饮水午餐和一点机动钱。票价按运营方页面与现场公告核对，不拿旧游记的数字当今日报价。半日只做港口、街巷、纪念馆三站就够：离岛时回想哪一处细节让你看出这里既是居民生活的地方，也是公共记忆的一部分。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "联合国教科文组织世界遗产中心：戈雷岛遗产说明",
+          "url": "https://whc.unesco.org/en/list/26/"
+        },
+        {
+          "label": "达喀尔—戈雷岛海运联络服务：船程与班次查询",
+          "url": "https://dakargoree.sn/nos-trajets"
+        },
+        {
+          "label": "联合国教科文组织国际人权促进中心：戈雷岛记忆地点",
+          "url": "https://www.cipdh.gob.ar/memorias-situadas/en/lugar-de-memoria/isla-de-gorea/"
+        },
+        {
+          "label": "塞内加尔国家统计与人口署：达喀尔地区报告与气候段落",
+          "url": "https://www.ansd.sn/sites/default/files/2025-05/SES-Dakar_2022-2023.pdf#page=29"
+        },
+        {
+          "label": "联合国教科文组织世界遗产委员会：戈雷岛列入年份与遗产价值",
+          "url": "https://whc.unesco.org/document/107116#page=3"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Senegal_Gor%C3%A9e_island_harbor.jpg",
+          "alt": "塞内加尔戈雷岛的港湾和岸边建筑",
+          "caption": "2004 年拍摄的戈雷岛港湾资料照片，不代表当日班次或码头状况。",
+          "credit": "Serenade / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Senegal_Gor%C3%A9e_island_harbor.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/A_typical_street_in_the_island_of_Gor%C3%A9e.jpg",
+          "alt": "塞内加尔戈雷岛的一条临街小巷",
+          "caption": "2025 年 3 月的戈雷岛街巷资料照，供观察步行空间。",
+          "credit": "Issathiome / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:A_typical_street_in_the_island_of_Gor%C3%A9e.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
     }
   ]
 }
