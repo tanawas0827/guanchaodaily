@@ -951,6 +951,70 @@
           "license_url": "https://creativecommons.org/licenses/by/4.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "保温杯为什么也能保冷？真空不是把热彻底锁住",
+      "subtitle": "分清杯身和杯盖这两条路，再做一次不用开水的对照。",
+      "intro": "冬天装温水，夏天装冰水，同一个杯子都能派上用场。这听起来像杯子能判断什么时候加热、什么时候制冷，其实它两件事都没做。只要杯内外有温差，热就会从较暖的一边传向较冷的一边。保温杯只是把这次交换拖慢，因此冬天是慢点往外跑，夏天是慢点往里进。",
+      "sections": [
+        {
+          "heading": "杯壁之间为什么要抽成真空？",
+          "paragraphs": [
+            "真空保温杯通常有内外两层壁，中间的空间抽成低压。普通空心夹层里仍有空气：空气分子能靠碰撞传递能量，空气也能整体流动，把热带到另一侧。把夹层里大部分气体抽掉之后，靠气体的传热和对流都被大幅削弱。昆士兰大学物理博物馆的真空瓶说明，正是这样解释双层结构。",
+            "但是，辐射能穿过真空，所以真空不是万能。常见的一种做法是让面对夹层的表面更能反射热辐射、减少辐射交换，传统玻璃内胆常能看到镜面状结构。拆解资料图里亮亮的地方，是内胆表面，不是用来给水加热的零件。现代杯子的实际材料、涂层和真空程度各有差异。",
+            "皇家研究院收藏的杜瓦真空瓶原本是实验器具。到了日常用的保温瓶，隔热原理没换，设计要回答的问题却变了：除了让液体慢点变温，还得有好握的外壳和好开合的盖子。也正因为这样，实验室的剖面示意图能解释夹层，却不能代替对一只家用杯子完整结构的判断。"
+          ]
+        },
+        {
+          "heading": "两个杯子都写着真空，温度为什么不一样？",
+          "paragraphs": [
+            "内外层不是从头到尾毫无连接。杯口附近往往仍有固体相连，热能沿材料传出去；杯盖、密封圈和杯口又是另一条路。宽口杯好清洗，但不能只凭口径就断定它一定不如细口杯；还要看盖子的结构、密合程度和隔热情况。装进去的水比较少或反复开盖，也是实际喝到时温度不同的原因。",
+            "设想把同一杯凉水放进温暖的房间：普通杯子里的水会慢慢回温，真空杯中也会，只是一般较慢。不要把“保温八小时”理解为八小时内温度一度不变，也别用摸杯外侧一次来代替测量。外壳没有明显变热，只能提供一个线索，不能直接告诉你液体现在多少度。"
+          ]
+        },
+        {
+          "heading": "不用开水，四十分钟就能做个对照",
+          "paragraphs": [
+            "拿一个普通有盖杯和一个保温杯，提前让两者都处在室温下。倒入等量同温的凉水，不加冰，盖上盖子，放在同一张桌上并避开直晒。记录水的起始温度，约四十分钟后再打开测一次。用同一支干净温度计，测量时别让探头贴在杯壁，且两杯的开盖时间尽量一致。",
+            "最后比较两杯各自升高多少度，不是只比最后谁更凉。如果效果差得很小，可以延长时间或换温差更清楚的条件再试。这个对照测的是两只完整杯子的表现，不能把差异全部归给真空；材料、杯型、盖子和装水量都可能影响结果。也不需要为了看夹层而动手拆杯。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "昆士兰大学物理博物馆：真空瓶的结构与隔热原理",
+          "url": "https://physicsmuseum.uq.edu.au/vacuum-flask"
+        },
+        {
+          "label": "OpenStax 大学物理：热传导、对流和辐射",
+          "url": "https://openstax.org/books/college-physics-2e/pages/14-4-heat-transfer-methods"
+        },
+        {
+          "label": "英国皇家研究院：詹姆斯·杜瓦的真空瓶藏品",
+          "url": "https://www.rigb.org/explore-science/explore/collection/james-dewars-vacuum-flask"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Vacuum_Dewar_Flask.svg",
+          "alt": "真空瓶剖面示意，可见内外双层瓶壁及夹层",
+          "caption": "真空瓶结构示意图，便于区分瓶壁夹层与瓶口，不是某个现售杯型的设计图。",
+          "credit": "Acdx / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Vacuum_Dewar_Flask.svg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Termosy-elementy.jpg",
+          "alt": "一只完整保温瓶与一组拆开的有镜面光泽内胆的部件",
+          "caption": "2006 年上传的传统玻璃内胆保温瓶拆解资料照，不建议为实验拆解自己的水杯。",
+          "credit": "Julo / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Termosy-elementy.jpg",
+          "license": "Public domain（作者释放）",
+          "license_url": "https://commons.wikimedia.org/wiki/File:Termosy-elementy.jpg#Licensing"
+        }
+      ]
     }
   ]
 }
