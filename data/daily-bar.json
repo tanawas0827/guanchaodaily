@@ -977,6 +977,71 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "浓缩汤力咖啡：先下冰和汤力，还是先倒咖啡？",
+      "subtitle": "无酒精吧台练习｜用四十毫升浓缩和九十毫升汤力，观察入杯顺序。",
+      "intro": "昨天的 Daiquiri 靠摇壶把原料混匀，今天换成杯中直调的浓缩汤力咖啡。它不需要酒，普通浓缩通常含咖啡因。这里用咖啡厂商的公开配比做起点，分层和冰量是家庭观察用法，不把一种品牌的比例说成通行标准。",
+      "sections": [
+        {
+          "heading": "量出初始体积",
+          "paragraphs": [
+            "单杯用浓缩咖啡四十毫升、冷藏且明确无酒精的汤力水九十毫升、饮用水制成的冰块约九十克。用二百八十至三百五十毫升透明耐冷热高球杯、量杯、咖啡机、接咖啡的小耐热杯和长匙。机器用法按设备说明；没有浓缩设备，就直接做后面的独立替代，不把速溶咖啡冒充浓缩。",
+            "Nespresso 公布的配方中，先给杯加冰和汤力水，再倒咖啡；本练习采用其四十与九十毫升组合，不加装饰。咖啡和汤力合计一百三十毫升，这是融冰之前的体积。汤力水通常自带味道并可能含糖，和无糖气泡水不是同一种原料，买前看配料标签。"
+          ]
+        },
+        {
+          "heading": "两次倒入，别把汤力摇进壶里",
+          "paragraphs": [
+            "先将约九十克冰放进杯里，沿杯内侧倒九十毫升冷汤力水，留空间给咖啡和气泡。在小耐热杯接四十毫升浓缩，可先略等，不直接将刚出的热液浇在不耐热的薄玻璃上。随后把咖啡贴近冰沿轻轻倒入，放稳杯，看看深色液体如何扩散。",
+            "分界清不清楚不是好喝的标准。想观察层次就先别搅；想让上下味道接近，长匙从杯底向上轻提一次即可。气泡不要进密封摇壶。喝之前等杯内的泡沫落一些；闻到的咖啡香、入嘴的气泡以及汤力本身的苦感，会随品牌和咖啡豆风味变化。"
+          ]
+        },
+        {
+          "heading": "泡沫失控、太薄，先改一项",
+          "paragraphs": [
+            "泡快到杯口，多半要先留余量、贴近冰倒，别凭照片猜自己的杯够大。第一口气泡就弱，可检查汤力是否已开封太久或是否搅太多；先换冰镇的新开瓶，不抢着改咖啡。刚开始还正常、放几分钟就很淡，记录冰块尺寸与开喝时间，下回先用外观接近的冰和更凉的配料。",
+            "想对比顺序，可用下面不含咖啡的气泡饮，把两份做成同量的小杯。一杯先倒气泡水再倒果汁，另一杯反过来；杯子、量、温度相同，别再另外改冰块。观察泡沫与分界，而不是从好看就推论哪杯更浓。"
+          ]
+        },
+        {
+          "heading": "独立替代｜白葡萄青柠气泡饮",
+          "paragraphs": [
+            "以巴氏杀菌白葡萄汁四十毫升、青柠汁四毫升、冰镇无糖气泡水九十毫升、冰块八十克做一杯。先将冰和气泡水入杯，白葡萄汁与青柠汁混匀后轻倒。不用咖啡、汤力或酒；这是清亮果味，不模仿烘焙苦香。太甜先将白葡萄汁减十毫升并补同量冷水。两张图仅供观察其他做法的出杯，非本次实做。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nespresso：Espresso Tonic 的公开用量与步骤",
+          "url": "https://www.nespresso.com/dk/en/opskrifter/espresso-tonic"
+        },
+        {
+          "label": "FDA：咖啡与咖啡因来源",
+          "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Espresso_Tonic.jpg",
+          "alt": "有深浅色层次的浓缩汤力咖啡",
+          "caption": "2025 年浓缩汤力咖啡资料照，未修改，非本期实做。",
+          "credit": "Floriansrz / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Espresso_Tonic.jpg",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/Espresso_and_tonic_20140519.jpg",
+          "alt": "另一种出杯状态的浓缩汤力",
+          "caption": "2014 年浓缩与汤力的另一例；未修改，与上图不构成实验对照。",
+          "credit": "Joel Gillman / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Espresso_and_tonic_20140519.jpg",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+        }
+      ]
     }
   ]
 }
