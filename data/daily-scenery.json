@@ -1320,6 +1320,79 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "新西兰惠灵顿：到 Zealandia，先走到旧水坝再看林子",
+      "subtitle": "在首都近郊留出半天，从城市供水遗迹看一座围起来的生态保护区。",
+      "region": "大洋洲 · 新西兰 · 惠灵顿",
+      "image_url": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_source": "",
+      "intro": "惠灵顿的 Zealandia Te Māra a Tāne 在 Karori 一带。它不是离城很远的原始森林，而是从旧水库所在的山谷逐步恢复起来的保护区。第一次去，可以把旧水坝当作这一趟的坐标：走过水边才转入林荫，便能看懂城市基础设施和生态恢复为什么会在同一张地图上。",
+      "sections": [
+        {
+          "heading": "从市中心进谷，不必把缆车当成必选项",
+          "paragraphs": [
+            "把游客中心设为导航终点。保护区官方有白天接驳说明，也列有公共巴士等选项。若想看看惠灵顿山城的坡度，可以另买一段从 Lambton Quay 到 Kelburn 的缆车，再按当天公告接驳；纯粹想逛保护区，则应先比较市中心直达接驳和巴士，不为了多一种交通工具多花一笔。",
+            "建议留半天，而不是把进谷时间紧贴下一项预约。用官方访客页确认预约日期、票种、接驳站点和末班，再把返程截图存起来。上午或下午都可以按自己的节奏走，本篇不把接驳班次写成长期不变的时刻表。"
+          ]
+        },
+        {
+          "heading": "两段路：先沿水，再挑一段林地折返",
+          "paragraphs": [
+            "入园后拿当天的步道图，先往下水坝一带走。区域议会的遗产名录把 Lower Karori Dam、阀塔和船屋列为惠灵顿早期市政供水的遗迹。站在开放步道上，先看山坡怎样夹出水面，再找出坝体与岸线交汇的位置。照片不必全对着鸟：水边的设施本身就是这座谷地以前为何被城市使用的证据。",
+            "第二段挑一条开放、坡度适合自己的林间支线，沿原路折返也很好。给其中一处停留多留几分钟，先听林子不同方向的声音，再观察林缘和林下有哪些差别。保护区能提供观察机会，不保证遇到哪一种动物。看不到鸟也别往步道外找，不投喂，照现场的入园与步道提示做。"
+          ]
+        },
+        {
+          "heading": "下雨、预算和季节怎么留余量",
+          "paragraphs": [
+            "惠灵顿在南半球，12 月是当地夏季，不宜拿北半球冬装习惯直接套用。出发日看当地预报和园方公告，带能挡风雨的外层和有抓地力的鞋；阴雨时缩成游客中心加下水坝附近允许通行的路段。若园方限制步道，改去游客中心或另择晴天，不把攻略当作通行许可。",
+            "最容易控制的开支是把门票、额外交通、讲解和餐饮分开。想省就先按普通入场、可用接驳和不加导览做预算；缆车和讲解都是单列。若你对恢复工作更感兴趣，再去官方票页比较导览，而不是把所有选项一次买齐。",
+            "回来时可以留三张图：水面与坝、林下光线、入口的步道图。把它们按参观顺序排一排，就有了一份比打卡照更能说明这段路的记录。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Zealandia：访客信息与交通",
+          "url": "https://www.visitzealandia.com/visit/plan-your-visit/"
+        },
+        {
+          "label": "Zealandia：门票和导览",
+          "url": "https://www.visitzealandia.com/visit/plan-your-visit/tickets-and-tours/"
+        },
+        {
+          "label": "惠灵顿官方旅游：保护区、步道与接驳",
+          "url": "https://www.wellingtonnz.com/visit/see-and-do/zealandia-te-mara-a-tane"
+        },
+        {
+          "label": "大惠灵顿区域议会：遗产名录，下卡罗里水坝",
+          "url": "https://www.gw.govt.nz/assets/Documents/2023/07/Chapter-12.pdf#page=102"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Dam_at_Zealandia_in_Wellington.jpg",
+          "alt": "惠灵顿 Zealandia 的水坝",
+          "caption": "摄于 2026 年的保护区水坝资料照，并非当天实况；未改图。",
+          "credit": "AlphaLemur / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Dam_at_Zealandia_in_Wellington.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Stand_of_trees_-_Zealandia_(Karori_Wildlife_Sanctuary)_-_Wellington_-_New_Zealand_-_DSC00199.jpg",
+          "alt": "Zealandia 保护区的林木",
+          "caption": "2024 年保护区林地资料照；并非当日步道状态，未改图。",
+          "credit": "Daderot / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Stand_of_trees_-_Zealandia_(Karori_Wildlife_Sanctuary)_-_Wellington_-_New_Zealand_-_DSC00199.jpg",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ]
     }
   ]
 }
