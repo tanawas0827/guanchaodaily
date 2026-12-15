@@ -1015,6 +1015,69 @@
           "license_url": "https://commons.wikimedia.org/wiki/File:Termosy-elementy.jpg#Licensing"
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "冰上撒盐为什么能化冰？盐没有给冰加热",
+      "subtitle": "分清凝固点和融化速度，再用两块冰在桌上做个对照。",
+      "intro": "冬天路面结冰，有时会看到撒盐或预喷盐水。盐并不像热水那样靠升温化冰。它溶进冰面附近的水，改变的是这种水能在哪个温度下保持液态。把这件事想清楚，就能解释为什么盐能帮忙，又为什么并非在任何低温下都管用。",
+      "sections": [
+        {
+          "heading": "盐先变成盐水，才谈得上改变冰点",
+          "paragraphs": [
+            "常压下，纯水的凝固点约为 0℃。食盐溶进水后形成含钠离子和氯离子的溶液，这种溶液的凝固点比纯水低。比如在略低于 0℃的环境里，纯水倾向于结冰，但只要盐水浓度合适，它仍可以维持液态。这个现象在化学里叫凝固点降低。",
+            "盐粒若接触到冰表面已有的少量液态水，就有机会溶解。此时水不容易照原来的条件结回去，附近的冰可以继续融化；新融化的水又会把盐水稀释。化冰需要吸收热量，能量仍来自环境及接触物，并不是盐粒自己持续放热。"
+          ]
+        },
+        {
+          "heading": "路上为什么有时看见的是湿条纹，而不是一堆盐",
+          "paragraphs": [
+            "美国地质调查局的道路案例区分了预防与事后处理。降雪冰冻前喷盐水，可以减少冰雪与路面的黏结；已经结冰时，除冰剂形成的盐水也能帮助打松黏结，方便后续清除。目标不一定是把积雪全化成水。",
+            "更相关的温度是接触面的温度，不只是天气应用显示的气温。盐水被稀释后可能重新结冰，低温下也可能来不及起作用。道路盐还可能随径流进入水体，因此不能从实验里推出越多越好。家中的台阶或公共步道，应按维护方的防滑指引处理。"
+          ]
+        },
+        {
+          "heading": "两块冰，把变量分开",
+          "paragraphs": [
+            "从同一冰格拿两块大小近似的冰，分别放进两个相同的浅盘，同时开始计时。只在其中一块表面均匀撒少量食盐，另一块什么也不加。把两盘并排放在室内，远离日晒和暖气。每隔两分钟拍一张照片，记录冰块边缘和盘中液体，而不是只记哪盘先有水。",
+            "可以留意盐粒周围是否先出现凹槽。这组对照看的是相同室温下表面融化的差异，不是严格测凝固点；冰大小、盘子材质、盐撒在哪儿，都可能改变快慢。若结果差别不明显，不必改写观察值：换两块形状更一致的冰再做一次。最后倒掉液体，不把冰盐混合物敷在皮肤上。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenStax《化学》：凝固点降低",
+          "url": "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties"
+        },
+        {
+          "label": "美国地质调查局：道路除冰剂如何作用",
+          "url": "https://pubs.usgs.gov/wri/2001/wri01_4260/"
+        },
+        {
+          "label": "美国地质调查局：道路盐与水中氯化物",
+          "url": "https://www.usgs.gov/centers/upper-midwest-water-science-center/science/evaluating-chloride-trends-due-road-salt-use-and"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Highway_rock_salt_(37382600501).jpg",
+          "alt": "道路用岩盐颗粒",
+          "caption": "2017 年道路用岩盐样品资料照；不是本期桌面实验，未改图。",
+          "credit": "James St. John / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Highway_rock_salt_(37382600501).jpg",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Winter_road_treatment_using_salt_brine.jpg",
+          "alt": "预喷盐水并干燥的路面",
+          "caption": "美国新泽西州预喷盐水后的街道，2014 年资料照；未改图。",
+          "credit": "Z22 / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Winter_road_treatment_using_salt_brine.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
     }
   ]
 }
