@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-15T08:03:05.664769+08:00",
+  "attempted_at": "2026-12-15T08:03:26.112079+08:00",
   "engine": "chatgpt-scheduled-task",
   "columns": {
     "daily-news": {
@@ -21,8 +21,8 @@
       "error": null
     },
     "daily-chef": {
-      "state": "stale",
-      "last_content_at": "2026-12-14",
+      "state": "current",
+      "last_content_at": "2026-12-15",
       "expected_period": "2026-12-15",
       "error": null
     },
@@ -33,14 +33,14 @@
       "error": null
     },
     "daily-dining": {
-      "state": "stale",
-      "last_content_at": "2026-12-14",
+      "state": "current",
+      "last_content_at": "2026-12-15",
       "expected_period": "2026-12-15",
       "error": null
     },
     "daily-fashion": {
-      "state": "stale",
-      "last_content_at": "2026-12-14",
+      "state": "current",
+      "last_content_at": "2026-12-15",
       "expected_period": "2026-12-15",
       "error": null
     },
@@ -57,8 +57,8 @@
       "error": null
     },
     "daily-people": {
-      "state": "stale",
-      "last_content_at": "2026-12-14",
+      "state": "current",
+      "last_content_at": "2026-12-15",
       "expected_period": "2026-12-15",
       "error": null
     },
