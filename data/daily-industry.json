@@ -1292,6 +1292,86 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "服装制造：一件衣服为什么要先打版，再裁布？",
+      "subtitle": "从样衣到批量交付，看设计、排料、缝制和质检怎样接力。",
+      "intro": "衣服不是从一整张布里裁出一个完整轮廓就能穿。本文借一件虚构校队外套说明常见工序和成本，不冒充任何工厂内部记录。配图是海外历史资料，不代表中国工厂或今天的工作条件。",
+      "sections": [
+        {
+          "heading": "从图纸到裁片",
+          "paragraphs": [
+            "设计图说明衣服想长什么样，样板则把衣服分成能裁出来的衣身、袖子等部件。以一件虚构的校队外套为例，版师需要把肩线、衣长、袖窿做到同一套版型里；一次样衣试穿发现袖子不好抬，可能要改样板，而不是到批量生产时让缝纫工自行猜。",
+            "样衣通过确认后，还要看各个尺码怎么调整，以及如何把部件布置在布幅内。排料不是一个劲儿把形状挤紧：还要考虑布料方向、款式要求和接缝是否对得上。裁好的部件要保持尺码和批次对应，否则每片裁得对，也可能拼错一件衣服。"
+          ]
+        },
+        {
+          "heading": "样衣、车缝与检验如何交接",
+          "paragraphs": [
+            "样衣团队先把版型和做法变成一件能试穿的实物；裁剪人员按核定的方案备齐部件；车缝人员把工序完成并交给下一环节；质量人员按约定检查尺寸、外观等。实际工厂可能有不同分工，不能从一张照片推定某家企业的所有岗位。",
+            "如果做出来的袖口过紧，检查员得说清是哪一款、哪个尺码、偏差出现在什么位置。问题可能来自样板、面料变化，也可能来自某道工序；‘做得不好’不足以让前面的人定位。交接记录帮助团队知道是修这一件，还是要暂停检查这一批。"
+          ]
+        },
+        {
+          "heading": "收入成本：谁卖衣服，谁卖制作服务",
+          "paragraphs": [
+            "品牌方销售成衣的收入，不等于加工厂收取的加工费。有的工厂按约定提供加工，有的还参与采购、开发与交付，合同范围不同不能直接比单价。区分这两类收入后，就不会看见同一件衣服的零售标价，便推断成衣厂收到同样的钱。",
+            "面辅料、人力、设备、耗能、仓储运输与返工都可能计入成本，承担者取决于合同。两款衣服用布量相近，一款如果多一道里衬或有更复杂的图案匹配，工作量仍可能不同。本文不猜具体工价、订单利润或个人收入。"
+          ]
+        },
+        {
+          "heading": "三个术语与两个误会",
+          "paragraphs": [
+            "版型影响衣服各部位的形状和尺寸关系；缝份是为接合布片留下的边量，不等于成衣的可用空间；排料是把各片样板按约束摆到布幅上，供裁剪使用。下单看到的尺码标签不能替代实际尺寸表；不同款式即使同标一个尺码，松量也可能不同。",
+            "另一个误会是质检只在最后拦坏货。若样衣阶段发现明显偏差，提前改图比批量做完才返工容易得多；但这不意味着所有工厂采用同一检验安排。讨论某件衣服时，先问用途和交付标准，而不是用手工或机器来简单判断质量。"
+          ]
+        },
+        {
+          "heading": "三个开场、两个追问",
+          "paragraphs": [
+            "开场一：“你做的更接近版型、裁剪还是车缝？”开场二：“我以为画好设计就能开做，原来还要先试样衣。”开场三：“普通人买衣服时，最容易把尺码和哪件事弄混？”",
+            "追问一：“你刚说要对条纹，是在排料还是在拼接时最明显？”追问二：“发现一处尺寸偏差以后，下一道工序需要知道哪些信息？”聊公开工序和工作经验，不问个人收入、客户报价、未公开纸样和订单。"
+          ]
+        },
+        {
+          "heading": "双向对话与一个小练习",
+          "paragraphs": [
+            "你：“两家都写 L，为什么穿起来不一样？”对方：“标签相同不表示胸围、肩宽和版型都一样。”你：“那我应该先看具体尺寸，再看它做得宽松还是合体？”对方：“这样更接近你真正关心的穿着效果。”",
+            "画出一件上衣的衣身和袖子，标出接合位置。再挑自己已有的一件衣服，比对公开尺码表的测量部位，不拆衣服，也不要靠一次观察评价产地、工人或行业。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "教育部：服装设计与工艺专业教学标准",
+          "url": "https://www.moe.gov.cn/s78/A07/zcs_ztzl/2017_zt06/17zt06_bznr/bznr_zyjyzyjxbz/zyjyzyjxbz_zz/zz_qgfzdl/qgfzdl_fzfzl/202502/P020250207443378440683.pdf"
+        },
+        {
+          "label": "工业和信息化部：纺织工业数字化转型实施方案解读",
+          "url": "https://www.miit.gov.cn/jgsj/xfpgys/fz/art/2025/art_c6daa1821a6941ceb9df48401d925356.html"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Garment_factory_in_Bangladesh_Women_working.jpg/960px-Garment_factory_in_Bangladesh_Women_working.jpg",
+          "alt": "服装生产车间历史照片",
+          "caption": "2011年7月2日孟加拉国服装车间资料照。缩小显示，未改画面。",
+          "credit": "Tareq Salahuddin / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Garment_factory_in_Bangladesh_Women_working.jpg",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Garments_Factory_in_Bangladesh.JPG",
+          "alt": "服装生产车间历史照片",
+          "caption": "2012年6月26日孟加拉国服装工厂资料照，并非本文画面中的示例订单。未改图。",
+          "credit": "Fahad Faisal / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Garments_Factory_in_Bangladesh.JPG",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
     }
   ]
 }
