@@ -1,16 +1,16 @@
 {
-  "attempted_at": "2026-12-16T08:04:06.641768+08:00",
+  "attempted_at": "2026-12-16T08:34:41.992288+08:00",
   "engine": "chatgpt-scheduled-task",
   "columns": {
     "daily-news": {
-      "state": "stale",
-      "last_content_at": "2026-12-15",
+      "state": "current",
+      "last_content_at": "2026-12-16",
       "expected_period": "2026-12-16",
       "error": null
     },
     "daily-scenery": {
-      "state": "stale",
-      "last_content_at": "2026-12-15",
+      "state": "current",
+      "last_content_at": "2026-12-16",
       "expected_period": "2026-12-16",
       "error": null
     },
@@ -39,8 +39,8 @@
       "error": null
     },
     "daily-fashion": {
-      "state": "stale",
-      "last_content_at": "2026-12-15",
+      "state": "current",
+      "last_content_at": "2026-12-16",
       "expected_period": "2026-12-16",
       "error": null
     },
