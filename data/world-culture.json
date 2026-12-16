@@ -123,6 +123,78 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "culture": "加纳肯特织布（Kente）",
+      "title": "加纳肯特织布：一整幅布，为什么要从一条窄带织起？",
+      "subtitle": "先找衣料上细细的拼缝，再看博恩维尔与塔菲的织机。",
+      "intro": "盯着一幅肯特布看，先别猜那些鲜艳的颜色各代表什么。沿着几何花纹往旁边找，常会发现一道不太显眼的接缝。一侧的图案在这里停住，另一侧重新起头。那道线告诉你：眼前能披在肩上的一整幅布，不是一次从宽织机上下来的，而是由一条条窄布带拼成的。",
+      "sections": [
+        {
+          "heading": "织机只工作在一条窄布带上",
+          "paragraphs": [
+            "肯特织布使用卧式织机。顺着织机拉开的长线叫经线，织工让梭子带着纬线横穿其间，再把新织的一行压紧。来回反复，布从织工手边一点点变长。加纳提交的联合国教科文组织资料列举了丝、棉和人造丝等用料；看起来同样鲜亮的两块布，纤维并不一定相同。",
+            "织出的长带可以分段，再让几段并排相接，才得到穿用所需的幅宽。这样，单条窄带内部的纹样是一层设计，相邻条带怎样对齐或错开是另一层设计。沿一条缝来回看几次，你会发现有些横纹在两边接续，有些几何块则有意换位。一整幅布就不只是把一条图案重复放大。"
+          ]
+        },
+        {
+          "heading": "相近的织法，不等于同一套图案词典",
+          "paragraphs": [
+            "加纳国家文化委员会介绍了阿散蒂（Asante）的博恩维尔和阿丹沃马塞，也介绍了埃维（Ewe）的阿戈蒂梅、克佩托等地。不同地方共享窄幅条织的办法，却各有纹样、命名和使用历史。史密森尼非洲艺术博物馆的藏品还把埃维织造放在加纳与多哥相连的文化范围内。地图上的国界，不是这种技艺传播的截止线。",
+            "大都会艺术博物馆所藏的一件阿散蒂王室肯特布，说明这种织物曾是地位的标记。这个例子能帮助理解某类历史服饰，却不能推出今天只有王室才穿肯特。买布、穿布或解释一个名字，先问是哪一地、哪种场合、哪位织工或卖家在使用这个叫法，比拿颜色对照表直接下结论更可靠。"
+          ]
+        },
+        {
+          "heading": "今天仍在织，也仍在学",
+          "paragraphs": [
+            "肯特今天仍可见于不同庆典与公共场合。2024 年，联合国教科文组织将加纳申报的肯特织布技艺列入人类非物质文化遗产代表作名录。名录记录的不只是一件成衣，还包括备线、织造、工具制作和学习技艺的人。织好的布容易展览，织工怎样把并行的工序教给下一位学徒，却更不容易被一张成品照拍下来。",
+            "看官方短片时，可以先盯织机上的一小段布：找出哪组线始终沿着布长方向，哪根线在来回横穿。再回到成品照片，找两条带的边界。最后给自己留个问题：如果把隔壁两条布带调换位置，布上的大图案会怎样变？这个问题把手上的动作和穿在身上的图样连上了。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "联合国教科文组织：肯特织布技艺（2024 年列入名录）",
+          "url": "https://ich.unesco.org/en/RL/craftsmanship-of-traditional-woven-textile-kente-02130"
+        },
+        {
+          "label": "加纳国家文化委员会：织物中的技艺与社区差异",
+          "url": "https://ghanaculture.gov.gh/woven-identity-kente-fugu-adinkra-and-the-knowledge-held-in-cloth/"
+        },
+        {
+          "label": "大都会艺术博物馆：阿散蒂王室肯特布藏品",
+          "url": "https://www.metmuseum.org/art/collection/search/894795"
+        },
+        {
+          "label": "史密森尼非洲艺术博物馆：肯特披布及地区传统",
+          "url": "https://africa.si.edu/collection/object/nmafa_74-31-29"
+        },
+        {
+          "label": "联合国教科文组织：肯特织布技艺短片",
+          "url": "https://ich.unesco.org/en/video/73125"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Wooden_kente_loom.jpg",
+          "alt": "加纳博恩维尔工坊的肯特织机",
+          "caption": "博恩维尔工坊的木织机，摄于 2024 年；资料照，未改图。",
+          "credit": "Mwintirew / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Wooden_kente_loom.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Kente_weaving_in_loom.jpg",
+          "alt": "加纳塔菲正在织机上织成的肯特窄幅布带",
+          "caption": "塔菲的肯特织造过程，摄于 2024 年；留意织机上的窄幅部分。资料照，未改图。",
+          "credit": "Warmglow / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Kente_weaving_in_loom.jpg",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ]
     }
   ]
 }
