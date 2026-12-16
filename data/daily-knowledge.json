@@ -1078,6 +1078,65 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "空房子里说话为什么拖尾？你听见的多半是混响",
+      "subtitle": "同一句话，为什么在卫生间显得响，在挂满衣服的房间里却更干？",
+      "intro": "搬走家具以后，空房里的拍手声似乎比平时多响了一会儿。你没有拍第二次手，耳朵却还在接收第一次拍手留下的声音。区别从一件事开始：直达声先到，不同方向折回来的声音晚一点到。",
+      "sections": [
+        {
+          "heading": "一次拍手，为什么听起来像拖长了？",
+          "paragraphs": [
+            "拍手产生的声波向四周传播。最先到耳朵的通常是走短路的直达声；另一些先碰墙、地板或天花板，再走一截路才到，甚至经过多次反射。它们来得很密，听起来并非整齐地重复一次拍手，而像原来那一下后面多了一条渐弱的尾巴，这就是混响。",
+            "如果反射得足够晚，而且声音够强，耳朵才可能把它听成单独的一声，日常会叫回声。可以想象对着远处的岩壁叫一声：去和回都要花时间；小房间里的各条路较短，则更容易听成一团尾音。"
+          ]
+        },
+        {
+          "heading": "瓷砖、窗帘和地毯改变的是什么？",
+          "paragraphs": [
+            "光滑砖墙和硬地面容易把较多声能反射回屋内。较厚的窗帘、地毯或软包，在部分频率上能吸收更多声能，于是反射一轮轮下去，尾巴往往短一些。同一块布吸收的效果会随频率、厚度、覆盖面积和摆法变化，不保证一拉窗帘就能解决整个房间的低沉轰鸣。",
+            "给房间减混响不等于挡住邻居的噪声。前者是让屋里反射变弱，后者是减少声音穿过门、墙或缝隙。厚窗帘可以让自己录音不那么空，却未必能隔绝楼道脚步声。追求清楚的会话时，别先把所有问题都归为麦克风不够贵。"
+          ]
+        },
+        {
+          "heading": "做一次不买器材的录音对照",
+          "paragraphs": [
+            "在有较大窗帘的屋里，把手机放在桌上，站在固定位置，轻拍一下手后停两秒。保持门窗、手机和站位不变，把窗帘展开，再试一次。戴耳机用相近音量听前一声之后消散的时间；也可以说一句短话再停，比较末尾辅音是否糊成一片。",
+            "如果只有两间不同的房，也能听出各自的尾音，但不能把差异全部归给某一种材料，因为房间尺寸和家具也不一样。手机还可能自动改动录音响度。把结果记成‘听起来较短’或‘差别不明显’就够了，不把它冒充专业的混响时间测量。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenStax：声音线索、反射和混响",
+          "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/7-1-acoustic-cues-and-signals"
+        },
+        {
+          "label": "美国声学学会：课堂声学指南",
+          "url": "https://acousticalsociety.org/wp-content/uploads/2022/01/Classroom_Acoustics_for_Architects_4_18_15.pdf#page=19"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Reverberation_chamber.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Reverberation_chamber.jpg",
+          "alt": "法国雷恩 IETR 实验室的混响室",
+          "caption": "2010 年混响室资料照，实验室用于研究反射，并非家中录音环境；未改图。",
+          "credit": "Manuamador / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/AnechoicChamber2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:AnechoicChamber2.jpg",
+          "alt": "装有吸声结构的全消声室",
+          "caption": "2010 年全消声室资料照，展示尽量减少反射的相反例子；未改图。",
+          "credit": "Andrew Eckel / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
     }
   ]
 }
