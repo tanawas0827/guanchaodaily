@@ -1487,6 +1487,86 @@
           "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "约翰内斯·维米尔：他盖住一个架子，却让倒奶的人更容易被看见",
+      "subtitle": "从代尔夫特的生活档案、两幅画和博物馆合作研究读取舍。",
+      "intro": "约翰内斯·维米尔是十七世纪荷兰画家，生活和工作与代尔夫特密切相关。要进入他的作品，不妨先找两处让人愿意停下来的画面：一根细细的牛奶流线，以及少女耳边几笔明亮的颜色。这样的细节能让人感觉自己好像在场，但画面不是现实原封不动留下的记录。",
+      "sections": [
+        {
+          "heading": "代尔夫特 · 一件有档案的生活小事",
+          "paragraphs": [
+            "荷兰国立博物馆的生平记录提到，维米尔小时候一家曾住在代尔夫特市集附近的梅赫伦旅店。它给我们一个具体的生活地点，但还不足以让人对照某幅室内画，指着门框说那里就是他的家。把能确认的地点和后人可能的想象分开，才不至于让一件小事代替所有作品。",
+            "毛里茨住宅皇家美术馆的生平资料还写到，他与妻子卡塔琳娜成家后，一家曾与岳母玛丽亚·廷斯同住。这是第二个能从馆方资料追溯的日常细节。它不是某幅画里人物身份的答案，也不说明画家所有作品都在同一个房间完成。"
+          ]
+        },
+        {
+          "heading": "《倒牛奶的女仆》 · 看似安静的画，也经过删改",
+          "paragraphs": [
+            "荷兰国立博物馆的研究显示，维米尔画面中曾画有后来覆盖的壶架，还画过后来被其他细节覆盖的篮子。今天看最终画面时，墙上留下了较多空间；视线更容易移到人物、手中的容器和正在流下的牛奶。说视线比较容易被引向这些东西，是一种观看上的判断，不是画家留下的原话。",
+            "可以先把墙当作一片相对安静的背景：如果上面还有几件亮色器皿，你第一眼会不会先去数器皿？推测可以检验，但不必替画家编当时的心情。画面被改过是研究发现，而他每次修改心里怎样想，未必有同样强的证据。"
+          ]
+        },
+        {
+          "heading": "《戴珍珠耳环的少女》 · 耳边亮光并不是实物",
+          "paragraphs": [
+            "收藏这幅画的毛里茨住宅皇家美术馆把它解释为表现一种人物形象的头像画，而非为特定对象留下身份的肖像。馆方研究尤其提醒读者观察耳边的亮处：很像有圆润的大饰物，但画家并没有画出常被观众自动补上的挂钩。可以先用手遮住一半耳侧画面，看看这几处颜色是否还给你相同的立体感。",
+            "即使有真人坐在画家面前，也不表示我们知道了对方姓名，更不意味着后来小说里的情节是真实档案。小说可以想象，展签和研究有不同责任。不必为了喜欢一幅画而硬把两者写成同一个故事。"
+          ]
+        },
+        {
+          "heading": "一幅画可以有许多读者和研究者",
+          "paragraphs": [
+            "荷兰国立博物馆和毛里茨住宅皇家美术馆等机构的修复与科研人员参与近年的研究，借助成像观察不同层次。画家是作品作者，但我们今天能看到被盖住的器物，依赖后人的团队合作；研究能指出某些颜料与图像所在，却不能读出画家当天的日记。",
+            "馆藏复制图也有边界。屏幕亮度、图像尺寸和彩色处理不同，不适合用两个网页之间的色差断言原画褪色了多少。想比较具体形状，可先回馆方页面；如果只是看构图，记下同一幅图中哪片明暗把目光往哪边带即可。"
+          ]
+        },
+        {
+          "heading": "聊天开场与思考题",
+          "paragraphs": [
+            "开场可以问：「如果画家把墙上的一个架子删掉，画面是少给了你东西，还是多给了你一点看人物的时间？」想深一层：同样只改一个细节，你会增加耳环的挂钩，还是保留原样？说出这个改动会让你想注意什么，比替画家猜唯一动机更有意思。也可以先写下自己的第一眼，再和朋友对照。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "荷兰国立博物馆：维米尔生平与作品展览资料",
+          "url": "https://www.rijksmuseum.nl/en/whats-on/exhibitions/past/vermeer/vermeer-exhibition-text"
+        },
+        {
+          "label": "荷兰国立博物馆：《倒牛奶的女仆》研究",
+          "url": "https://www.rijksmuseum.nl/en/press/press-releases/rijksmuseum-reveals-major-discoveries-on-vermeer-s-painting-the-milkmaid"
+        },
+        {
+          "label": "毛里茨住宅皇家美术馆：维米尔与家庭",
+          "url": "https://www.mauritshuis.nl/en/our-collection/our-masters/johannes-vermeer"
+        },
+        {
+          "label": "毛里茨住宅皇家美术馆：《戴珍珠耳环的少女》研究",
+          "url": "https://www.mauritshuis.nl/en/our-collection/restoration-and-research/closer-to-vermeer-and-the-girl"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/VermeerMilkmaid.jpg",
+          "alt": "一位正在容器之间倒奶的人",
+          "caption": "十七世纪维米尔作品《倒牛奶的女仆》复制图，是绘画，不是室内照片；本站未裁改。",
+          "credit": "Johannes Vermeer / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:VermeerMilkmaid.jpg",
+          "license": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Johannes_Vermeer_-_Girl_with_a_Pearl_Earring_-_WGA24666.jpg",
+          "alt": "回头的少女和耳侧的亮光",
+          "caption": "十七世纪维米尔作品《戴珍珠耳环的少女》复制图，为艺术形象，不是人物照片；本站未裁改。",
+          "credit": "Johannes Vermeer / Web Gallery of Art / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Girl_with_a_Pearl_Earring_-_WGA24666.jpg",
+          "license": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+        }
+      ]
     }
   ]
 }
