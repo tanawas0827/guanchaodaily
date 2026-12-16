@@ -1393,6 +1393,83 @@
           "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "葡萄牙波尔图：看完车站蓝白瓷砖，再从河对岸看整座老城",
+      "subtitle": "圣本笃车站、里贝拉、路易一世桥，同一条河谷的三个观察点。",
+      "region": "欧洲 · 葡萄牙 · 波尔图",
+      "image_url": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_source": "",
+      "intro": "第一次到波尔图，可以把半天留给一条从高处走向河面的路。圣本笃车站让你看清一块一块的瓷砖，走到里贝拉时，老城变成近处一排排的房屋，再沿允许通行的路线到加亚一侧，才看得出这些房屋怎样沿杜罗河谷叠起来。三处距离不远，却分别适合看细节、街道和城市轮廓。",
+      "sections": [
+        {
+          "heading": "第一站：圣本笃车站，别只把蓝白当背景",
+          "paragraphs": [
+            "从 São Bento 进站厅，先站在不妨碍旅客的地方挑一幅瓷砖画。隔几步看人物布局，靠近后再找接缝：同一条衣褶会怎样跨过数块方砖？隔着人流看不到全景也没关系，观察一个局部，比只匆匆拍个大厅更容易记住这种把绘画分割、再在墙上拼回去的做法。",
+            "这是仍在使用的交通空间。别在入口或闸口正中停留，也不需要为了拍照去占旅客的候车位置。想提前选场景，可以从波尔图旅游局的车站条目看位置，再用官方城市地图标出下一站。"
+          ]
+        },
+        {
+          "heading": "第二站：沿老城下到里贝拉，把坡度也读进地图",
+          "paragraphs": [
+            "顺着当天可通行的街道往 Cais da Ribeira 走，先不要用平面地图上的距离判断体力。短短一段路也可能包含石板、坡路和台阶；带行李、推车或行动不便时，先选可行的路，必要时乘车，别临时在很陡的支巷找捷径。到水边可以歇脚，把回程上坡算进安排。",
+            "到河边先回头看走过的方向：窄巷怎样钻进楼群，临街屋顶又怎样一层层往上。联合国教科文组织把波尔图历史中心、路易一世桥和塞拉杜皮拉尔修道院作为同一项遗产列名。看完桥再回头理解这份名单，就不会把老城和跨河建筑当成互不相干的打卡点。"
+          ]
+        },
+        {
+          "heading": "第三站：去加亚看全景，回程不必原路硬爬",
+          "paragraphs": [
+            "想看远一点，就走到 Vila Nova de Gaia 一侧。若目的是俯瞰两岸，可根据现场标识选上层通行线路；若只想保留水边视角，则优先安排安全、较少爬坡的路线。旅游局提醒上层有地铁通行，过桥时走允许的步行区域，不在轨道附近为拍照停留。桥的通行与交通以当日公告为准。",
+            "半天预算可按步行、一次必要交通和一餐来做，不把游船、加亚的缆车或酒窖参观列成必选。交通票从运营方查起，用实际起终点算，不凭‘一天票’三个字认定划算。冬季日照较短，湿石板容易让步速变慢；下雨或风大就缩为车站加一侧河岸，给返程留余量。",
+            "如果只能留两张照片，一张拍站厅里跨过瓷砖接缝的线条，一张从河边拍连成片的坡屋。两张放在一起，能记住为什么这条线路要先看近处，再走到能看见整座山坡的位置。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "联合国教科文组织：波尔图历史中心、路易一世桥与修道院",
+          "url": "https://whc.unesco.org/en/list/755/"
+        },
+        {
+          "label": "波尔图旅游局：圣本笃火车站",
+          "url": "https://visitporto.travel/en-GB/poi/5cd04b4ef979e00001fe480a"
+        },
+        {
+          "label": "波尔图旅游局：路易一世桥",
+          "url": "https://visitporto.travel/en-GB/poi/5cd04b46f979e00001234af3"
+        },
+        {
+          "label": "波尔图旅游局：官方城市导览图",
+          "url": "https://visitporto.travel/storage/01J6ENXC50BWJ10XECVP9SW2DF.pdf#page=1"
+        },
+        {
+          "label": "波尔图 STCP：跨运营方交通票和票种",
+          "url": "https://stcp.pt/en/travel/tariff"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/PortoTrainStation2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:PortoTrainStation2.jpg",
+          "alt": "葡萄牙圣本笃车站站厅的蓝白瓷砖画",
+          "caption": "2005 年站厅壁画资料照片，不代表今日人流；未改图。",
+          "credit": "Etan J. Tal / Wikimedia Commons",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/ViewToRibeira.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:ViewToRibeira.jpg",
+          "alt": "从路易一世桥望向里贝拉与杜罗河",
+          "caption": "2007 年从桥上看里贝拉的资料照片，不代表今日通行或天气；未改图。",
+          "credit": "Neva Micheva / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
     }
   ]
 }
