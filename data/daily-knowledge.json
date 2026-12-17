@@ -1137,6 +1137,68 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "微波炉里的盘子为什么要转？不是为了把热气搅匀",
+      "subtitle": "微波在炉腔里反射，转盘让食物轮流经过加热强弱不同的地方。",
+      "intro": "一碗饭刚从微波炉里拿出来，有时靠边的一口已经很热，拨开之后中间还有凉意。透过炉门看到玻璃盘慢慢转，容易以为它是在搅动热空气。它真正移动的是食物，让同一口饭不必始终待在加热较弱的位置。",
+      "sections": [
+        {
+          "heading": "炉腔里有些位置加热更强，有些更弱",
+          "paragraphs": [
+            "微波是一种电磁波。微波在炉腔内遇到金属壁会反射，来和回的波在空间里叠加。有些地方电场随时间变化的幅度较大，有些地方较小。物理课用驻波来解释这种分布：虽然波在变化，加热较强和较弱的区域却可以大致出现在固定位置。真实炉腔的分布还受食物和容器影响，并不是一张任何时候都不变的方格图。",
+            "转盘让食物上偏离转轴的地方沿圆周移动，经过不同区域。在这一圈里，有时获得的能量多，有时少；累积起来，通常比一直待在某个位置更均匀。盘子不负责搅动空气，也不会消除所有差别，比如转轴附近移动很小，而厚食物各部分吸收的能量与传热条件也不同。"
+          ]
+        },
+        {
+          "heading": "为什么盘在转，里面仍可能凉？",
+          "paragraphs": [
+            "记住两个阶段：食物先在各处吸收微波能量，再由温差推动热量在内部慢慢传递。后一件事需要时间。把一大坨饭团打散、摊薄，或者在说明允许的时候暂停搅拌，能缩小厚薄和位置带来的差异。加热、静置时长和容器按包装和机器说明处理，别把玻璃盘在转当成已经热透的证据。",
+            "另一个误会是‘微波总从里面往外煮’。微波能进入食物一段距离，不等于中心一定先热。不同食物的形状、厚度与含水情况不同；只看边缘冒汽，判断不了中心。正常使用时不空转、不拆转盘或炉门，也不专门用过热的一杯水测试机器。"
+          ]
+        },
+        {
+          "heading": "不用开机也能看懂转盘在做什么",
+          "paragraphs": [
+            "用一张纸画两个点，一个画在圆心，一个画在边缘，放在桌上用手转半圈。桌子当作炉腔，纸当作转盘。哪个点经过了更多地方？这个小模型只演示移动路径，不模拟真实的冷热分布。下次按说明热剩饭时，留意搅拌以前和静置之后的区别，就能看出转盘、搅拌和热量传递各自做了什么。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenStax：电磁波谱与微波炉的驻波",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/16-5-the-electromagnetic-spectrum"
+        },
+        {
+          "label": "加州大学圣芭芭拉分校物理教学：转盘与加热差异",
+          "url": "https://ilg.physics.ucsb.edu/Courses/6/CL/index.html?linkfile=lab0"
+        },
+        {
+          "label": "美国 FDA：微波炉使用注意事项",
+          "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/2021-06-18_12_31_52_The_interior_of_a_General_Electric_Turntable_Microwave_Oven_Model_JES738WH_001_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg",
+          "alt": "带玻璃转盘的微波炉炉腔",
+          "caption": "2021 年的炉腔资料照，可看清玻璃转盘，并非加热实测；未改图。",
+          "credit": "Famartin / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:2021-06-18_12_31_52_The_interior_of_a_General_Electric_Turntable_Microwave_Oven_Model_JES738WH_001_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/GE_Turntable_Microwave_Oven.jpg",
+          "alt": "一台有转盘的家用微波炉",
+          "caption": "2006 年的家用转盘式微波炉资料照；未改图。",
+          "credit": "Billy Mabray / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:GE_Turntable_Microwave_Oven.jpg",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/"
+        }
+      ]
     }
   ]
 }
