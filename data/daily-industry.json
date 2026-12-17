@@ -1372,6 +1372,86 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "水文测验：河水涨了，为什么还不能直接说流量是多少？",
+      "subtitle": "一根标尺和一条关系曲线，怎样帮我们读懂河流。",
+      "intro": "水位标尺记录的不是每秒走了多少水。公开的站点资料能让我们看清读数到流量的中间过程，也能理解为什么一个数值有时需要更正。配图是美国资料，不代表国内站点的内部作业。",
+      "sections": [
+        {
+          "heading": "水位与流量不是一回事",
+          "paragraphs": [
+            "走过桥时，你可能看见桥墩边的水位标尺。水位说的是水面相对本站某个基准有多高，流量说的是单位时间有多少水经过断面。河道宽窄、深浅和水流速度都影响流量，所以两个站显示同样的水位，并不等于有同样多的水流过去。",
+            "拿一条虚构的学校排水渠打比方：宽的一段和窄的一段看起来一样深，却不能只靠深浅猜每秒经过的水量。连水位数值本身也不能随意横向比较，得先看各站使用的基准。"
+          ]
+        },
+        {
+          "heading": "业务链：连续观察，再用实测关系换算",
+          "paragraphs": [
+            "许多站能连续记录水位，但并不是每个时刻都现场测量流量。水文人员会在不同水位时实测流量，把同一时段的水位和流量成对记下来，由此建立该站的水位与流量关系。之后才能用连续的水位记录换算连续流量。",
+            "洪水冲刷、泥沙淤积等变化可能使旧关系不再适用。因此站点要按规范继续做测验、校核和修订。遇到特别高又缺少实测支持的水位，也不能把远超观测范围的估算伪装成确定值。"
+          ]
+        },
+        {
+          "heading": "谁在做什么，数据去哪儿",
+          "paragraphs": [
+            "现场测验人员安排观测和实测，设备人员维护电源、传感器和通信，资料人员检查时间、缺测、异常与关系变化，服务人员按职责发布或提供整理后的信息。团队分工依机构而异，公开记录还可能区分暂定数据和修订后数据。",
+            "在软件里，传感器没传回数据只能记作缺测，不能直接填零。零值会让下游误以为河道确实没水流过，后续画图也会产生一条看似真实的突降。站点、时区、单位和有效状态都是有用的信息，不是附带装饰。"
+          ]
+        },
+        {
+          "heading": "成本和服务：买到仪器不等于买到有效记录",
+          "paragraphs": [
+            "公共水文站网服务防汛、水资源管理和研究等用途，并非每条数据都要按次卖钱。项目中也可能有设备供货、维护或委托测验服务，结算和承担方应回到具体公开项目文件。本文不提供合同单价，也不把国外公共站网制度照搬到国内。",
+            "成本不只是一把尺或一个仪器，还包括站点建设和维护、现场交通、通信、工作人员、数据校核和长期留存。长期记录能否跨年比较，很大程度上取决于站点信息和测验记录能否一起保存。"
+          ]
+        },
+        {
+          "heading": "三个词、三个开场、两个追问",
+          "paragraphs": [
+            "三个词：断面是横切河道用于观察的一面；流量是单位时间通过这个面的水量；水位—流量关系是本站从水位估算流量所用的对应关系，不是一条适用所有河流的公式。",
+            "开场一：“你更常去现场测，还是整理站点数据？”开场二：“我从前以为标尺读数就是流量。”开场三：“哪种河道变化最容易让旧记录得重新解释？”追问一：“你刚提到关系会变，通常靠哪些资料确认？”追问二：“公开记录里怎样区分暂定和核定？”不追问未公开坐标、个人薪资或限制区域。"
+          ]
+        },
+        {
+          "heading": "双向对话和一张练习图",
+          "paragraphs": [
+            "你：“水涨了，怎么不直接说多了多少水？”对方：“先看这个站的关系有没有变。”你：“所以要拿同一站的新实测来比，而不是借别处的公式？”对方：“对，还要注明这条记录现在是什么状态。”",
+            "纸上画一条窄渠、一条宽渠，再分别标水位读数、流向和测量断面。给未知项写上‘尚未测’，不要补成零。实例和对话均为教学构想，不是防汛判断；遇到涉水风险请以当地权威信息为准。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "美国地质调查局：怎样测量河流流量",
+          "url": "https://www.usgs.gov/water-science-school/science/how-streamflow-measured"
+        },
+        {
+          "label": "水利部太湖流域管理局：水文局工作介绍",
+          "url": "https://www.tba.gov.cn/slbthlyglj/fxkps/content/e21b5c8b-2a4d-49d0-a395-277da22b0eb5.html"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/medium/public/thumbnails/image/fig008.jpg?itok=yt6EvjhY",
+          "alt": "美国佛罗里达州 Homosassa Springs 现场测流资料照片，约2015年。",
+          "caption": "美国佛罗里达州 Homosassa Springs 现场测流资料照片，约2015年。",
+          "credit": "USGS Caribbean-Florida Water Science Center",
+          "source": "https://www.usgs.gov/media/images/measuring-discharge-a-usgs-streamgage",
+          "license": "Public Domain（美国）",
+          "license_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+        },
+        {
+          "src": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/discharge_0.jpg",
+          "alt": "美国地质调查局2026年5月14日公开的站点曲线资料图；单站实例，不能移用到别处。",
+          "caption": "美国地质调查局2026年5月14日公开的站点曲线资料图；单站实例，不能移用到别处。",
+          "credit": "USGS Water Resources Mission Area",
+          "source": "https://www.usgs.gov/media/images/usgs-stage-discharge-relation-example",
+          "license": "Public Domain（美国）",
+          "license_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+        }
+      ]
     }
   ]
 }
