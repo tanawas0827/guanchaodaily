@@ -1470,6 +1470,78 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "加拿大魁北克老城：先从木台看河，再下到石头广场",
+      "subtitle": "以德弗林平台和皇家广场为两站，半天读懂上城与下城。",
+      "region": "北美洲 · 加拿大 · 魁北克市",
+      "image_url": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_source": "",
+      "intro": "站在德弗林平台的木栈道上，圣劳伦斯河在栏杆外展开，转身就是芳堤娜城堡酒店。往低处走到皇家广场，宽阔的河景不见了，视野被石屋和街道围住。用这两站看魁北克老城，比一路寻找拍整座城堡的位置更容易明白，为什么同一个城区有上城与下城。",
+      "sections": [
+        {
+          "heading": "上城：站在平台上，先分清左右两边",
+          "paragraphs": [
+            "第一次来可以把 Terrasse Dufferin 当作集合点。平台一侧接着芳堤娜城堡酒店，另一侧面向圣劳伦斯河。先找栏杆旁不挡路的位置，沿河向远处看，再回头找脚下的崖边。老城的两层不是今天划定的游客区域；教科文组织的遗产说明指出，上城坐在钻石岬的高处，下城则围绕皇家广场和港口发展起来。",
+            "不用买酒店客房或导览也能以外观和公开步道为重点。冬天在高处停留，体感很受风影响；穿能防风的外层和有抓地力的鞋，遇到冰雪管制就遵守现场指引，不为了下到台阶拍照进封闭路段。"
+          ]
+        },
+        {
+          "heading": "下城：沿小香普兰街，把最后十分钟留给广场",
+          "paragraphs": [
+            "从平台通往小香普兰一带，官方旅游资料列有斜坡缆车路线，可以在出发前查当天运行与入口。台阶是另一种选择，但看起来近的路线不一定适合婴儿车或膝盖不舒服的人。若上下城都想看，又不想反复爬坡，可以按台阶开放和自己的体力，选一个方向步行，另一个方向坐车。",
+            "到小香普兰街后不必每家店都进，给 Place Royale 留点时间。绕广场走一圈，比只在拍照点停留更容易看见建筑的尺度：广场短而开阔，几步之外又收回较窄的街道。官方旅游资料把这里同 1608 年法国殖民据点联系起来；这说的是一段殖民城市史，并不意味着这片地区在此前无人生活。"
+          ]
+        },
+        {
+          "heading": "半天怎么排：只锁定一个需要核验的交通环节",
+          "paragraphs": [
+            "把平台和皇家广场保留为两处主停留，别再硬塞渡河或几个室内馆。预算先按公共步行空间、一次可能需要的缆车和一餐来列；导览、购物和门票另算。若遇风雪或缆车停运，把行程缩到同一层，或按当地线路另找返程，避免在计划快结束时才发现下一段需要赶上坡。票价、末班和临时封闭以运营日期信息为准。",
+            "想带走两张能讲故事的照片，可以在上城留一张栏杆和河，把人的站位放进去；在下城拍一张广场通往窄街的转角。回看时不用知道每一栋屋名，也能从两张图说清楚：这一半天走过两种尺度不同的城市空间。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "联合国教科文组织：魁北克老城历史区",
+          "url": "https://whc.unesco.org/en/list/300/"
+        },
+        {
+          "label": "魁北克市官方旅游：德弗林平台",
+          "url": "https://www.quebec-cite.com/en/what-to-do-quebec-city/dufferin-terrace"
+        },
+        {
+          "label": "魁北克市官方旅游：上下城缆车",
+          "url": "https://www.quebec-cite.com/en/businesses/funiculaire-du-vieux-quebec"
+        },
+        {
+          "label": "魁北克市官方旅游：老城景点与皇家广场",
+          "url": "https://www.quebec-cite.com/en/what-to-do-quebec-city/top-things-to-do"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Terrasse_Dufferin_neige.JPG",
+          "alt": "加拿大魁北克市积雪中的德弗林平台",
+          "caption": "2014 年的雪中德弗林平台资料照，不代表当前路况；未改图。",
+          "credit": "Vinckie / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Terrasse_Dufferin_neige.JPG",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Place_Royale_-_Quebec_City.jpg",
+          "alt": "魁北克老城下城的皇家广场",
+          "caption": "2026 年 8 月的皇家广场资料照，并非冬季实况；未改图。",
+          "credit": "Hayden Soloviev / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Place_Royale_-_Quebec_City.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
     }
   ]
 }
