@@ -1452,6 +1452,86 @@
           "license_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "舞台灯光：演员一句话没说完，灯为什么不能先变？",
+      "subtitle": "从技术排练看懂灯光设计、操作和舞台监督怎样配合。",
+      "intro": "舞台上忽然亮起的一束光，背后可能经过设计、排练和提示确认。本期用公开采购资料和一段虚构演出看行业，不代替场馆技术规程；两幅图均为剧场资料照片。",
+      "sections": [
+        {
+          "heading": "业务链：台词之后亮灯，不是灯光师临时猜的",
+          "paragraphs": [
+            "先设想一场虚构的校园话剧：角色走到窗边，下一句台词落下时，房间光线渐暗。排练前，导演和设计团队要说清这个变化是为了什么；进剧场后，灯光团队再检查场地能否实现设计，与布景、服装和演员站位一起看。换一间场地，同样的颜色和方向也未必得到同样效果。",
+            "技术排练把灯光、声音、换景和演员走位放在同一条时间线上。前面说‘下句亮灯’，还应明确是谁的哪句、等到哪个动作，以及谁发出执行指示。场上灯光变化的先后和时长，需要一起试过，不能只看每个部门单独做得对不对。"
+          ]
+        },
+        {
+          "heading": "谁在为一场灯光变化负责",
+          "paragraphs": [
+            "灯光设计想的是观众看到什么、叙事重点在哪里；灯光操作按排练约定执行变化；舞台监督要把不同岗位的工作接起来。实际岗位名称因场馆和剧组不同，小团队可能一人兼任几项，不能用一种分工套所有演出。",
+            "比如演员少说了一句，操作员只想着按下一步会有风险。团队得先约定变化依据，在排练时留出确认的办法。这里讲的是沟通，不是设备操作教程；场馆安全和专业权限仍按现场制度执行，观众不能擅入技术区。"
+          ]
+        },
+        {
+          "heading": "钱怎么来：票房和舞台服务费分开算",
+          "paragraphs": [
+            "演出组织方可能有票务等收入，技术服务商则可能根据合同提供人员、设备或制作服务并收取费用。深圳市龙岗区一份公开采购公告把灯光、音响、舞台监督、舞台机械列在舞台技术服务范围内。这是一个采购实例，不代表每部戏都采用同一种付费结构。",
+            "排练、装台、兼容检查、人员与设备维护都可能消耗预算。两场演出看着都只有几次明显变光，前期制作时间仍会不同。不能用票价解释灯光岗位待遇，也不能从采购范围反推具体合同结算和利润。"
+          ]
+        },
+        {
+          "heading": "三个词和两个常见误会",
+          "paragraphs": [
+            "灯位是灯安装或摆放的位置；灯光状态是某一段观众看到的照明组合；提示点是约定让变化发生的台词、动作或其他信号。状态说的是变成什么，提示点说的是什么时候变，不是同一个概念。",
+            "越亮并不一定越看得清，某个强亮区域反而可能抢走视线；设备多也不保证变化协调。下次看戏，先试着观察光把注意力引向谁，再看场景变化时，观众是立刻察觉还是稍后才意识到。不要用一次观察判断整个团队水平。"
+          ]
+        },
+        {
+          "heading": "三个开场、两个追问",
+          "paragraphs": [
+            "开场一：“你平时更常做设计，还是和剧组一起跑排练？”开场二：“我以前以为灯亮就行，才发现变光也可能在讲故事。”开场三：“哪种灯光变化，做好了观众反而不一定注意？”",
+            "追问一：“你说提示点要现场确认，通常要跟哪些岗位对上？”追问二：“换到另一个剧场，第一个需要重新确认的是什么？”聊公开经验，不问未公开剧本、内部报价、个人薪资或限制区域。"
+          ]
+        },
+        {
+          "heading": "双向对话与纸面练习",
+          "paragraphs": [
+            "你：“演员快说了一句，灯还照原来的时间变吗？”对方：“得看这场约定是按时间还是按动作，遇到偏差也有团队约定。”你：“所以记住第几个变化，还得知道它为什么从这里开始？”对方：“对，这样才知道该跟谁确认。”",
+            "写三行纸面提示：场景变化、触发依据、希望观众看向哪里。不用碰剧场设备，也不录制未获许可的演出。本文的排练情景和对话均为教学构想，不是当天的幕后采访。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "深圳市龙岗区：舞台技术服务公开招标公告",
+          "url": "https://www.lg.gov.cn/lgwtlyj/gkmlpt/content/12/12836/post_12836411.html"
+        },
+        {
+          "label": "人力资源和社会保障部门：中华人民共和国职业分类大典（2022年版）",
+          "url": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=157"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/A_catwalk_for_stage_lighting_above_the_auditorium_of_a_community_theatre.jpg/960px-A_catwalk_for_stage_lighting_above_the_auditorium_of_a_community_theatre.jpg",
+          "alt": "社区剧场观众席上方的灯光检修通道，2024年3月5日资料照。",
+          "caption": "社区剧场观众席上方的灯光检修通道，2024年3月5日资料照。按来源缩小显示，未改画面。",
+          "credit": "Harrison Keely / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:A_catwalk_for_stage_lighting_above_the_auditorium_of_a_community_theatre.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/A_control_room_or_tech_booth_for_lighting_and_sound_in_a_theatre.jpg/960px-A_control_room_or_tech_booth_for_lighting_and_sound_in_a_theatre.jpg",
+          "alt": "剧场灯光和音响控制室，2024年3月1日资料照。",
+          "caption": "剧场灯光和音响控制室，2024年3月1日资料照。按来源缩小显示，未改画面。",
+          "credit": "Harrison Keely / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:A_control_room_or_tech_booth_for_lighting_and_sound_in_a_theatre.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
     }
   ]
 }
