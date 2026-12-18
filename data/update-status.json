@@ -1,10 +1,10 @@
 {
-  "attempted_at": "2026-12-18T02:26:45.086616+08:00",
+  "attempted_at": "2026-12-18T08:00:36.227914+08:00",
   "engine": "chatgpt-scheduled-task",
   "columns": {
     "daily-news": {
-      "state": "stale",
-      "last_content_at": "2026-12-17",
+      "state": "current",
+      "last_content_at": "2026-12-18",
       "expected_period": "2026-12-18",
       "error": null
     },
@@ -15,8 +15,8 @@
       "error": null
     },
     "daily-knowledge": {
-      "state": "stale",
-      "last_content_at": "2026-12-17",
+      "state": "current",
+      "last_content_at": "2026-12-18",
       "expected_period": "2026-12-18",
       "error": null
     },
@@ -27,38 +27,38 @@
       "error": null
     },
     "daily-bar": {
-      "state": "stale",
-      "last_content_at": "2026-12-17",
+      "state": "current",
+      "last_content_at": "2026-12-18",
       "expected_period": "2026-12-18",
       "error": null
     },
     "daily-dining": {
-      "state": "stale",
-      "last_content_at": "2026-12-17",
+      "state": "current",
+      "last_content_at": "2026-12-18",
       "expected_period": "2026-12-18",
       "error": null
     },
     "daily-fashion": {
-      "state": "stale",
-      "last_content_at": "2026-12-17",
+      "state": "current",
+      "last_content_at": "2026-12-18",
       "expected_period": "2026-12-18",
       "error": null
     },
     "daily-industry": {
-      "state": "stale",
-      "last_content_at": "2026-12-17",
+      "state": "current",
+      "last_content_at": "2026-12-18",
       "expected_period": "2026-12-18",
       "error": null
     },
     "daily-china": {
-      "state": "stale",
-      "last_content_at": "2026-12-17",
+      "state": "current",
+      "last_content_at": "2026-12-18",
       "expected_period": "2026-12-18",
       "error": null
     },
     "daily-people": {
-      "state": "stale",
-      "last_content_at": "2026-12-17",
+      "state": "current",
+      "last_content_at": "2026-12-18",
       "expected_period": "2026-12-18",
       "error": null
     },
