@@ -1542,6 +1542,78 @@
           "license_url": "https://creativecommons.org/licenses/by/4.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "韩国顺天湾：先走芦苇栈道，再到高处认出 S 形水道",
+      "subtitle": "不把湿地当成一个日落机位，用半天分清芦苇、潮沟和泥滩。",
+      "region": "亚洲 · 韩国 · 顺天市",
+      "image_url": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_source": "",
+      "intro": "在顺天湾贴着芦苇走，一丛丛细杆几乎占满视野。若沿开放步道走到龙山展望台，从高处反而能看见先前找不全的水道弯曲。两处都值得停：近处能看清芦苇和水边是怎样相接的，远处才明白那条弧线属于一片随潮汐变化的湿地，而不是固定不动的河景。",
+      "sections": [
+        {
+          "heading": "去的是湿地，不是名字相近的国家花园",
+          "paragraphs": [
+            "出发前把目的地存成‘순천만습지（顺天湾湿地）’。国家花园是另一处设施，不要只靠搜索结果里的‘顺天湾’三个字判断该在哪站下。由顺天站一带出发，可先在顺天市的湿地官网核对公交与上下车方向，随后看当日班次和末班。若只留半天，可以不加花园和额外交通项目。",
+            "预算至少分开算三样：市内往返交通、湿地入场、餐饮。想加园区活动或导览再单列，不用先认定联票一定便宜。票种、季节时间、观景台开放以出行日期的园方公告为准，本篇不提供固定票价。"
+          ]
+        },
+        {
+          "heading": "从栈道开始，给湿地留一点静下来看的时间",
+          "paragraphs": [
+            "进园先找当日开放的芦苇区步道。从栈道向外看，不急着赶路，选一小片看得清的水边，把沿线的植物、软泥和水面分开。潮水进出，露在水面外的滩涂范围会变。看到滩面变宽，先想水位，而不是把两张不同时间的照片当成岸线变化。",
+            "世界自然遗产‘韩国滩涂’是由多处滩涂组成的遗产，顺天一带在其中，并不是全名所指的唯一一块。教科文组织说明这些湿地为迁徙水鸟提供觅食和停歇空间。走访时留在合法栈道，不进泥滩，不用投喂诱鸟；看到鸟群，也不必试图让它们飞起来给相机看。"
+          ]
+        },
+        {
+          "heading": "能走再上龙山，冬季不用等到最后一缕光",
+          "paragraphs": [
+            "游客体力、开放与天气合适时，第二段往龙山展望台去，把官方路线图上的高处当作折返点。站稳后先找近处芦苇带，再顺水道找弯曲最大的一段。水面宽窄和倒影取决于潮水与光线；照片里的 S 形水道并不保证在每次来访时同样显眼。",
+            "冬季准备防风层和抓地力合适的鞋，记下返程车站与末班。若天冷风大或展望台关闭，保留栈道短线就好，不在封闭后等落日。回看照片时，一张选栈道边的泥、水和芦苇，另一张选高处的弯道；这样才能把脚边的细节放回整片湿地。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "韩国旅游发展局：顺天湾湿地",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=96951"
+        },
+        {
+          "label": "韩国旅游发展局：龙山展望台",
+          "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=68749"
+        },
+        {
+          "label": "顺天市湿地官网：访客和交通入口",
+          "url": "https://scbay.suncheon.go.kr/wetland/"
+        },
+        {
+          "label": "联合国教科文组织：韩国滩涂",
+          "url": "https://whc.unesco.org/en/list/1591/"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Panorama_of_Reed_fields_in_Suncheon_bay.jpg",
+          "alt": "顺天湾芦苇地全景",
+          "caption": "2009 年芦苇地资料照，并非冬季或当前潮位；未改图。",
+          "credit": "Bandoche / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_Reed_fields_in_Suncheon_bay.jpg",
+          "license": "作者释出至公有领域",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/20181231_Suncheon_Bay_003.jpg",
+          "alt": "年末的韩国顺天湾湿地",
+          "caption": "2018 年 12 月 31 日顺天湾资料照，不代表当天通行或潮位；未改图。",
+          "credit": "Jjw / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:20181231_Suncheon_Bay_003.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
     }
   ]
 }
