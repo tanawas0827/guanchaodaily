@@ -1199,6 +1199,68 @@
           "license_url": "https://creativecommons.org/licenses/by/2.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "白天的天是蓝的，为什么到了傍晚却能变红？",
+      "subtitle": "同一束阳光，分别看它被散射到哪里，以及沿原方向还剩下什么。",
+      "intro": "傍晚如果地平线偏橙，你抬头却可能仍看见一片蓝。看起来像两种说法打架：空气不是更容易散射蓝光吗，为什么远处反而红了？把自己看的方向分清，就会发现这两种颜色其实可以由同一件事解释。",
+      "sections": [
+        {
+          "heading": "先分清：看的是天空，还是顺着阳光来的方向",
+          "paragraphs": [
+            "白色阳光里混着不同波长的可见光。阳光穿过空气时，分子可以把光散射到别的方向；在可见光中，蓝光等短波通常比红光更容易被空气分子散射。晴天背着太阳看一块远处的天空，那里没有灯泡，也不是空气本来就蓝，而是有阳光经过那里，一部分被散射到你眼里。蓝光较容易这样绕进视线，因此晴空常呈蓝色。",
+            "再想象站到光原本要去的方向上。从侧面看，蓝光更容易被散射给你；可沿着原来方向往前走的那束光，却因为有更多蓝光离开而少了蓝色成分。一个是在看散出去的光，一个是在看走完原路线还剩下的光，不能混为一谈。"
+          ]
+        },
+        {
+          "heading": "日落把穿过空气的路拉长了",
+          "paragraphs": [
+            "傍晚太阳较低，接近水平方向来的光，在稠密的低层大气里走的路比太阳高时长。一路散出更多短波成分之后，光仍然可以是多种颜色的混合，但更偏黄、橙或红。如果这时高处的云还被较暖的阳光照到，云也可能反出橙粉色，哪怕旁边的晴空依旧有明显的蓝。",
+            "不是每个傍晚都红。云层是否挡光、空气里有多少气溶胶、光源和云在哪个方向，都会影响你看到的颜色。红霞不是空气质量测量，更不能凭一张手机照片判断污染程度；相机的白平衡也可能把色调改掉。"
+          ]
+        },
+        {
+          "heading": "只看太阳旁边的天空，不看太阳本身",
+          "paragraphs": [
+            "找一次云量不太多的傍晚，避开直视太阳，比较一块高处晴空和近地平线的云。记两行：哪块更偏蓝，哪块更偏暖；哪块主要是天空里散过来的光，哪块更可能受低角度阳光照亮。如果两处颜色差别不明显，记录原样，不用硬找一个‘应当红’的角落。观察是为了分清光走的路，不是去验证每天都一样。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "美国 NOAA：为什么天空是蓝的",
+          "url": "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/why-the-sky-blue"
+        },
+        {
+          "label": "美国 NOAA：云的颜色与日出日落",
+          "url": "https://www.noaa.gov/jetstream/clouds/color-of-clouds"
+        },
+        {
+          "label": "NASA：光的行为与散射",
+          "url": "https://science.nasa.gov/ems/03_behaviors/"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/Rayleigh_Scattering_Welsh_Sunset.jpg",
+          "alt": "威尔士傍晚蓝天和橙粉色云层同框",
+          "caption": "2025 年夕阳照亮云层的资料照片，并非读数或当天实况；未改图。",
+          "credit": "WelshDave / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Rayleigh_Scattering_Welsh_Sunset.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Rayleigh_sunlight_scattering.svg",
+          "alt": "不同波长下瑞利散射强弱的图解",
+          "caption": "比较短波光与长波光的散射强弱，不能用来预测某一天的云彩；未改图。",
+          "credit": "Robert A. Rohde；KES47 转为 SVG / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Rayleigh_sunlight_scattering.svg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
     }
   ]
 }
