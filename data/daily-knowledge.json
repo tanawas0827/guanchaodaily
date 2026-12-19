@@ -1261,6 +1261,69 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "吸盘为什么在玻璃上能挂住，到了磨砂墙面就掉？",
+      "subtitle": "决定它能挂多久的，往往不是你按得多用力，而是空气能不能沿边缘溜进去。",
+      "intro": "同一个吸盘挂钩，按在镜子上很难从中间拔下来，挪到有纹理的墙面，没多久自己就掉了。镜子没有涂胶，吸盘也没有电机。要理解它，先别想象里面有一股力量把东西往墙上拉：在常见的橡胶吸盘里，是外面的空气把它压向墙。",
+      "sections": [
+        {
+          "heading": "先按扁，再让它弹回来",
+          "paragraphs": [
+            "放上去还没按时，吸盘和玻璃之间有空气，能够从四周进出。用手压扁软杯，里面一部分空气沿边缘跑掉。边缘贴牢后，你松开手，杯中部试着恢复原来的形状，密封腔的体积变大，里面的压强就比外面低。吸盘里不必是真空，有压差就能形成把它压在玻璃上的力。",
+            "在相同压差下，密封的有效面积越大，朝向墙面的合力通常越大。不过那是垂直墙面的力，不等于挂钩能承住同样大小的重物。挂钩受到沿墙向下的力，还可能向外翘起，先把杯缘一角撬开。额定用途与表面条件比按面积算出来的理论值更值得信。"
+          ]
+        },
+        {
+          "heading": "为什么粗糙表面容易漏气",
+          "paragraphs": [
+            "玻璃或平整的釉面砖能让柔软边缘贴成连续一圈。磨砂表面、砖缝、灰尘和毛屑有时会留下连通内外的小路，肉眼未必看得见。挂钩刚按上去似乎很牢，几分钟后或更久才滑落，并不矛盾：空气缓缓进去，内外压强越来越接近。粗糙程度和材料变形都会影响结果，并非每一块略粗糙的表面都完全吸不住。",
+            "拆卸时观察吸盘边上的小耳朵：从中间拔要对抗压差，轻轻掀开杯缘则给空气开了入口，压差很快消失。也因此，别在镜子上靠硬拽或拿尖物撬；优先用产品自带的拉片。"
+          ]
+        },
+        {
+          "heading": "在桌面做一个小对照",
+          "paragraphs": [
+            "拿一只完好的空吸盘，选放平的光滑瓷盘和带纹理的塑料板，各擦掉明显灰尘。在两块表面分别按同一只吸盘约三秒，不挂重物。松手后轻拉中间，记下刚按上和稍等后各自的感受。最后只在瓷盘上再按一次，改为掀一小段杯缘；对比两种拆法，想一想压力差在哪一步消失。",
+            "如果两块板都吸得住，检查纹理是不是被杯边压平了，或者粗糙通道没有贯穿密封圈。这个实验不是测承重。生活中先检查产品指定材质和载荷，吸盘掉下去可能砸到人时，不拿普通挂钩当安全固定件。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "悉尼大学物理教学：吸盘与压差实验",
+          "url": "https://www.physics.sydney.edu.au/super/physics_tut/activities/Properties_of_Matter/Suction_Cups.pdf"
+        },
+        {
+          "label": "普渡大学物理演示：吸盘",
+          "url": "https://www.astro.purdue.edu/demos/display_page.php?item=2A-01"
+        },
+        {
+          "label": "日本机械学会流体工程部门：吸盘实验",
+          "url": "https://www.jsme-fed.org/experiment-e/2015_10/002.html"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Suction_cup.png",
+          "alt": "带吸盘底座的平板支架",
+          "caption": "2019 年资料图：底座的杯缘要围成一圈才能保持密封。",
+          "credit": "KJ010110",
+          "source": "https://commons.wikimedia.org/wiki/File:Suction_cup.png",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Window_fitting.jpg",
+          "alt": "施工人员在伦敦安装玻璃，使用专业吸盘起吊设备",
+          "caption": "2013 年资料照：施工吸盘是专业设备，与普通挂钩不能互换。",
+          "credit": "Dimitri Hon",
+          "source": "https://commons.wikimedia.org/wiki/File:Window_fitting.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
     }
   ]
 }
