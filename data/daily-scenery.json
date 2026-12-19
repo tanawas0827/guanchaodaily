@@ -1614,6 +1614,87 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "美国圣安东尼奥：离开市中心，沿河读两座传教站的院墙",
+      "subtitle": "把圣何塞站作为起点，只选康塞普西翁作第二站，半天也能从石墙走到河岸。",
+      "region": "北美洲 · 美国得克萨斯州",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/San_Jose_y_San_Miguel_de_Aguayo_TX_NPS.jpg",
+      "image_alt": "圣何塞传教站石砌建筑",
+      "image_credit": "美国国家公园管理局",
+      "image_source": "https://commons.wikimedia.org/wiki/File:San_Jose_y_San_Miguel_de_Aguayo_TX_NPS.jpg",
+      "intro": "很多人把圣安东尼奥的河景等同于市中心餐馆边的水道。往南走，河滨步道进入 Mission Reach，眼前变成缓坡、自行车、桥和通向旧传教站的岔路。半天不必追求五处遗产全看完。先到圣何塞站，弄懂一圈院墙围住了什么；再去康塞普西翁站，看看另一座教堂如何在较小的游览范围内留下不同的细节。",
+      "sections": [
+        {
+          "heading": "第一站：先看院墙，再看教堂正面",
+          "paragraphs": [
+            "把导航终点设在圣何塞站游客中心（6701 San Jose Drive），不要只输 River Walk。找一张园区地图，在外墙或入口处先认出院子、教堂以及沿墙的居住空间。走进院里之后再回看入口：如果只在正立面拍照，很容易把整个遗址误读成一座孤立的教堂。",
+            "给第一站留大约一小时到一个半小时。可以选一个站位观察教堂的石雕，再换到院子另一头，看看尺度怎样改变。游客中心是否开放、讲解是否照常，出门前看国家公园管理局页面；不把导览或室内参观当成一定赶得上的项目。"
+          ]
+        },
+        {
+          "heading": "第二站：从河道回到另一座教堂",
+          "paragraphs": [
+            "圣何塞和康塞普西翁都能接到 Mission Reach 步道，但遗址入口并不就在水边。体力充足且步道开放，可以骑行接两站；不熟路、天气炎热或只留半天，就用当地公交或短程打车连接，再选一处河边走走。公交用 VIA 的出行规划器查当天去回两程和下车后步行，不把市中心观光段的运行时间套在这里。",
+            "到康塞普西翁站再看一遍正立面和入口：这次先寻找仍能看到的彩绘痕迹或相关说明，不要求肉眼一定看清；如果遇礼拜或室内关闭，在开放区域观览即可。两站现在都仍有活跃教区，安静让路比拍到一张空无一人的内景更重要。"
+          ]
+        },
+        {
+          "heading": "这里不只有欧洲来的石头",
+          "paragraphs": [
+            "联合国教科文组织列入的是一组遗址，不仅有宗教建筑，还包括与灌溉、农业和聚落有关的设施。西班牙殖民传教活动改变了原住民的生活，但同一片院子里也能看到当地人在建筑和劳动中留下的痕迹。读现场说明时，试着找找写到水如何进入耕地、谁在这里生活的段落；这比只记住建筑年代更容易理解为什么这些并非单独几座教堂。"
+          ]
+        },
+        {
+          "heading": "季节、预算与折返",
+          "paragraphs": [
+            "春秋可优先考虑户外走法；盛夏把河段放在上午，带水、防晒，别为了串站在热天硬走长路。遇雷雨、洪水或步道封闭就跳过河滨，改为单站。国家历史公园本身免费，预算主要是来回交通、可选租车或共享单车、饮水和午餐；出发前分开查公交票价或骑行租金，不把它们算进免费门票。只留两小时就选圣何塞，午后再去市中心，也是完整的一次参观。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "美国国家公园管理局：访客信息与地址",
+          "url": "https://www.nps.gov/saan/planyourvisit/basicinfo.htm"
+        },
+        {
+          "label": "国家公园管理局：沿河步行与骑行",
+          "url": "https://www.nps.gov/thingstodo/hike-bike-along-the-river.htm"
+        },
+        {
+          "label": "国家公园管理局：费用",
+          "url": "https://www.nps.gov/saan/planyourvisit/fees.htm"
+        },
+        {
+          "label": "联合国教科文组织：圣安东尼奥传教站",
+          "url": "https://whc.unesco.org/en/list/1466/"
+        },
+        {
+          "label": "VIA 公交行程规划",
+          "url": "https://www.viainfo.net/trip-planner/"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/San_Jose_y_San_Miguel_de_Aguayo_TX_NPS.jpg",
+          "alt": "圣何塞传教站石砌建筑",
+          "caption": "2003 年资料照，留意石砌外墙与建筑体量，不代表今日开放状态。",
+          "credit": "美国国家公园管理局",
+          "source": "https://commons.wikimedia.org/wiki/File:San_Jose_y_San_Miguel_de_Aguayo_TX_NPS.jpg",
+          "license": "美国公有领域",
+          "license_url": "https://www.nps.gov/aboutus/disclaimer.htm"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Main_entrance%2C_Mission_San_Jose%2C_San_Antonio_Texas.jpg",
+          "alt": "圣何塞传教站入口正面",
+          "caption": "2024 年资料照：单看正面，与退到院子另一头看会有不同感受。",
+          "credit": "NatBaca",
+          "source": "https://commons.wikimedia.org/wiki/File:Main_entrance%2C_Mission_San_Jose%2C_San_Antonio_Texas.jpg",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ]
     }
   ]
 }
