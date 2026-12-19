@@ -195,6 +195,65 @@
           "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "culture": "日本落语（Rakugo）",
+      "title": "日本落语：台上只有一个人，怎么演出两个人拌嘴？",
+      "subtitle": "先看演员一句话说完以后，视线落在了哪里。",
+      "intro": "一把没打开的折扇，被演员捏在指缝里。他送到嘴边，低头一吸，你会以为那是一双筷子，旁边还有一碗热面。接着他只把脸转向另一侧，就换成了隔壁那位嫌他吃得太响的人。台上没有桌椅布景，也没有第二个人。日本落语好看的地方，正是它不用把东西摆出来，也能让观众认出来。",
+      "sections": [
+        {
+          "heading": "一句说完，看他把头转向哪里",
+          "paragraphs": [
+            "落语演员通常穿和服，跪坐在高台的坐垫上。一段对话里，他可以先朝一侧把一句话说完，再略转向另一侧，用不同的语气答话。视线、声线和停顿合在一起，比单纯换声更容易让观众分清是谁在说。演员不必大幅度挪动，观众已经能在脑子里给两个人各安排一个位置。",
+            "折扇是扇子，但合起来能当筷子；一块手巾可以是信，也能是钱包。关键不在道具像不像，而是动作有没有交代它是什么。同一把扇子，一次举到嘴边像在吃面，另一次停在眼前，配合视线和手势就可能变成别的东西。看演员什么时候接住、打开或放下它，常常比看表面颜色有用。"
+          ]
+        },
+        {
+          "heading": "从江户时期的市民娱乐，到今天的寄席",
+          "paragraphs": [
+            "落语在江户时期发展为城镇大众娱乐，东京与大阪所在的关西一带形成了重要传统。传统综合演艺场所叫寄席（yose）；去一次不一定只听一个人，节目可混排不同表演。落语演员登场后也常先聊一小段近况或闲话，再进入正文。熟悉老故事的听众，往往会从话题里猜出接下来要听哪一段。",
+            "落语以故事收尾时的包袱闻名，但不是每一场都只求好笑。日本国际交流基金的演出记录里就有《死神》这样的鬼故事。也有人用英语等语言演落语；先让听众看懂人物在做什么，常比把原来的每个双关照译过去更重要。"
+          ]
+        },
+        {
+          "heading": "东京和上方，不都只带一把扇子",
+          "paragraphs": [
+            "东京一脉常称江户落语。以大阪为重心的关西一脉常称上方落语，有时演员面前还会放一张小木台（見台），外加遮膝的小屏，也可用小拍板或配乐。它们是传统之间可留意的区别，不是辨认地域的硬规则；剧目会在地区之间流动，同一段故事也会因演员和观众而换节奏。",
+            "第一次看，不妨打开日本国际交流基金的短片，选一小段对话，把声音关掉看十秒，数一数人物换了几次；再开声音，看看自己猜得准不准。最后留意演员在抛出包袱前的那一下停顿：台上明明没人走动，你却已经知道是谁在等谁回话。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "日本国际交流基金：落语示范（含中文字幕）",
+          "url": "https://www.youtube.com/watch?v=C_80hYmPMtc"
+        },
+        {
+          "label": "京都市官方旅游指南：落语道具与上方、江户传统",
+          "url": "https://kyoto.travel/en/travel-inspiration/rakugo-storytelling/"
+        },
+        {
+          "label": "日本国际交流基金伦敦：演出与《死神》",
+          "url": "https://lo.jpf.go.jp/rakugo-and-kobanashi-enjoy-storytelling-and-explore-japanese/"
+        },
+        {
+          "label": "New Voices in Japanese Studies：上方落语中的音乐",
+          "url": "https://newvoices.org.au/volume-6/music-in-kamigata-rakugo-performance/"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Rakugo_20190309_%2848300696371%29.jpg",
+          "alt": "落语演员 Cyril Coppini 在日内瓦演出",
+          "caption": "2019 年日内瓦落语演出资料照：Cyril Coppini 表演。落语也在日本以外演出。",
+          "credit": "Stéphane Gallay",
+          "source": "https://commons.wikimedia.org/wiki/File:Rakugo_20190309_(48300696371).jpg",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/"
+        }
+      ]
     }
   ]
 }
