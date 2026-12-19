@@ -1727,6 +1727,80 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "芭芭拉·麦克林托克：一粒带斑点的玉米，怎样变成一条遗传线索",
+      "subtitle": "从田里的标本到显微镜里的染色体，看看一种不寻常的解释怎样站住脚。",
+      "intro": "芭芭拉·麦克林托克（1902—1992）是美国细胞遗传学家，因发现可移动遗传元件获一九八三年诺贝尔生理学或医学奖。理解她的工作，不妨从一穗玉米上相邻的浅色籽粒和深色斑点开始：它们不只是好看的颜色，也是不同证据能不能对得上的线索。",
+      "sections": [
+        {
+          "heading": "有花斑不难发现，难的是说明它意味着什么",
+          "paragraphs": [
+            "一粒玉米上深浅相间的地方，肉眼就能看见。可是照片只能证明颜色不同，不能告诉你差异从哪里来。麦克林托克用玉米做研究时，把后代呈现的性状和显微镜下的染色体变化放在一起看。两套记录必须互相解释；不然就不能凭斑点给出遗传结论。",
+            "美国国家人类基因组研究所把她的贡献概括为发现有些遗传元件能改变在染色体上的位置。这里的移动不是一整条染色体忽然跑掉，也不是所有基因在细胞里随时更换位置。在她研究的例子中，某些位置变动会影响与籽粒颜色相关的基因能否正常发挥作用；颜色是看得见的结果，不等于亲眼看见了那个元件跳过去。"
+          ]
+        },
+        {
+          "heading": "在发现之前，先学会让两份记录对话",
+          "paragraphs": [
+            "冷泉港实验室的传记记载，她与哈丽雅特·克雷顿在康奈尔大学研究玉米，展示了遗传性状重新组合时可以看到对应的染色体片段交换。相近时期，库尔特·斯特恩在果蝇中独立得到了类似结果。这里说的是交换证据，不是把后来发现的可移动元件提前塞回那次研究。",
+            "把两项工作分开，更能看到方法的连续性：一边是从后代身上看到的结果，一边是细胞里能观察到的结构。它们各有局限，放在一起才给解释增加说服力。克雷顿有名字，不该被事后的奖项抹掉；斯特恩的独立工作也说明，学科的进展常在不同研究场所同时发生。"
+          ]
+        },
+        {
+          "heading": "实验室外也有田，记录不止来自显微镜",
+          "paragraphs": [
+            "冷泉港实验室档案介绍，她一九四二年在当地的田块种下第一批玉米。玉米要经历生长和结实，不是今天挑几个不同颜色的样本，明天就能读出几代的传递。植物、田块、可持续观察的时间，和实验室一样构成研究条件。一张只拍到她站在工作台前的照片，不会把这部分成本拍全。",
+            "还有一个较轻的细节：冷泉港实验室的回顾说，诺奖消息由学生和同事告诉她；那天，她照常去校园里捡黑胡桃。这个故事能让人看到奖项消息与原有生活撞在一起，却不能用来猜她内心毫无波澜。史料记下她做了什么，不代表记录了她当时的全部感受。"
+          ]
+        },
+        {
+          "heading": "别用获奖结局改写研究起点",
+          "paragraphs": [
+            "发现后来得到承认，不等于一个有趣猜想只需要等待别人懂。也不能把几十年的讨论简单写成“所有人都不相信她”。这篇文章更想保留一个可以自己检查的区别：先写观察到了什么，再写有哪些证据把观察推向一种解释，最后留一行记下眼下还不能确定什么。写传记和做实验，这三行都比一句漂亮断言耐用。",
+            "今天开场可以说：“有深色斑点和知道斑点为什么出现，是两件事；麦克林托克用显微镜和几代玉米把它们接在了一起。”然后问对方：“你最近有没有看见一个很醒目的结果，却没法仅凭它判断成因？”如果他举的是代码报错，就一起把屏幕上真的有什么和你们猜什么分两列，看看需要再补哪一条记录。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "美国国家人类基因组研究所：可移动遗传元件",
+          "url": "https://www.genome.gov/25520251/online-education-kit-1944-jumping-genes"
+        },
+        {
+          "label": "冷泉港实验室图书馆：麦克林托克传记",
+          "url": "https://library.cshl.edu/sp/scientists/barbara_mcclintock/mcclintock_biography.html"
+        },
+        {
+          "label": "冷泉港实验室：麦克林托克的玉米田",
+          "url": "https://www.cshl.edu/harborscope/barbara-mcclintocks-corn/"
+        },
+        {
+          "label": "冷泉港实验室：获奖当天与人物回顾",
+          "url": "https://www.cshl.edu/barbara-mcclintock-free-to-discover/"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Barbara_McClintock,_half-length_portrait,_seated,_holding_Lasker_Award_and_an_ear_of_corn_(by_Bernard_Gotfryd)_%E2%80%93_LOC.jpg",
+          "alt": "麦克林托克手持玉米与拉斯克奖",
+          "caption": "1981年肖像，不是发现当日的现场照片。",
+          "credit": "Bernard Gotfryd / Library of Congress",
+          "source": "https://commons.wikimedia.org/wiki/File:Barbara_McClintock,_half-length_portrait,_seated,_holding_Lasker_Award_and_an_ear_of_corn_(by_Bernard_Gotfryd)_%E2%80%93_LOC.jpg",
+          "license": "无已知版权限制",
+          "license_url": "https://www.flickr.com/commons/usage/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/McClintock_family_1907.jpg",
+          "alt": "约1907年麦克林托克一家儿童合影",
+          "caption": "右二是童年的芭芭拉；馆藏资料照片。",
+          "credit": "摄影者不详 / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:McClintock_family_1907.jpg",
+          "license": "美国公有领域",
+          "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US"
+        }
+      ]
     }
   ]
 }
