@@ -1695,6 +1695,74 @@
           "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "突尼斯杜加：先在剧场看山谷，再到广场认一认风向",
+      "subtitle": "离开首都留一整天，在遗址里走一条从看台到公共广场的短线。",
+      "region": "非洲 · 突尼斯西北部",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/The_Theatre_of_Dougga%2C_Tunisia.jpg",
+      "image_alt": "杜加剧场的石阶看台",
+      "image_credit": "Monaam Ben Fredj",
+      "image_source": "https://commons.wikimedia.org/wiki/File:The_Theatre_of_Dougga%2C_Tunisia.jpg",
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/The_Theatre_of_Dougga%2C_Tunisia.jpg",
+          "alt": "杜加剧场的石阶看台",
+          "caption": "2018 年资料照：从石阶观察剧场怎样借用坡地，不作为当日通行依据。",
+          "credit": "Monaam Ben Fredj",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Theatre_of_Dougga%2C_Tunisia.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/The_Capitol_in_Dougga.jpg",
+          "alt": "杜加卡庇托神庙柱廊",
+          "caption": "2010 年资料照：柱廊只是公共中心的一部分。",
+          "credit": "Florentina Matache",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Capitol_in_Dougga.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "intro": "在杜加剧场，不妨先别盯着舞台。顺着弧形石阶抬头，山坡和山谷都在视野里。一会儿走到古城公共中心，再低头找刻在石铺地上的风向图。前一个动作让你看到城市为什么在这座坡上，后一个动作则把注意力拉回街道和广场。杜加在突尼斯西北，遗址离首都约百公里；从突尼斯市当天往返时，最不值得做的事就是把每一处石墙都排进清单。",
+      "sections": [
+        {
+          "heading": "从剧场开始：先看建筑怎样借坡",
+          "paragraphs": [
+            "进园后先按现场指示确认剧场是否可通行。在看台开放处找一个能辨认弧线的视角，观察看台如何顺着坡势抬升；再走到较低处回看，两眼看到的山谷和石墙会重新叠在一起。石阶不平，也可能湿滑。给这一站留四十分钟，不为景观跨护栏或攀爬封闭段。",
+            "手里有图的话，把看台、舞台和远处谷地标成三层。不要把手机拉近拍完一座建筑就走，留下一个能同时装进石阶和山坡的画面。这样到了广场，你才有上一站的地形可以比较。"
+          ]
+        },
+        {
+          "heading": "从纪念性建筑走到公共生活",
+          "paragraphs": [
+            "接下来沿现场地图去卡庇托神庙及周边。神庙柱头容易先吸引目光，但风向广场、市场和论坛遗迹让这一带更像城市中心，而不是孤零零的一间神殿。风向广场的刻石容易被忽略：先找说明牌，不踩上去，也别把不同位置和时期的公共空间当作同一个广场。",
+            "杜加不是罗马人在空地上凭空建的一座城。联合国教科文组织将它作为北非保存出色的古城实例，强调这里已有的本地聚落怎样在罗马时期演变。想把这个问题看得更具体，体力及路线条件允许时再加一站利比亚—布匿陵墓；否则在公共中心读完遗址图，已经能理解不同建筑为何挨在一起。"
+          ]
+        },
+        {
+          "heading": "交通、季节和回程要留什么余量",
+          "paragraphs": [
+            "从突尼斯市自驾或包车可把遗址与回程放进同一天；使用公共交通则先查能否抵达泰布尔苏克，再确认镇到遗址、遗址返回镇上的连接，尤其不要把去程有车当成回程也有车。用突尼斯国家遗产机构页面核对位置、管理机构页面核对门票和开放；没有核定的车次和价格，不预写进时间表。",
+            "春秋适合把户外段留长；盛夏优先早到，冬季遇雨优先走干燥路面。预算分别留出往返交通、入园和可能的接驳，带水与简餐。只留两小时就走剧场、公共中心两处，陵墓留到下一次。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "联合国教科文组织：Dougga / Thugga",
+          "url": "https://whc.unesco.org/en/list/794/"
+        },
+        {
+          "label": "突尼斯国家遗产研究所：位置与遗址介绍",
+          "url": "https://www.inp2020.tn/en/2020/04/08/_dougga/"
+        },
+        {
+          "label": "突尼斯遗产与文化推广机构：杜加遗址",
+          "url": "https://www.patrimoinedetunisie.com.tn/en/sites/the-archaeological-site-of-dougga/"
+        }
+      ]
     }
   ]
 }
