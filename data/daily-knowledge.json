@@ -1324,6 +1324,64 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "爆米花为什么会翻成一团白花？不只是玉米壳裂开",
+      "subtitle": "一粒玉米的壳先困住水汽。裂开后，变白变松的是里面膨起来的淀粉。",
+      "intro": "锅里爆米花噼啪响完，有一粒摊成白色的大花，也有几粒仍旧硬硬地躺在底部。白色部分不是外皮翻出来，也不是一团糖。想知道两种结果差在哪儿，先看原来那粒玉米的外壳能不能像盖子一样把水汽留在里面。",
+      "sections": [
+        {
+          "heading": "外壳为什么得先撑住",
+          "paragraphs": [
+            "能爆的玉米粒有比较结实的外皮，里面原本就有少量水分。加热后，水汽让内部压强逐渐升高；与此同时，里面的淀粉在水和热的作用下变软。外壳要是还没等到内部条件合适就有了漏气通道，膨胀效果可能差不少。壳不是让玉米越硬越好，而是要完整到足以先攒住压强。",
+            "当壳撑不住时，内部的水分迅速汽化和膨胀，把软化的淀粉带着鼓起来。一小团变成一大团，冷却后就留下多孔、松脆的白色结构。把一朵放凉的爆米花翻个面，通常能在白花底部找到一片较硬的棕黄色壳，那不是没爆开的第二粒。"
+          ]
+        },
+        {
+          "heading": "跳起来和爆响，不一定是同一件事",
+          "paragraphs": [
+            "研究者对着单粒拍高速画面，看到先伸出的小块淀粉碰到支撑面，像一条临时的小腿，把整粒推离表面。他们还把录音和画面对齐，提出熟悉的爆响主要和水汽突然释放有关，不是爆米花跳起以后撞锅才发声。研究条件下，多数玉米粒在约 180 摄氏度爆开，这是实验结果，不是家用做法必须把温度调到的固定点。"
+          ]
+        },
+        {
+          "heading": "看残粒，别只怪火不够大",
+          "paragraphs": [
+            "含水量和外皮裂损等都可能让一些籽粒没爆开；受热不均也会让同批玉米的爆开时刻不同。用普通玉米替换爆裂玉米，外皮与淀粉的特性并不一样，不能靠延长加热让它们都开花。厨房按食品包装或器具说明制作，不能为了几颗残粒一直加热。",
+            "不用开火也能验证白花和壳的位置：拿一颗放凉的爆米花，先找到硬壳，再掰开白色部分，看断口中的小孔。然后和一颗没爆开的籽对照。想想如果外壳提早漏气，白花会变得更大还是更小？这能检验你记住的是压强与膨胀，而不只是那一声响。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Virot 与 Ponomarenko：爆开温度、起跳与声音实验",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25673298/"
+        },
+        {
+          "label": "Hoseney 等：爆米花膨化机制研究",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0733521083800071"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Popcorn_6.jpg",
+          "alt": "爆开与未爆开的玉米粒放在一起",
+          "caption": "对照资料照：白色部分和残留的籽粒在大小与结构上不同。",
+          "credit": "Deavmi",
+          "source": "https://commons.wikimedia.org/wiki/File:Popcorn_6.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Slowmotion_popcorn.gif",
+          "alt": "单颗玉米粒爆开慢动作",
+          "caption": "慢动作资料图，观察籽粒如何打开与跳起；不是文中论文的实验影像。",
+          "credit": "At09kg",
+          "source": "https://commons.wikimedia.org/wiki/File:Slowmotion_popcorn.gif",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
     }
   ]
 }
