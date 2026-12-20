@@ -1,28 +1,28 @@
 {
-  "attempted_at": "2026-12-20T08:04:40.084304+08:00",
+  "attempted_at": "2026-12-20T08:05:01.882150+08:00",
   "engine": "chatgpt-scheduled-task",
   "columns": {
     "daily-news": {
-      "state": "stale",
-      "last_content_at": "2026-12-19",
+      "state": "current",
+      "last_content_at": "2026-12-20",
       "expected_period": "2026-12-20",
       "error": null
     },
     "daily-scenery": {
-      "state": "stale",
-      "last_content_at": "2026-12-19",
+      "state": "current",
+      "last_content_at": "2026-12-20",
       "expected_period": "2026-12-20",
       "error": null
     },
     "daily-knowledge": {
-      "state": "stale",
-      "last_content_at": "2026-12-19",
+      "state": "current",
+      "last_content_at": "2026-12-20",
       "expected_period": "2026-12-20",
       "error": null
     },
     "daily-chef": {
-      "state": "stale",
-      "last_content_at": "2026-12-19",
+      "state": "current",
+      "last_content_at": "2026-12-20",
       "expected_period": "2026-12-20",
       "error": null
     },
@@ -39,8 +39,8 @@
       "error": null
     },
     "daily-fashion": {
-      "state": "stale",
-      "last_content_at": "2026-12-19",
+      "state": "current",
+      "last_content_at": "2026-12-20",
       "expected_period": "2026-12-20",
       "error": null
     },
@@ -57,8 +57,8 @@
       "error": null
     },
     "daily-people": {
-      "state": "stale",
-      "last_content_at": "2026-12-19",
+      "state": "current",
+      "last_content_at": "2026-12-20",
       "expected_period": "2026-12-20",
       "error": null
     },
