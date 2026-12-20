@@ -1801,6 +1801,72 @@
           "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US"
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "乔治·华盛顿·卡弗：为什么把农业课装上马车？",
+      "subtitle": "他不只在实验室研究花生，也追问农民怎么接触并试用新办法。",
+      "intro": "乔治·华盛顿·卡弗是美国农业研究者和教育者。他出生于奴隶制尚存的时代，后来在阿拉巴马州塔斯基吉学院主管农业教学和研究。认识他不必从一串花生用途开始，先来看一辆马车：没有条件离开田地来上课的人，能不能在自己生活的地方看到农业示范？",
+      "sections": [
+        {
+          "heading": "为什么讲一种作物，不能只报它能做多少东西",
+          "paragraphs": [
+            "史密森学会国家肖像馆的资料把花生和甘薯等作物放在他的研究里。研究既要考虑作物怎样利用，也要考虑做出来的东西有没有人愿意用。不断试验新用途，和市场上持续生产某种产品，是两回事；即使某种原料在实验室可用，也不能从这里推断农户一定能卖出去。",
+            "人们往往把卡弗和花生酱联在一起，不过用一种常吃的食品替代整个事业，很容易把他真正的问题缩小。在长期依赖棉花的地方，为什么还值得认识别的作物？一种作物能给家庭增添什么选择？把这两个问题放在一起，人们才会关心农民手里已有的土地、时间和工具，而不只是发明者记得多少配方。"
+          ]
+        },
+        {
+          "heading": "从校园出发，谁真的跟车到了乡间",
+          "paragraphs": [
+            "美国国家公园管理局记载，卡弗在爱荷华州立学院取得农业学位后，于一八九六年加入塔斯基吉学院。一九〇六年他与托马斯·门罗·坎贝尔开展杰瑟普马车的农业推广。把器材和示范带到乡间，是为了让本来难以到校园听课的人也能接触农业教育。照片里看得到车，但一张照片看不见布置示范、运输和联系农户的工夫。",
+            "这也是为什么不能只留下卡弗的名字。坎贝尔不是故事里的陪衬：课程从校园里的构想到乡间的长期推广，需要有人把现场观察和农民的问题接回来。看一眼历史照片，再问一句谁在村里讲、谁留下来继续做，比单问谁最先想到车更接近一项公共教育怎样发生。"
+          ]
+        },
+        {
+          "heading": "把文字交到读者手里，和在台上讲不一样",
+          "paragraphs": [
+            "卡弗还通过学院的农业公报与读者沟通。面对读者，写下植物有什么潜力不难；难的是把做法写成别人能读懂、能决定是否适合自家的文字。如果读者找不到材料，或者不明白某一步验证的是什么，即使文章观点正确，也没完成实用教学的任务。这一段是对传播方式的解读，不是声称每份农业公报的效果都已经量化。",
+            "从照片到手册还有一个区别：照片把某一刻留了下来，公报试图在作者不在场时继续解释。两者都不能证明所有人接受了建议。读史料时，与其说马车一到就改变了某个地方，不如接着找活动记录、教学材料和读者反馈，看哪部分有证据，哪部分仍需要保留疑问。"
+          ]
+        },
+        {
+          "heading": "今日话题：遇到不方便来的人，课要怎么改",
+          "paragraphs": [
+            "可以这样开场：“我刚知道卡弗他们不只办实验室，还把农业示范慢慢做到了村里。”再问：“如果你想教室友一项新技能，但他只有十分钟，会先给他一个能动手试的例子，还是先解释为什么？”想要追问，不妨说说你自己曾经看过一份明明有用、却因为步骤不清而没能照做的说明。",
+            "小练习：把一个你会做的小任务写成三行，把要准备什么、第一步和怎样判断做对了分别写出来，交给没听过你讲解的人试读。看他停在哪里，就知道说明还缺什么。这不是复刻卡弗的农业课程，而是借他面对的教育问题，检查我们自己的解释有没有到达读者。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "美国国家公园管理局：卡弗传记与杰瑟普马车",
+          "url": "https://home.nps.gov/tuin/learn/historyculture/george-washington-carver.htm"
+        },
+        {
+          "label": "史密森学会国家肖像馆：卡弗人物与农业研究",
+          "url": "https://npg.si.edu/learn/classroom-resource/george-washington-carver-scientist-and-miracle-worker"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/George_Washington_Carver_c1910.jpg",
+          "alt": "卡弗约1910年的肖像",
+          "caption": "塔斯基吉大学档案馆历史照片。",
+          "credit": "摄影者未列 / Tuskegee University Archives / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:George_Washington_Carver_c1910.jpg",
+          "license": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Older-jesup-wagon.jpg",
+          "alt": "杰瑟普农业推广马车历史照片",
+          "caption": "历史资料图，非现代复原照。",
+          "credit": "Tuskegee University Archives / NARA / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Older-jesup-wagon.jpg",
+          "license": "美国公有领域",
+          "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US"
+        }
+      ]
     }
   ]
 }
