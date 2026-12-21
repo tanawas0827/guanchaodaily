@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-21T08:06:59.727673+08:00",
+  "attempted_at": "2026-12-21T08:07:53.463407+08:00",
   "engine": "chatgpt-scheduled-task",
   "columns": {
     "daily-news": {
@@ -63,8 +63,8 @@
       "error": null
     },
     "software-weekly": {
-      "state": "stale",
-      "last_content_at": "2026-12-14",
+      "state": "current",
+      "last_content_at": "2026-12-21",
       "expected_period": "2026-12-21",
       "error": null
     },
