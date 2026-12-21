@@ -1763,6 +1763,88 @@
           "url": "https://www.patrimoinedetunisie.com.tn/en/sites/the-archaeological-site-of-dougga/"
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "黑山科托尔：从海门走进城，再回到湾边看城墙",
+      "subtitle": "一条不用登顶的半日路线：港口、广场、海事馆与山脚。",
+      "region": "欧洲 · 黑山 · 科托尔湾",
+      "image_url": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_source": "",
+      "intro": "科托尔的城墙不只围着街巷，还顺着山坡往上走。第一次来，可以不急着登顶：先从湾边看城是怎样贴着山脚长出来的，再穿过海门去读广场和海事博物馆。回到水边时，你会发现同一段城墙，从城内看是门和路，从城外看却成了港口与山之间的一道线。",
+      "sections": [
+        {
+          "heading": "先站在湾边，把城放回山和海之间",
+          "paragraphs": [
+            "科托尔在黑山的亚得里亚海沿岸，位于伸进陆地的科托尔湾深处。联合国教科文组织列入名录的是科托尔自然与文化历史区域，不是单独某座塔楼。从岸边找三个点：近处的泊位、对面紧贴水面的山脚、老城背后往上延伸的防御墙。这样再进城，地图上的线条就不只是抽象的轮廓。"
+          ]
+        },
+        {
+          "heading": "穿海门：从水岸走进武器广场",
+          "paragraphs": [
+            "从面向港口的海门进入，里面是武器广场。先看看入口为什么不像远处的山墙那样高远：这里首先是一处人要经过的门。进城后不必把每条街都走一遍，可以在广场确认回程方向，再穿一两条支巷到圣特里丰主教座堂外面。把这段留给步行和停留，拍照不必在窄巷口集体停住。",
+            "走到广场中央再回头看一次：门洞把港口压进一小幅窄画面。把这幅景象与湾边看到的长城墙放在一起，便能辨出城门、街道和水岸怎样接上。"
+          ]
+        },
+        {
+          "heading": "给海事博物馆留一小时，而不是多打一个卡",
+          "paragraphs": [
+            "黑山海事博物馆位于老城内。馆方介绍，它源于当地海员团体积累的收藏，后来向公众开放。看展时可以只追一条线：一艘船要谁来看方向、由谁保管航海器物、船回来以后又留下什么记录？先看一个器物的尺寸与材料，再去读展签，会比按玻璃柜顺序扫过去更有意思。开放和购票请以馆方当天公告为准。"
+          ]
+        },
+        {
+          "heading": "登高是加选，不是半日路线的门槛",
+          "paragraphs": [
+            "回到湾边是基础版；还想上城墙，就把它改成当天唯一的加选，先核对入口开放、收费和折返时间。雨后石阶湿滑，夏季曝晒时也不宜硬走；风雨大或天色接近转暗就留在低处。暖季遇游轮靠泊，海门附近可能暂时集中进出；淡季日照短，部分服务时段也不一定和夏天相同。查港口和当地旅游机构，不从某张无人的老照片推断现场。"
+          ]
+        },
+        {
+          "heading": "交通和预算：先守住回程",
+          "paragraphs": [
+            "如果是跨城到科托尔，先在出发地车站或承运方核对当天班次与返程末班，再核实到站后到老城的步行路线。若从港口下船，则用船方规定的最晚回船时间倒推。预算分成往返交通、餐饮、可选入馆、可选登墙四项；只选一个付费参观项目也足以过完半天。本文不预报实时开放与票价，留出石板路、天气和回程等候余量。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "联合国教科文组织：科托尔自然与文化历史区域",
+          "url": "https://whc.unesco.org/en/list/125/"
+        },
+        {
+          "label": "科托尔港城市手册：广场与交通",
+          "url": "https://www.portofkotor.com/files/documents/1720079729-brosura%20o%20kotoru%20ENG%20web%20%281%29.pdf"
+        },
+        {
+          "label": "黑山海事博物馆",
+          "url": "https://www.museummaritimum.com/english/Home.html"
+        },
+        {
+          "label": "科托尔地方旅游机构",
+          "url": "https://kotor.travel/"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/View_of_Kotor_bay_and_old_town.jpg/1280px-View_of_Kotor_bay_and_old_town.jpg",
+          "alt": "从高处看科托尔老城与环抱山地的海湾",
+          "caption": "2019年资料全景，原作者拼接；本站使用等比缩略版，非实时。",
+          "credit": "Jaakko Luttinen / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:View_of_Kotor_bay_and_old_town.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Kotor_city_walls.jpg/1280px-Kotor_city_walls.jpg",
+          "alt": "科托尔旧城防御城墙",
+          "caption": "2012年城墙资料照，可与全景对着看；非实时。",
+          "credit": "Tumi-1983 / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Kotor_city_walls.jpg",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ]
     }
   ]
 }
