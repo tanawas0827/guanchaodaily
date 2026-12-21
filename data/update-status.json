@@ -1,10 +1,10 @@
 {
-  "attempted_at": "2026-12-21T08:06:37.294179+08:00",
+  "attempted_at": "2026-12-21T08:06:59.727673+08:00",
   "engine": "chatgpt-scheduled-task",
   "columns": {
     "daily-news": {
-      "state": "stale",
-      "last_content_at": "2026-12-20",
+      "state": "current",
+      "last_content_at": "2026-12-21",
       "expected_period": "2026-12-21",
       "error": null
     },
@@ -21,8 +21,8 @@
       "error": null
     },
     "daily-chef": {
-      "state": "stale",
-      "last_content_at": "2026-12-20",
+      "state": "current",
+      "last_content_at": "2026-12-21",
       "expected_period": "2026-12-21",
       "error": null
     },
@@ -39,8 +39,8 @@
       "error": null
     },
     "daily-fashion": {
-      "state": "stale",
-      "last_content_at": "2026-12-20",
+      "state": "current",
+      "last_content_at": "2026-12-21",
       "expected_period": "2026-12-21",
       "error": null
     },
@@ -51,14 +51,14 @@
       "error": null
     },
     "daily-china": {
-      "state": "stale",
-      "last_content_at": "2026-12-20",
+      "state": "current",
+      "last_content_at": "2026-12-21",
       "expected_period": "2026-12-21",
       "error": null
     },
     "daily-people": {
-      "state": "stale",
-      "last_content_at": "2026-12-20",
+      "state": "current",
+      "last_content_at": "2026-12-21",
       "expected_period": "2026-12-21",
       "error": null
     },
@@ -69,8 +69,8 @@
       "error": null
     },
     "github-weekly": {
-      "state": "stale",
-      "last_content_at": "2026-12-14",
+      "state": "current",
+      "last_content_at": "2026-12-21",
       "expected_period": "2026-12-21",
       "error": null
     },
