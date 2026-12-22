@@ -1934,6 +1934,80 @@
           "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": "多萝西·霍奇金：为什么一张斑点照片还不是分子的照片？",
+      "subtitle": "从青霉素和维生素B12，到奖项之后才公布的胰岛素结构。",
+      "intro": "多萝西·克劳福特·霍奇金（1910—1994）是英国化学家。她用X射线技术研究重要生化物质的结构，获一九六四年诺贝尔化学奖。与其只背青霉素、维生素B12和胰岛素三个名字，不如先问：研究者手里有衍射斑点，却看不见原子本身，后来凭什么谈结构？",
+      "sections": [
+        {
+          "heading": "斑点是证据，不是分子摆姿势",
+          "paragraphs": [
+            "用普通相机对着桌上杯子拍，照片上的边缘大体对应杯子的边缘。X射线衍射图却不同：晶体内部规则排列的结构改变了散射波在不同方向上的叠加，检测记录于是呈现出斑点。斑点的位置和强弱提供线索，但不能拿一颗亮点当成一个原子。研究者要结合数据、计算和其它证据，收窄能够解释结果的结构模型。",
+            "这像在看一个很间接的记录，但别把类比用过头。看清照片里的杯子跟解释数据里的散射不是同一类工作。知道模型是推出来的，也不意味着谁都可以随意画一个；模型必须能承担与观测对照的检验。结论和照片同样重要，却要在笔记里放进不同的栏。"
+          ]
+        },
+        {
+          "heading": "青霉素、维生素B12：不要把确认结构说成发现物质",
+          "paragraphs": [
+            "牛津大学萨默维尔学院与国际晶体学联合会的介绍都把霍奇金的贡献放在结构研究上。确定青霉素怎么组成，不等于第一次发现它，也不等于由她一个人完成从实验室到临床的全部工作。读维生素B12的结构故事也一样，不要拿一个研究成果替代营养知识和健康判断。",
+            "名字容易背，真正容易漏掉的是工作分层：需要取得可供研究的样本、作出可判读的记录，再经历解读和交叉检查。一次把各个步骤都写作“她发现了”，团队就消失了。读后可以先复述一句：她与同事的工作回答分子怎样构成，而不是这些物质的所有问题都在那张图上解决。"
+          ]
+        },
+        {
+          "heading": "同事名字和值得核对的两个年份",
+          "paragraphs": [
+            "在剑桥的早年研究中，她和约翰·德斯蒙德·贝尔纳合作，发表了关于结晶胃蛋白酶X射线照片的工作。后来的胰岛素问题不能把那篇论文的作者自动复制过去。读一次合作，不妨问这一阶段谁给出样品、谁参与测量、谁署名发表；档案没有写清楚的分工，就不要替人分配功劳。",
+            "一九六四年是她获诺贝尔化学奖的年份，而她和合作者报告一种锌胰岛素晶体结构是在一九六九年。两件事不能颠倒成“因为当年解出胰岛素才领奖”。英国皇家学会的回顾把胰岛素列为她在牛津长期追索的目标之一。长期投入不等于只靠意志，数据、合作和研究条件也随时间改变；没有资料支持时，不给这些变化硬编一个戏剧性的决定时刻。"
+          ]
+        },
+        {
+          "heading": "学会标注一张图究竟说明什么",
+          "paragraphs": [
+            "配图中的学位袍人物照，可以说明她的形象，不能当作她测量晶体时的现场；牛津纪念牌记录后人如何纪念她，也不是实验论文。把照片、数据与回顾文章分别对待，就更容易指出每份材料能支持哪句话。看到传记中的喜怒哀乐，若没有当事人或可靠记录，不必替她补出一句台词。",
+            "聊天可以这样开场：“我以前以为X射线照片上一个点就是一个原子，后来才知道，点阵只是要解释的证据。”接着问：“你遇到过哪种图看上去很直观，但不知道它究竟是直接观察还是计算结果？”如果对方说是天气图或软件日志，不用马上替他下一句结论；一起找图例，再给每条信息贴上观察、推断、仍未知三个标签，你就找到了更具体的分歧。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国际晶体学联合会：1964年诺贝尔化学奖",
+          "url": "https://www.iucr.org/what-we-do/awards-and-prizes/nobel-prize/hodgkin"
+        },
+        {
+          "label": "牛津大学萨默维尔学院：霍奇金",
+          "url": "https://www.some.ox.ac.uk/eminent/dorothy-crowfoot-hodgkin"
+        },
+        {
+          "label": "英国皇家学会：霍奇金与胰岛素研究",
+          "url": "https://royalsociety.org/about-us/who-we-are/diversity-inclusion/case-studies/scientists-with-disabilities/dorothy-hodgkin/"
+        },
+        {
+          "label": "林道诺奖大会：霍奇金早年研究档案",
+          "url": "https://mediatheque.lindau-nobel.org/laureates/crowfoot-hodgkin/research-profile"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Dorothy_Hodgkin_im_Talar.jpg",
+          "alt": "身穿学位袍的霍奇金",
+          "caption": "布里斯托大学所载历史肖像的裁切资料版，拍摄年份不详。",
+          "credit": "University of Bristol / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Dorothy_Hodgkin_im_Talar.jpg",
+          "license": "CC BY-SA 2.5",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.5/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Dorothy_Hodgkin_plaque,_Oxford_(4416619516).jpg",
+          "alt": "牛津的霍奇金纪念牌",
+          "caption": "牛津纪念牌资料图，不是实验记录，未再加工。",
+          "credit": "Jez Nicholson / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Dorothy_Hodgkin_plaque,_Oxford_(4416619516).jpg",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+        }
+      ]
     }
   ]
 }
