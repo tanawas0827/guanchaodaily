@@ -1845,6 +1845,88 @@
           "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": "澳大利亚塔斯马尼亚：环走鸽子湖，看摇篮山怎样从水里显出来",
+      "subtitle": "从游客中心换乘，给湖岸、木船屋与冷温带雨林留一个半天。",
+      "region": "大洋洲 · 澳大利亚 · 塔斯马尼亚",
+      "image_url": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_source": "",
+      "intro": "摇篮山最好辨认的时候，不一定是在山顶。到了塔斯马尼亚的鸽子湖（Dove Lake），先贴着湖边走一段：离得近时，眼里是岸石、水纹和木船屋；绕过一个湾，再回头看，山脊会和水面连成一条清楚的轮廓。把半天留给环湖，不把登顶偷偷塞进同一张行程表。",
+      "sections": [
+        {
+          "heading": "第一站是游客中心，不是湖边停车场",
+          "paragraphs": [
+            "塔斯马尼亚公园管理部门要求游客一般先在游客中心停车、核验公园通行证并安排接驳。游客中心到湖边的路窄，有弯道，别照着导航直接开到水边。尤其要确认你选的公园通行证是否含摇篮山段和接驳。到站第一件事是看返程末班和当天步道告示，拍照和吃饭用倒推后的余量安排。"
+          ]
+        },
+        {
+          "heading": "基础路线：湖岸出发，走一圈回到同一个站",
+          "paragraphs": [
+            "公园给鸽子湖环线标的是约六公里、两到三小时。这是参考，不含等接驳、拍照或在风雨里放慢的时间。可以先在湖边认好车站方向，然后按现场指引走环线。不要一开始就把时间花光在第一个观景点。前面看到山脚和水，后面还有贴坡的林段与老木船屋，值得各留一小段慢走时间。"
+          ]
+        },
+        {
+          "heading": "三种尺度：远山、中景和脚边",
+          "paragraphs": [
+            "先看山势，哪一段轮廓能从天空中分出来？再看老木船屋与湖岸的关系：用它给远处的山找一个尺寸参照。走进公园资料提到的 Ballroom Forest，主要看冷温带雨林里近处的树干和遮蔽下的光。回到开阔水边，再找刚才那条山脊。雨后地面打滑时，观看本身不需要离开指定步道，也不把船屋当作需要爬上去的拍照道具。",
+            "若云遮住山顶，不必原地等云散，改看近处：湿木、石头和湖水反光的差异，也能让你分辨湖岸的层次。"
+          ]
+        },
+        {
+          "heading": "季节变化大，短线先准备好",
+          "paragraphs": [
+            "塔州十二月是夏季，但山地仍可能有风雨、低云和骤冷，湖面的倒影也不是必定出现。冬天遇积雪或结冰，更不能把两到三小时当成保证。带可加减的外层，到了游客中心按当天条件再决定。短线可以只在湖边观察，走到安全、允许折返的位置就原路回站；若公园提示湖边线路关闭，改查另一条当日开放、适合自己的低难度步道。"
+          ]
+        },
+        {
+          "heading": "预算先算两段交通，再决定要不要住一晚",
+          "paragraphs": [
+            "费用拆开列：抵达游客中心的交通、入园与接驳、餐食、可选住宿。如果没有车，先核对出发地到游客中心的实际承运方、返程日期和售票规则，不能把园内接驳当成城际巴士。有限预算优先留给有保障的往返，而不是为了再走一处临时加住宿。本期不报固定价，出发前按下方园方票价页和班次页核对。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "塔斯马尼亚公园管理局：鸽子湖环线",
+          "url": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/dove-lake"
+        },
+        {
+          "label": "公园管理局：接驳与运营信息",
+          "url": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/cradle-mountain-shuttle-bus-information"
+        },
+        {
+          "label": "公园管理局：通行证与入园收费",
+          "url": "https://parks.tas.gov.au/explore-our-parks/know-before-you-go/park-passes-and-entry-fees"
+        },
+        {
+          "label": "公园管理局：摇篮山四季及步道",
+          "url": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Dove_Lake_Boatshed.jpg/1280px-Dove_Lake_Boatshed.jpg",
+          "alt": "鸽子湖岸边的旧木船屋",
+          "caption": "2015 年木船屋资料照片，使用等比缩略版，非当日实况。",
+          "credit": "Ttrevask / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Dove_Lake_Boatshed.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Cradle_Mountain_and_Dove_Lake%2C_Tas.jpg/1280px-Cradle_Mountain_and_Dove_Lake%2C_Tas.jpg",
+          "alt": "摇篮山与前方的鸽子湖",
+          "caption": "2017 年从湖边观察山体轮廓的资料照，使用等比缩略版，非当日实况。",
+          "credit": "Thennicke（Ted Hennicke）/ Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Cradle_Mountain_and_Dove_Lake,_Tas.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
     }
   ]
 }
