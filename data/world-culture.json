@@ -254,6 +254,83 @@
           "license_url": "https://creativecommons.org/licenses/by/2.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "culture": "秘鲁 · 克丘亚社区的 Q’eswachaka 绳桥更新传统",
+      "title": "秘鲁 Q’eswachaka 绳桥：旧绳要换，为什么传统反而能留下？",
+      "subtitle": "四个社区每年共同更新一座桥，留下的不只是过河的路。",
+      "intro": "想象把两张照片并排放：一张是峡谷上的绳桥，一张是岸边居民握着新草绳。第一张让人注意桥有多轻，第二张才告诉你桥为什么能留到今天。在秘鲁南部安第斯山区，阿普里马克河峡谷上横着 Q’eswachaka。这座桥的绳索会更新；维持它的却不是一批永不更换的材料，而是附近社区一次次重新聚到一起。",
+      "sections": [
+        {
+          "heading": "先认清地点和人：一座桥连接四个社区",
+          "paragraphs": [
+            "桥位于库斯科大区卡纳斯省的 Quehue 一带。秘鲁文化部和联合国教科文组织的资料都把桥与 Huinchiri、Chaupibanda、Choccayhua、Collana Quehue 四个克丘亚社区联系起来；地名在西班牙语转写里有不同拼法。与其把它笼统叫作「印加人的桥」，不如先记住这些地方至今有人生活，也有人负责把技艺传下去。"
+          ]
+        },
+        {
+          "heading": "草绳从哪里来：看见桥以前，先看见准备工作",
+          "paragraphs": [
+            "当地人在六月前后准备更新。联合国教科文组织的报道记下当地人使用的一种安第斯高地草，叫 q’oya。更新不是把一卷现成绳搬到河边就能结束：社区先准备材料、搓出细绳，之后才把分散的劳动合在一起。纪录片里最容易只盯着悬空的镜头；不妨把进度条往前拉，先看看岸边安静重复的手上动作，再看许多人同拉一束绳时，为什么必须等另一些人准备好。报道还记录了一个细节：各家带来的绳子在岸边汇合，桥真正悬到河上以前，合作就已经开始了。"
+          ]
+        },
+        {
+          "heading": "为什么旧的要退场：保留的是做法，不是每根绳",
+          "paragraphs": [
+            "许多博物馆文物的保护，首先是尽量不动原件。对这项传统来说，恰恰要定期更新桥，做桥的知识才有机会被教给下一代。桥跨过去的是峡谷，更新活动连接的则是掌握不同步骤的人。秘鲁文化部记载，这几天的更新与聚餐、音乐和舞蹈相连；这些活动也不是给来访者临时加上的布景。"
+          ]
+        },
+        {
+          "heading": "非遗名录里写的是什么？",
+          "paragraphs": [
+            "2013 年列入联合国教科文组织人类非物质文化遗产代表作名录的是与每年更新绳桥相关的知识、技能和仪式。重点是活着的实践，不是说现有每根绳都来自印加时期。当地居民也将桥视为人与土地、祖辈及社区之间的联系。游客能看到的照片只是某一次状态，不能用它推断任意一年桥面开放或维护情况。"
+          ]
+        },
+        {
+          "heading": "用一分钟读一张照片",
+          "paragraphs": [
+            "先用远景找两岸和桥的位置，再在近景找桥边不同粗细的绳。最后给两张图各写一句不同的说明：一张交代地形，一张交代材料。若想从画面继续看桥怎么更新，下面的联合国教科文组织条目收录了秘鲁文化部制作的影像。注意选两段对照看：材料还分散在人手中的画面，与大家已经需要彼此等待的画面。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "联合国教科文组织非遗名录：Q’eswachaka 绳桥更新",
+          "url": "https://ich.unesco.org/en/RL/knowledge-skills-and-rituals-related-to-the-annual-renewal-of-the-q-eswachaka-bridge-00594"
+        },
+        {
+          "label": "联合国教科文组织：秘鲁绳桥的更新活动",
+          "url": "https://www.unesco.org/en/articles/inca-suspension-bridge-restored-peru-0"
+        },
+        {
+          "label": "秘鲁文化部：四个社区与非遗列名",
+          "url": "https://www.gob.pe/institucion/cultura/noticias/46224-conocimientos-saberes-y-rituales-asociados-a-la-renovacion-anual-del-puente-q-eswachaka-son-declarados-patrimonio-cultural-inmaterial-de-la-humanidad"
+        },
+        {
+          "label": "秘鲁外贸与旅游部：Q’eswachaka 桥的地理位置和更新习俗",
+          "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=935"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Inka_suspension_bridge_Qeswachaka_DSC_2730.jpg/1280px-Inka_suspension_bridge_Qeswachaka_DSC_2730.jpg",
+          "alt": "远处可见 Q’eswachaka 绳桥架在河岸之间",
+          "caption": "2018 年资料照片，使用等比缩略版，不代表当前通行状况。",
+          "credit": "Aga Khan (IT) / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Inka_suspension_bridge_Qeswachaka_DSC_2730.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Ultimo_puente_inca_Queshuachaca.jpg",
+          "alt": "从桥头方向看 Q’eswachaka 的绳索与桥面",
+          "caption": "2020 年资料照片，非当期更新仪式。",
+          "credit": "Leonard7hc / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Ultimo_puente_inca_Queshuachaca.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
     }
   ]
 }
