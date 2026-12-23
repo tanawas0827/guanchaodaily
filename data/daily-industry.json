@@ -1852,6 +1852,86 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "title": "公共充电站：同一根充电枪，为什么实际速度会变？",
+      "subtitle": "从站点、车辆和订单三个角度认识充电运营。",
+      "intro": "打开地图、找桩、开始充电，一串动作背后有建设、供电、设备运营与结算。本期用公开资料和虚构例子分清功率、计量和服务，不做价格推荐。",
+      "sections": [
+        {
+          "heading": "业务链：车停稳以后，还有几次确认",
+          "paragraphs": [
+            "假设车主在一处公开充电站选了直流充电。一次服务除了车位和设备，还包括站点供电、终端识别、车与设备协商、过程计量以及结算。屏幕显示已开始，并不表示这次会话一直以设备的标称功率运行。",
+            "站点从建成走到日常运营，还要安排巡检、状态更新与用户支持。用户在地图里看到‘空闲’，可能指终端没有记录正在充电，却不保证现场没有排队、占位或临时变化。这个例子说明线上状态与现实情况为何要分别核对。"
+          ]
+        },
+        {
+          "heading": "岗位：谁看设备，谁看订单",
+          "paragraphs": [
+            "建设与供电协调人员关心站点容量和接入；设备运维人员负责现场状态和维修协调；平台团队维护站点、订单与账单数据；客服受理疑问并把信息交到相应环节。各家企业可以由不同团队或不同机构承担，不存在统一的岗位划分。",
+            "假如用户说‘钱扣了但没充上’，首先要区分订单支付、设备会话及实际交付电量。对照公开终端编号、时间和客服提供的核对信息，比先猜是银行或充电枪出了错有用。不要在公开讨论贴完整账户、车辆识别信息或支付凭证。"
+          ]
+        },
+        {
+          "heading": "收入成本：电费、服务与场地不是一回事",
+          "paragraphs": [
+            "站点可能按当地政策和公开标价收取与用电、服务等相关的费用；停车是否另计还需看场地方说明。电费、服务费和停车费不能简单当成同一家公司收到的同一笔收入。本文不从别处的价格推本地报价，也不估算运营利润或个人薪资。",
+            "运营要考虑设备采购与维护、场地、电网接入与用电、后台和现场支持。两个站同样装有若干设备，如果一个经常闲置，另一个高峰拥挤，使用表现并不一样。不能只用设备数量衡量便利程度，也不能只用一次排队推断整站每天的需求。"
+          ]
+        },
+        {
+          "heading": "三个术语和两个常见误会",
+          "paragraphs": [
+            "千瓦是功率，可理解为充电快慢；千瓦时是电量，表示一段时间充进多少电；充电曲线是功率随过程改变的情况。设备额定能力不等于车辆实际接收能力，后者可能随电池状态、车辆限制和环境而变。",
+            "误会一：标称功率是全程保证。误会二：地图显示空闲就一定能立即充。更可靠的判断是分别看当前设备状态、车辆兼容条件与现场公示；不把某站的一次体验当作所有站点的结论。"
+          ]
+        },
+        {
+          "heading": "三个开场与两句追问",
+          "paragraphs": [
+            "开场一：“你做的更接近站点巡检，还是平台订单？”开场二：“原来千瓦和千瓦时不是同一个东西。”开场三：“普通用户最容易把哪种状态看错？”",
+            "追问一：“你刚说要区分终端状态和现场情况，公开界面一般会提示什么？”追问二：“订单有疑问时，哪些非隐私信息能帮助客服核对？”讨论公开流程，不追问个人收入、未公开合同或设备后台。"
+          ]
+        },
+        {
+          "heading": "双向对话和一个纸面练习",
+          "paragraphs": [
+            "你：“桩上写着很大功率，为什么不是一直这么快？”对方：“那是设备能力，实际还看车和当时的状态。”你：“所以这次充进去多少，不能只盯瞬时速度？”对方：“对，要分清功率和累计电量。”",
+            "画四格：站点状态、开始会话、过程电量、结束账单。每格写下一个能独立核实的条件。示例和对话均为教学构想，不是某站报价、设备教程或实时状态；两张图分别展示站点与终端外观。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国务院办公厅：进一步构建高质量充电基础设施体系指导意见",
+          "url": "https://app.www.gov.cn/govdata/gov/202306/19/504387/article.html"
+        },
+        {
+          "label": "美国能源部替代燃料数据中心：电动车充电设备技术资料",
+          "url": "https://afdc.energy.gov/files/u/publication/51228.pdf#page=6"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Electrify_America_DC_fast_charging_station.jpg/250px-Electrify_America_DC_fast_charging_station.jpg",
+          "alt": "美国直流快充站资料照",
+          "caption": "美国直流快充站资料照（2026年9月21日），缩小显示，未改画面。",
+          "credit": "Oleg Yunakov / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Electrify_America_DC_fast_charging_station.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Electrify_America_public_DC_fast-charging_terminal.jpg/250px-Electrify_America_public_DC_fast-charging_terminal.jpg",
+          "alt": "美国直流快充终端资料照",
+          "caption": "美国直流快充终端资料照（2026年9月21日），缩小显示，未改画面。",
+          "credit": "Oleg Yunakov / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Electrify_America_public_DC_fast-charging_terminal.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
     }
   ]
 }
