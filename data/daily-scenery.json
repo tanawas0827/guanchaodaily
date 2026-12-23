@@ -1927,6 +1927,93 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "title": "纳米比亚索苏斯弗雷：从红色沙丘走到白色盐泥地",
+      "subtitle": "用一天看沙丘、干河床与枯树之间的关系，而不只是追一张日出照片。",
+      "region": "非洲 · 纳米比亚 · 纳米布-诺克卢福特国家公园",
+      "image_url": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_source": "",
+      "intro": "在纳米比亚的索苏斯弗雷（Sossusvlei），最特别的颜色对比来自两种地表：橙红的山形沙丘和浅色的泥质洼地。站在死谷（Deadvlei）的边缘，眼睛很容易先被几株深色枯树吸引，再沿着沙丘的脊线看向远处。这里不是一座可以把所有景点串成城市步行线的公园，旅行的第一步，是把路程和气温放进计划。",
+      "sections": [
+        {
+          "heading": "把沙漠的一天留给塞斯瑞姆",
+          "paragraphs": [
+            "官方旅游局把塞斯瑞姆（Sesriem）列为索苏斯弗雷和死谷的入口。建议前一晚住在这一带，次日从公园入口出发，按当日开放路线向沙丘区域走。不要把温得和克至塞斯瑞姆的长距离公路、海岸游和沙丘观赏压进同一天。到入口时先问清通行证、返程关门时间、各段允许通行的车辆和步行区域。",
+            "沿指定道路寻找沙丘的不同侧面：太阳较低时，一边明亮、一边暗沉，山脊像画在纸上的线。光线升高后，表面的风纹与颜色仍值得近看，不必为了赶日出而在陌生道路上抢时间。"
+          ]
+        },
+        {
+          "heading": "走到死谷，换一种看风景的尺度",
+          "paragraphs": [
+            "死谷的灰白地面围在沙丘之间，枯树提供了辨认距离和大小的参照。先在允许的位置看整体：一棵树的高度与背后坡面落差有多大？再看地面和树影，试着找出它们与红沙的交界线。沙丘和低地不是同一种材料，明暗之外，还能从形态理解景观。停车、末段换乘安排以及步行距离须按园方现场公告核对；如果已有向导或接送服务，也问清是否包括末段交通。"
+          ]
+        },
+        {
+          "heading": "沙漠也有水的故事",
+          "paragraphs": [
+            "联合国教科文组织2013年把纳米布沙海列入世界自然遗产，其形成与河流、海流和风搬运的沙物质相关。海岸雾又支持着这片干旱生态中的多种生物。不能把这种雾的作用理解为每个游客每天都能见到湿润沙丘，索苏斯弗雷景观也不代表整个纳米布沙海。",
+            "若还有余量，可在另一天安排公园指定的塞斯瑞姆峡谷路线，观察水与岩石怎样塑造另一种地形。不到禁止区域，不捡植物和沙石，也不踩出新路。纳米比亚旅游局特别提醒，沙漠地表恢复缓慢。"
+          ]
+        },
+        {
+          "heading": "十二月是南半球夏季",
+          "paragraphs": [
+            "纳米比亚内陆和沙漠夏季炎热。活动重点放在较凉的时段；中午宁可在合规的休息点歇息，也不把爬高沙丘当成必做项目。自备充足饮水、防晒与合适鞋履，避免独自走向无标识路线。天气与道路可能变化，以当天园方告示为准。冬季日间通常舒适些，但夜晚仍可能很冷。"
+          ]
+        },
+        {
+          "heading": "预算不只是一张公园门票",
+          "paragraphs": [
+            "先列长途接送或租车、燃油、住宿、入园许可、末段合规交通、饮水餐食与保险；路线若需四驱，提前确认租车合同与道路限制。不自驾者可向当地注册的接送或导览运营商核验往返及包含项目。交通和许可价格随日期、身份与服务变动，本期不虚报固定总价。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "联合国教科文组织：纳米布沙海",
+          "url": "https://whc.unesco.org/en/list/1430"
+        },
+        {
+          "label": "纳米比亚旅游局：纳米布-诺克卢福特公园",
+          "url": "https://visitnamibia.com.na/explore/national-parks/namib-naukluft-park/"
+        },
+        {
+          "label": "纳米比亚环境、林业及旅游部：入园许可",
+          "url": "https://www.meft.gov.na/frequently-asked-questions/what-are-the-entry-permit-requirements-for-the-various-parks-in-namibia-/136/"
+        },
+        {
+          "label": "旅游局：季节和气候",
+          "url": "https://visitnamibia.com.na/plan/before-you-go/climate/"
+        },
+        {
+          "label": "旅游局：交通服务核验",
+          "url": "https://visitnamibia.com.na/plan/travel-services/transport/"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Deadvlei_Sossusvlei.JPG/1280px-Deadvlei_Sossusvlei.JPG",
+          "alt": "死谷白色泥地、深色枯树和红沙丘",
+          "caption": "2004年8月30日，死谷资料照，等比缩略版本，非当日实景。",
+          "credit": "Harald Süpfle / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Deadvlei_Sossusvlei.JPG",
+          "license": "CC BY-SA 2.5",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.5/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/350m_D%C3%BCne_Deadvlei_Sossusvlei.JPG/1280px-350m_D%C3%BCne_Deadvlei_Sossusvlei.JPG",
+          "alt": "索苏斯弗雷沙丘的脊线与坡面",
+          "caption": "2004年8月30日沙丘资料照片，等比缩略版本，非当日实景。",
+          "credit": "Harald Süpfle / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:350m_D%C3%BCne_Deadvlei_Sossusvlei.JPG",
+          "license": "CC BY-SA 2.5",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.5/"
+        }
+      ]
     }
   ]
 }
