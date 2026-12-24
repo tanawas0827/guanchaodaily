@@ -1545,6 +1545,82 @@
           "license_url": "https://commons.wikimedia.org/wiki/Template:PD-shape"
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "同样湿的衣服，为什么放到通风处会干得更快？",
+      "subtitle": "从液态水变为水蒸气的过程，理解晾晒的三个变量：温度、湿度、空气流动。",
+      "intro": "洗完衣服，如果只把两件湿T恤挂在紧挨着的衣架上，它们即使没有再滴水，也可能很久摸起来都是潮的。把其中一件拉开，让空气经过，往往更容易干。这里不只是温度在起作用，关键是衣服表面附近的水蒸气怎样被带走。",
+      "sections": [
+        {
+          "heading": "水变少了，却未必看见它去哪了",
+          "paragraphs": [
+            "在普通室温下，液态水表面的部分分子有足够能量离开液体，成为空气中的水蒸气。这叫蒸发，不必等水沸腾；衣物纤维里吸着的水可以通过表面逐渐进入空气。水蒸气通常看不见，湿衣服变干不是里面的水凭空消失。",
+            "蒸发需要能量，所以潮湿织物蒸发时会从衣物及附近环境吸收热量。有时候风扇吹湿毛巾觉得凉，恰恰说明干燥过程和升高温度不是同一回事。"
+          ]
+        },
+        {
+          "heading": "空气流动改变了贴近衣服的那一层",
+          "paragraphs": [
+            "湿衣表面一直释放水蒸气，近处空气会趋于潮湿。在较静止的环境里，水蒸气主要靠扩散渐渐离开；如果吹过的新空气比表面附近空气更干，水蒸气不断被带到远处，净蒸发通常就更快。风扇提供空气流动，不一定提供热量。",
+            "但如果房间本来很潮，风扇主要把湿空气来回循环，效果可能有限。这时还要考虑与外界换气的条件，或按实际需要用除湿设备降低空气湿度。不能只把风速当成唯一指标。"
+          ]
+        },
+        {
+          "heading": "为什么摊开衣服、留间隔有用？",
+          "paragraphs": [
+            "把厚毛巾团起来，内部水分要移动到外表面才能蒸发；展开后与空气接触的面积增大，更便于水蒸气离开。晾衣可以先充分脱水，再把袖口、口袋和折叠处打开，适当给衣物留缝。",
+            "不同材料、厚度、初始含水量和日照条件都会影响干燥速度。同一件衣服的表层干了，也不代表接缝或厚腰带已经干透。检查时摸一摸最厚的地方，比只观察外表颜色更实用。"
+          ]
+        },
+        {
+          "heading": "动手验证：两块同样湿的布",
+          "paragraphs": [
+            "取两块相同的小棉布，先称干重，再分别加等量水，挤压后用秤核对湿重。将它们展开，放在同一间屋里，两处避免温度日照明显不同，一块处于普通空气流动，一块放在安全距离外的风扇风路上。不要让水滴接触风扇、电线或插座。",
+            "每隔15分钟在同一台秤上快速称重，把质量变化写下来。若风吹的布质量下降更快，说明这次条件下空气流动促进了净蒸发。如果差异不明显，记录室内湿度、风路和初始湿重，再考虑是否有其他变量没控制。本期配图是日常晾晒参考，并不是该实验的记录。"
+          ]
+        },
+        {
+          "heading": "迁移到生活里",
+          "paragraphs": [
+            "下次阴雨天晾衣服，不急着寻找更热、更强的热源。先判断三个变量：空气是否能够流动、环境是否潮湿、湿衣物有没有重叠；按衣物洗护标签和设备说明处理。湿衣不要盖在电器上加热。真正需要记住的不是某个万能晾干时长，而是蒸发条件变化会如何影响水从织物进入空气。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "美国地质调查局：蒸发与水循环",
+          "url": "https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle"
+        },
+        {
+          "label": "美国地质调查局：水面蒸发速率的测量说明",
+          "url": "https://www.usgs.gov/publications/instructions-measuring-rate-evaporation-water-surfaces"
+        },
+        {
+          "label": "美国国家气象局：蒸散发与影响因素",
+          "url": "https://www.weather.gov/cae/fretinfo.html"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Drying_clothes.jpg",
+          "alt": "室内晾衣架上挂着数块展开的毛巾",
+          "caption": "2010年室内晾晒参考照片，观察展开方式和衣物间隔，非实验结果；未裁改。",
+          "credit": "Al Silonov / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Drying_clothes.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Line_drying_clothes.jpg",
+          "alt": "多件衣服用夹子挂在室外晾衣绳上",
+          "caption": "2024年晾衣绳资料照片，非今日实况或干燥时间比较。",
+          "credit": "Beendy234 / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Line_drying_clothes.jpg",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ]
     }
   ]
 }
