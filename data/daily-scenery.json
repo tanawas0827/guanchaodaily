@@ -2014,6 +2014,88 @@
           "license_url": "https://creativecommons.org/licenses/by-sa/2.5/"
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "新加坡植物园：先看天鹅湖的倒影，再走进城市里的雨林",
+      "subtitle": "一条从人工湖、音乐亭到原生林的半日路线，观察园林如何兼顾游憩、科学与保护。",
+      "region": "亚洲 · 新加坡 · 新加坡植物园",
+      "image_url": "",
+      "image_alt": "",
+      "image_credit": "",
+      "image_source": "",
+      "intro": "城市里最值得散步的绿地，不一定需要高大的观景台。新加坡植物园从1859年创立至今，兼具观赏、研究和自然保护的职责。2015年列入世界遗产名录。本期选择南侧入口到热带雨林的一条慢线，不把园区当成集齐植物名字的任务，而是看人工设计与森林生态怎样一层一层接起来。",
+      "sections": [
+        {
+          "heading": "第一站：从天鹅湖开始，先认清方向",
+          "paragraphs": [
+            "乘地铁汤申—东海岸线到 Napier 站，按现场指示走向 Tanglin 入口。官方半日路线从这里经过天鹅湖，再前往音乐亭和姜园。把湖当成整趟散步的第一个定位点：湖面较开阔，岸边成片树木提供参照，不必一入园便赶去最远的景点。",
+            "沿着开放步道看水面，试着比较近岸植物、远处树冠与倒影。湖的形状和岸线属于园林设计的一部分，不只是拍照背景。若有鸟类经过，只观察，不投喂，也不要为拍摄而越过栏杆。"
+          ]
+        },
+        {
+          "heading": "第二站：音乐亭的留白，与周围的树冠",
+          "paragraphs": [
+            "继续走向 Bandstand 音乐亭。这座亭子与附近开阔草坪形成鲜明的视觉关系：建筑体量不大，周围树木比它更高，白色柱架反而让人的目光在绿色背景里找到尺度。拍一张远景后，可以从步行道侧面再看一次，不必进入草地或影响别人。",
+            "一路留意标牌上植物的学名、来源及历史说明。有些树被当作活的历史记录保护下来；园林的价值不只在建筑物，也在经过长期栽培与管理的植被。"
+          ]
+        },
+        {
+          "heading": "第三站：姜园与兰花园，选择一个兴趣重点",
+          "paragraphs": [
+            "姜园适合对比叶片和花序的形状。时间宽裕时，可加入单独售票的 National Orchid Garden，看人工杂交培育和不同植物展示环境如何组织。仅看公共园区同样可完成半日路线；不要因漏掉付费景点而觉得不完整。",
+            "这里不是所有植物都为观赏而引进。历史上植物园还承担过经济植物研究，参与橡胶树在东南亚的推广。今天的科学收藏、植物保育与公众教育，是理解世界遗产的另一条线索。"
+          ]
+        },
+        {
+          "heading": "第四站：雨林步道，留心抬头时的变化",
+          "paragraphs": [
+            "官方自助路线介绍雨林步道约600米，建议30至40分钟。进入之前先看开放信息；雷雨或恶劣天气后可能临时关闭。林下光线通常比草坪弱，试着从近地植物慢慢看到大树树冠，观察不同高度的叶片如何分布。",
+            "走完不必立即寻找下一个景点，按当天体力选择 Nassim 入口方向的餐饮休息点或参照地图回地铁。园方提醒，从园内一些位置走到地铁还要另留约15至25分钟；出门前查具体路线。"
+          ]
+        },
+        {
+          "heading": "气候、预算与出发清单",
+          "paragraphs": [
+            "新加坡靠近赤道，热带园区的炎热、湿度和阵雨会影响步行体验。可把主要行程安排在清晨，带水，遇雷雨遵循园方关闭和避险指示。官方公布公共园区免费，常规开放时间为5时至午夜；兰花园另收费，开放8:30至19:00、最后入园18:00。各区和当天维护安排以官方页面为准。",
+            "学生预算先分开计算岛内交通、饮食、可选门票与防雨用品，不在未确定身份和日期时假设学生票优惠。异地旅行还要另核对证件、交通和住宿。本期两张照片均为历史资料，不代表当天状况。今天也可不出门：打开园区官方地图，画出入口、湖、音乐亭、姜园、雨林和退出点，给每处留出足够停留时间。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "联合国教科文组织：新加坡植物园",
+          "url": "https://whc.unesco.org/en/list/1483/"
+        },
+        {
+          "label": "新加坡国家公园局：自助步行路线",
+          "url": "https://sbg.nparks.gov.sg/visit/self-guided-walks/"
+        },
+        {
+          "label": "新加坡国家公园局：访客信息及入园安排",
+          "url": "https://sbg.nparks.gov.sg/visit/general-info/"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Swan_Lake%2C_Singapore_Botanic_Gardens.jpg",
+          "alt": "天鹅湖对岸树木及湖面倒影",
+          "caption": "天鹅湖资料照片，2011年上传；观察湖岸与树冠的层次，非今日实况，未裁改。",
+          "credit": "MikeLynch / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Swan_Lake,_Singapore_Botanic_Gardens.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Bandstand_at_Singapore_Botanic_Gardens.jpg",
+          "alt": "白色音乐亭、草坪与周围大树",
+          "caption": "2014年音乐亭资料照片，白色建筑与周围植被对比明显；未裁改。",
+          "credit": "Mokkie / Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Bandstand_at_Singapore_Botanic_Gardens.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
     }
   ]
 }
